@@ -1,0 +1,32 @@
+{
+  "model": "phi4:14b",
+  "digest": "ac896e5b8b34a1f4efa7b14d7520725140d5512484457fab45d2a4ea14c69dba",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "phi3",
+    "families": [
+      "phi3"
+    ],
+    "parameter_size": "14.7B",
+    "quantization_level": "Q4_K_M"
+  },
+  "capabilities": [
+    "completion"
+  ],
+  "think_disabled": false,
+  "num_ctx": 8192,
+  "size_vram": 10759165705,
+  "gpu": {
+    "name": "NVIDIA A100-PCIE-40GB",
+    "driver": "615.78.08",
+    "vbios": "92.00.90.00.08",
+    "power_limit_w": 250.0,
+    "memory_total_gb": 42.94967296,
+    "max_sm_clock_mhz": 1410,
+    "persistence_mode": 0
+  },
+  "ollama": "ollama version is 0.40.22",
+  "started_utc": "2026-12-18T17:11:18Z",
+  "finished_utc": "2026-12-18T18:24:47Z"
+}

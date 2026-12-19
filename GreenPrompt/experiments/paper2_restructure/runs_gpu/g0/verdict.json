@@ -1,0 +1,33 @@
+{
+  "pass": true,
+  "ladder_w": {
+    "256": 64.0,
+    "1024": 220.6,
+    "2048": 230.8,
+    "4096": 235.8,
+    "8192": 239.8
+  },
+  "ladder_monotone": true,
+  "idle_unloaded_w": 37.58676214075458,
+  "idle_unloaded_sd": 0.011027969300018295,
+  "models": {
+    "llama3.2:latest": {
+      "idle_loaded_w": 42.06519846129163,
+      "idle_loaded_sd": 0.3456369958853211,
+      "threshold_w": 43.79338344071824,
+      "request_w": 185.04068237726875,
+      "above": true,
+      "request_net_j_mean": 39.632147810858356
+    },
+    "mistral:7b-instruct-v0.3-q4_0": {
+      "idle_loaded_w": 41.45455301405378,
+      "idle_loaded_sd": 0.2774325860324246,
+      "threshold_w": 42.8417159442159,
+      "request_w": 223.86474142050616,
+      "above": true,
+      "request_net_j_mean": 69.22107330976985
+    }
+  },
+  "counter_vs_integrated_rel_diff": 0.005873080445703111,
+  "counter_update_interval_s_median": 0.11968457698822021
+}

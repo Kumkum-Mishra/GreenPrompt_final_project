@@ -1,0 +1,9 @@
+model,workload,condition,r_obs,T_out0_mean,L_star_kcp_frozen,kappa,kappa_r_minus_b,L_star_kappa
+llama3.2:latest,A,I2,0.0324,21.94749,inf,0.02317,-0.35553,inf
+llama3.2:latest,A,I3,0.50832,21.94749,3253.98431,0.02317,0.00204,2878.10914
+llama3.2:latest,B,I2,0.0939,153.97759,inf,0.02596,-0.35384,inf
+llama3.2:latest,B,I3,0.45991,153.97759,8302.19541,0.02596,0.00221,2665.11351
+mistral:7b-instruct-v0.3-q4_0,A,I2,0.0341,30.82629,inf,0.04406,-0.35478,inf
+mistral:7b-instruct-v0.3-q4_0,A,I3,0.5386,30.82629,434.20464,0.04406,0.014,420.20183
+mistral:7b-instruct-v0.3-q4_0,B,I2,0.10025,155.43034,inf,0.04744,-0.35152,inf
+mistral:7b-instruct-v0.3-q4_0,B,I3,0.49682,155.43034,500.98755,0.04744,0.01384,425.00691

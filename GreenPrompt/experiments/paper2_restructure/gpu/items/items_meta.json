@@ -1,0 +1,19 @@
+{
+  "n_per_task": 200,
+  "seed": 42,
+  "num_predict": {
+    "gsm8k": 1024,
+    "mmlu": 512,
+    "squad": 256,
+    "mbpp": 768
+  },
+  "templates": {
+    "gsm8k": "Solve the following math problem.\n\n{q}\n\nGive the final answer on the last line in the form \"Answer: <number>\".",
+    "mmlu": "Answer the following multiple-choice question.\n\n{q}\n\nA. {a}\nB. {b}\nC. {c}\nD. {d}\n\nGive the final answer on the last line in the form \"Answer: <letter>\".",
+    "squad": "Read the passage and answer the question.\n\nPassage: {ctx}\n\nQuestion: {q}\n\nGive the final answer on the last line in the form \"Answer: <short answer from the passage>\".",
+    "mbpp": "Write a Python function for the following task.\n\n{q}\n\nYour code should pass this test:\n{t}\n\nReturn the complete function in a single ```python code block."
+  },
+  "excluded_paper1_questions": 196,
+  "squad_articles": 48,
+  "items_sha256": "21c119adad795db2a0d53cd742498f99bac9f0eee3cc7a4494a9c34ac2289b26"
+}

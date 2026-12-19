@@ -1,0 +1,15 @@
+# Core API (v2 platform + legacy endpoints with the rule-based optimizer)
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.5.0
+tiktoken>=0.5.0
+pyyaml>=6.0.0
+python-dotenv>=1.0.0
+numpy>=1.26.0,<2
+
+# Tests
+pytest>=7.4.0
+httpx>=0.26.0
+
+# Optional: the experimental FLAN-T5 rewriter (LLM_PROVIDER=trained_model)
+#   pip install -r requirements-optimizer.txt

@@ -1,0 +1,3 @@
+model,r2_oos,mape,mean_obs,mean_pred,decode_share,prefill_share
+llama3.2:latest,0.9971,0.0584,127.0739,124.0373,0.9873,0.0127
+mistral:7b-instruct-v0.3-q4_0,0.999,0.0271,197.0936,195.0573,0.9865,0.0135

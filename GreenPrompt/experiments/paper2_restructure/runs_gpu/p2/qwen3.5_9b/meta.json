@@ -1,0 +1,36 @@
+{
+  "model": "qwen3.5:9b",
+  "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "details": {
+    "parent_model": "model.gguf",
+    "format": "gguf",
+    "family": "qwen35",
+    "families": [
+      "qwen35"
+    ],
+    "parameter_size": "9.0B",
+    "quantization_level": "Q4_K_M",
+    "runner": "llamacpp"
+  },
+  "capabilities": [
+    "completion",
+    "vision",
+    "tools",
+    "thinking"
+  ],
+  "think_disabled": true,
+  "num_ctx": 8192,
+  "size_vram": 5862210928,
+  "gpu": {
+    "name": "NVIDIA A100-PCIE-40GB",
+    "driver": "615.78.08",
+    "vbios": "92.00.90.00.08",
+    "power_limit_w": 250.0,
+    "memory_total_gb": 42.94967296,
+    "max_sm_clock_mhz": 1410,
+    "persistence_mode": 1
+  },
+  "ollama": "ollama version is 0.40.22",
+  "started_utc": "2026-12-18T13:37:57Z",
+  "finished_utc": "2026-12-18T14:50:39Z"
+}

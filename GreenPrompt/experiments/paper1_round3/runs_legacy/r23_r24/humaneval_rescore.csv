@@ -1,0 +1,141 @@
+id,model,method,copy,old_correct,fixed_correct,extraction,has_fence,hit_cap,error
+HumanEval/135,llama3.2:latest,original,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/115,llama3.2:latest,original,1,0.0,0.0,fenced or full function,False,False,AssertionError: Error
+HumanEval/131,llama3.2:latest,original,1,0.0,0.0,fenced or full function,False,False,AssertionError
+HumanEval/55,llama3.2:latest,original,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/95,llama3.2:latest,original,1,0.0,0.0,fenced or full function,False,False,AttributeError: 'int' object has no attribute 'islower'
+HumanEval/29,llama3.2:latest,original,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/157,llama3.2:latest,original,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/51,llama3.2:latest,original,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/101,llama3.2:latest,original,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/145,llama3.2:latest,original,1,0.0,0.0,fenced or full function,False,False,AssertionError
+HumanEval/19,llama3.2:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/85,llama3.2:latest,original,1,0.0,1.0,fenced or full function,True,False,
+HumanEval/15,llama3.2:latest,original,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/66,llama3.2:latest,original,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/24,llama3.2:latest,original,1,0.0,1.0,fenced or full function,False,False,
+HumanEval/30,llama3.2:latest,original,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/132,llama3.2:latest,original,1,0.0,0.0,fenced or full function,False,False,AssertionError: This prints if this assert fails 1 (good for debugging!)
+HumanEval/105,llama3.2:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError: Error
+HumanEval/152,llama3.2:latest,original,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/16,llama3.2:latest,original,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/135,llama3.2:latest,capef_full,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/115,llama3.2:latest,capef_full,1,0.0,0.0,fenced or full function,False,False,AssertionError: Error
+HumanEval/131,llama3.2:latest,capef_full,1,0.0,0.0,fenced or full function,False,False,AssertionError
+HumanEval/55,llama3.2:latest,capef_full,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/95,llama3.2:latest,capef_full,1,0.0,0.0,fenced or full function,True,True,AssertionError: First test error: False
+HumanEval/29,llama3.2:latest,capef_full,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/157,llama3.2:latest,capef_full,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/51,llama3.2:latest,capef_full,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/101,llama3.2:latest,capef_full,1,0.0,1.0,fenced or full function,True,False,
+HumanEval/145,llama3.2:latest,capef_full,1,0.0,0.0,fenced or full function,False,False,AssertionError
+HumanEval/19,llama3.2:latest,capef_full,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/85,llama3.2:latest,capef_full,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/15,llama3.2:latest,capef_full,1,0.0,1.0,fenced or full function,True,False,
+HumanEval/66,llama3.2:latest,capef_full,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/24,llama3.2:latest,capef_full,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/30,llama3.2:latest,capef_full,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/132,llama3.2:latest,capef_full,1,0.0,0.0,fenced or full function,False,False,AssertionError: This prints if this assert fails 1 (good for debugging!)
+HumanEval/105,llama3.2:latest,capef_full,1,0.0,0.0,fenced or full function,True,True,AssertionError: Error
+HumanEval/152,llama3.2:latest,capef_full,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/16,llama3.2:latest,capef_full,1,1.0,1.0,fenced or full function,False,False,
+HumanEval/135,llama3.2:latest,capef_full,2,1.0,1.0,fenced or full function,False,False,
+HumanEval/115,llama3.2:latest,capef_full,2,0.0,0.0,fenced or full function,False,False,AssertionError: Error
+HumanEval/131,llama3.2:latest,capef_full,2,0.0,0.0,fenced or full function,False,False,AssertionError
+HumanEval/55,llama3.2:latest,capef_full,2,0.0,1.0,fenced or full function,True,True,
+HumanEval/95,llama3.2:latest,capef_full,2,0.0,0.0,fenced or full function,True,True,AssertionError: First test error: False
+HumanEval/29,llama3.2:latest,capef_full,2,1.0,1.0,fenced or full function,False,False,
+HumanEval/157,llama3.2:latest,capef_full,2,1.0,1.0,fenced or full function,False,False,
+HumanEval/51,llama3.2:latest,capef_full,2,0.0,1.0,fenced or full function,True,True,
+HumanEval/101,llama3.2:latest,capef_full,2,0.0,1.0,fenced or full function,True,False,
+HumanEval/145,llama3.2:latest,capef_full,2,0.0,0.0,fenced or full function,False,False,AssertionError
+HumanEval/19,llama3.2:latest,capef_full,2,0.0,1.0,fenced or full function,True,True,
+HumanEval/85,llama3.2:latest,capef_full,2,0.0,1.0,fenced or full function,True,True,
+HumanEval/15,llama3.2:latest,capef_full,2,0.0,1.0,fenced or full function,True,False,
+HumanEval/66,llama3.2:latest,capef_full,2,1.0,1.0,fenced or full function,False,False,
+HumanEval/24,llama3.2:latest,capef_full,2,1.0,1.0,fenced or full function,False,False,
+HumanEval/30,llama3.2:latest,capef_full,2,1.0,1.0,fenced or full function,False,False,
+HumanEval/132,llama3.2:latest,capef_full,2,0.0,0.0,fenced or full function,False,False,AssertionError: This prints if this assert fails 1 (good for debugging!)
+HumanEval/105,llama3.2:latest,capef_full,2,0.0,0.0,fenced or full function,True,True,AssertionError: Error
+HumanEval/152,llama3.2:latest,capef_full,2,0.0,1.0,fenced or full function,True,True,
+HumanEval/16,llama3.2:latest,capef_full,2,1.0,1.0,fenced or full function,False,False,
+HumanEval/135,mistral:latest,original,1,0.0,0.0,fenced or full function,True,False,AssertionError
+HumanEval/115,mistral:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError: Error
+HumanEval/131,mistral:latest,original,1,0.0,0.0,fenced or full function,True,False,AssertionError
+HumanEval/55,mistral:latest,original,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/95,mistral:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError: First test error: None
+HumanEval/29,mistral:latest,original,1,0.0,1.0,fenced or full function,True,False,
+HumanEval/157,mistral:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/51,mistral:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/101,mistral:latest,original,1,0.0,0.0,fenced or full function,True,False,AssertionError
+HumanEval/145,mistral:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/19,mistral:latest,original,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/85,mistral:latest,original,1,0.0,1.0,fenced or full function,True,False,
+HumanEval/15,mistral:latest,original,1,0.0,0.0,fenced or full function,True,False,AssertionError
+HumanEval/66,mistral:latest,original,1,0.0,0.0,fenced or full function,True,False,AssertionError: Error
+HumanEval/24,mistral:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/30,mistral:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/132,mistral:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/105,mistral:latest,original,1,0.0,0.0,fenced or full function,True,True,SyntaxError: unterminated triple-quoted string literal (detected at line 33)
+HumanEval/152,mistral:latest,original,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/16,mistral:latest,original,1,0.0,1.0,fenced or full function,True,False,
+HumanEval/135,mistral:latest,capef_full,1,0.0,0.0,fenced or full function,True,False,AssertionError
+HumanEval/115,mistral:latest,capef_full,1,0.0,0.0,fenced or full function,True,True,NameError: name 'math' is not defined
+HumanEval/131,mistral:latest,capef_full,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/55,mistral:latest,capef_full,1,0.0,1.0,fenced or full function,True,False,
+HumanEval/95,mistral:latest,capef_full,1,0.0,0.0,fenced or full function,True,False,AttributeError: 'int' object has no attribute 'islower'
+HumanEval/29,mistral:latest,capef_full,1,0.0,1.0,fenced or full function,True,False,
+HumanEval/157,mistral:latest,capef_full,1,0.0,0.0,fenced or full function,True,False,AssertionError
+HumanEval/51,mistral:latest,capef_full,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/101,mistral:latest,capef_full,1,0.0,0.0,fenced or full function,True,False,AssertionError
+HumanEval/145,mistral:latest,capef_full,1,0.0,0.0,fenced or full function,True,False,AssertionError
+HumanEval/19,mistral:latest,capef_full,1,0.0,0.0,fenced or full function,True,False,KeyError: 3
+HumanEval/85,mistral:latest,capef_full,1,0.0,1.0,fenced or full function,True,False,
+HumanEval/15,mistral:latest,capef_full,1,0.0,1.0,fenced or full function,True,False,
+HumanEval/66,mistral:latest,capef_full,1,0.0,0.0,fenced or full function,True,True,AssertionError: Error
+HumanEval/24,mistral:latest,capef_full,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/30,mistral:latest,capef_full,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/132,mistral:latest,capef_full,1,0.0,0.0,fenced or full function,True,False,AssertionError
+HumanEval/105,mistral:latest,capef_full,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/152,mistral:latest,capef_full,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/16,mistral:latest,capef_full,1,0.0,1.0,fenced or full function,True,False,
+HumanEval/135,llama2:latest,original,1,0.0,0.0,fenced or full function,True,True,SyntaxError: invalid syntax
+HumanEval/115,llama2:latest,original,1,0.0,0.0,fenced or full function,False,True,SyntaxError: invalid decimal literal
+HumanEval/131,llama2:latest,original,1,0.0,0.0,continuation,False,True,SyntaxError: invalid syntax
+HumanEval/55,llama2:latest,original,1,0.0,0.0,continuation,False,True,SyntaxError: unterminated string literal (detected at line 12)
+HumanEval/95,llama2:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError: Second test error: True
+HumanEval/29,llama2:latest,original,1,0.0,0.0,fenced or full function,False,True,SyntaxError: expected ':'
+HumanEval/157,llama2:latest,original,1,0.0,0.0,fenced or full function,True,True,SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+HumanEval/51,llama2:latest,original,1,0.0,0.0,fenced or full function,False,True,SyntaxError: invalid syntax
+HumanEval/101,llama2:latest,original,1,0.0,0.0,fenced or full function,False,True,SyntaxError: invalid syntax
+HumanEval/145,llama2:latest,original,1,0.0,0.0,fenced or full function,False,True,SyntaxError: invalid syntax
+HumanEval/19,llama2:latest,original,1,0.0,0.0,fenced or full function,True,True,SyntaxError: invalid syntax
+HumanEval/85,llama2:latest,original,1,0.0,0.0,fenced or full function,False,True,SyntaxError: invalid syntax
+HumanEval/15,llama2:latest,original,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/66,llama2:latest,original,1,0.0,0.0,fenced or full function,False,False,SyntaxError: invalid syntax
+HumanEval/24,llama2:latest,original,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/30,llama2:latest,original,1,0.0,0.0,fenced or full function,True,True,SyntaxError: invalid syntax
+HumanEval/132,llama2:latest,original,1,0.0,0.0,fenced or full function,False,True,SyntaxError: invalid character '➞' (U+279E)
+HumanEval/105,llama2:latest,original,1,0.0,0.0,fenced or full function,True,True,SyntaxError: invalid syntax
+HumanEval/152,llama2:latest,original,1,0.0,0.0,continuation,False,True,IndentationError: unindent does not match any outer indentation level
+HumanEval/16,llama2:latest,original,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/135,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,False,True,SyntaxError: invalid syntax
+HumanEval/115,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,False,True,TypeError: unsupported operand type(s) for ** or pow(): 'list' and 'int'
+HumanEval/131,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/55,llama2:latest,capef_full,1,0.0,0.0,continuation,True,True,SyntaxError: unterminated string literal (detected at line 13)
+HumanEval/95,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,True,True,AssertionError: Second test error: True
+HumanEval/29,llama2:latest,capef_full,1,0.0,1.0,fenced or full function,True,True,
+HumanEval/157,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,False,False,SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+HumanEval/51,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,False,True,SyntaxError: invalid syntax
+HumanEval/101,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,False,False,SyntaxError: invalid syntax
+HumanEval/145,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,False,True,SyntaxError: invalid syntax
+HumanEval/19,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,True,True,SyntaxError: invalid syntax
+HumanEval/85,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,True,False,NameError: name 'odd' is not defined. Did you mean: 'add'?
+HumanEval/15,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,False,False,SyntaxError: invalid syntax
+HumanEval/66,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,False,False,SyntaxError: invalid syntax
+HumanEval/24,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,True,True,AssertionError
+HumanEval/30,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,True,False,SyntaxError: invalid syntax
+HumanEval/132,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,False,True,SyntaxError: '(' was never closed
+HumanEval/105,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,True,True,SyntaxError: invalid syntax
+HumanEval/152,llama2:latest,capef_full,1,0.0,0.0,fenced or full function,False,True,SyntaxError: invalid syntax
+HumanEval/16,llama2:latest,capef_full,1,0.0,1.0,fenced or full function,True,True,

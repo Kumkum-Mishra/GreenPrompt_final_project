@@ -1,0 +1,20 @@
+{
+ "tau_accuracy_strict_vs_lenient":0.7222222222,
+ "tau_Ecorrect_strict_vs_lenient":0.978021978,
+ "max_accuracy_gain_pp":12.0,
+ "model_max_gain":"llama3.2:3b",
+ "pareto_strict":[
+  "gemma4:26b",
+  "llama3.2:3b",
+  "qwen3:30b-a3b-instruct-2507-q4_K_M"
+ ],
+ "pareto_lenient":[
+  "gemma4:26b",
+  "llama3.2:3b",
+  "qwen3:30b-a3b-instruct-2507-q4_K_M"
+ ],
+ "pick_strict":"qwen3:30b-a3b-instruct-2507-q4_K_M",
+ "pick_lenient":"qwen3:30b-a3b-instruct-2507-q4_K_M",
+ "Ecorrect_spread_strict":7.4260800092,
+ "Ecorrect_spread_lenient":8.6041746147
+}

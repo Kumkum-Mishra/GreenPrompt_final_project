@@ -1,0 +1,39 @@
+{
+  "gpu": {
+    "name": "NVIDIA A100-PCIE-40GB",
+    "driver": "580.126.09",
+    "vbios": "92.00.25.00.08",
+    "power_limit_w": 250.0,
+    "memory_total_gb": 42.94967296,
+    "max_sm_clock_mhz": 1410,
+    "persistence_mode": 1
+  },
+  "ollama_version": "ollama version is 0.40.22",
+  "models": {
+    "llama3.2:latest": "dde5aa3fc5ff",
+    "mistral:7b-instruct-v0.3-q4_0": "ff82381e2bea"
+  },
+  "num_ctx": 16384,
+  "lengths": [
+    50,
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    8000
+  ],
+  "num_predict": [
+    1,
+    16,
+    64,
+    256,
+    512
+  ],
+  "n_texts": 3,
+  "min_reps": 5,
+  "min_seconds": 3.0,
+  "task_suffix": "\n\nTask: ignore the text above. Count upward from one, writing every number in English words, separated by commas. Do not stop.",
+  "started_utc": "2026-12-16T18:49:31Z",
+  "finished_utc": "2026-12-16T19:43:51Z"
+}

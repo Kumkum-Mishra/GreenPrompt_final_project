@@ -1,0 +1,35 @@
+{
+  "model": "gemma3:12b",
+  "digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+  "details": {
+    "parent_model": "dhiltgen/gemma3:12b-it-q4_K_M-llamacpp",
+    "format": "gguf",
+    "family": "gemma3",
+    "families": [
+      "gemma3",
+      "clip"
+    ],
+    "parameter_size": "11.8B",
+    "quantization_level": "Q4_K_M",
+    "runner": "llamacpp"
+  },
+  "capabilities": [
+    "completion",
+    "vision"
+  ],
+  "think_disabled": false,
+  "num_ctx": 8192,
+  "size_vram": 8380733193,
+  "gpu": {
+    "name": "NVIDIA A100-PCIE-40GB",
+    "driver": "615.78.08",
+    "vbios": "92.00.90.00.08",
+    "power_limit_w": 250.0,
+    "memory_total_gb": 42.94967296,
+    "max_sm_clock_mhz": 1410,
+    "persistence_mode": 0
+  },
+  "ollama": "ollama version is 0.40.22",
+  "started_utc": "2026-12-18T14:53:25Z",
+  "finished_utc": "2026-12-18T16:04:57Z"
+}

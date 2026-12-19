@@ -1,0 +1,194 @@
+{
+  "gold30_mean_tokens": [
+    {
+      "method": "original",
+      "chars": 73.2,
+      "cl100k": 18.2,
+      "llama32": 18.2,
+      "longer_than_original": 0,
+      "shorter_than_original": 0
+    },
+    {
+      "method": "simple",
+      "chars": 70.2,
+      "cl100k": 17.6,
+      "llama32": 17.6,
+      "longer_than_original": 0,
+      "shorter_than_original": 5
+    },
+    {
+      "method": "llmlingua2",
+      "chars": 45.9,
+      "cl100k": 9.9,
+      "llama32": 9.9,
+      "longer_than_original": 0,
+      "shorter_than_original": 30
+    },
+    {
+      "method": "capef",
+      "chars": 134.5,
+      "cl100k": 33.5,
+      "llama32": 33.5,
+      "longer_than_original": 26,
+      "shorter_than_original": 3
+    }
+  ],
+  "gold30_capef_adds_words_share": 1.0,
+  "gold30_capef_added_sentence_share": 1.0,
+  "gold30_top_added_sentences": [
+    [
+      "Be direct; no preamble.",
+      14
+    ],
+    [
+      "No fluff.",
+      14
+    ],
+    [
+      "Respond in at most 60 words.",
+      13
+    ],
+    [
+      "No preamble.",
+      6
+    ],
+    [
+      "Answer in at most 100 words.",
+      4
+    ],
+    [
+      "Use at most 5 short bullet points.",
+      4
+    ],
+    [
+      "Use simple language a beginner can understand.",
+      4
+    ],
+    [
+      "Return code only; no prose explanation.",
+      4
+    ]
+  ],
+  "pilot_prompt_tokens": [
+    {
+      "benchmark": "gsm8k",
+      "n": 50,
+      "orig_cl100k": 56.7,
+      "capef_cl100k": 73.1,
+      "n_capef_longer": 50,
+      "n_over_128_t5": 0,
+      "n_capef_identical": 0
+    },
+    {
+      "benchmark": "humaneval",
+      "n": 20,
+      "orig_cl100k": 118.9,
+      "capef_cl100k": 118.0,
+      "n_capef_longer": 0,
+      "n_over_128_t5": 11,
+      "n_capef_identical": 20
+    }
+  ],
+  "pilot_top_added_sentences": {
+    "gsm8k": [
+      [
+        "Respond in at most 60 words.",
+        40
+      ],
+      [
+        "Be direct; no preamble.",
+        38
+      ],
+      [
+        "No fluff.",
+        38
+      ],
+      [
+        "Answer in at most 100 words.",
+        3
+      ],
+      [
+        "Use at most 5 short bullet points.",
+        3
+      ]
+    ],
+    "humaneval": []
+  },
+  "humaneval_old_vs_fixed": [
+    {
+      "model": "llama2:latest",
+      "method": "capef_full",
+      "n": 20,
+      "old": 0.0,
+      "fixed": 0.1,
+      "fenced": 0.5,
+      "cap_hit": 0.7
+    },
+    {
+      "model": "llama2:latest",
+      "method": "original",
+      "n": 20,
+      "old": 0.0,
+      "fixed": 0.1,
+      "fenced": 0.45,
+      "cap_hit": 0.95
+    },
+    {
+      "model": "llama3.2:latest",
+      "method": "capef_full",
+      "n": 20,
+      "old": 0.35,
+      "fixed": 0.7,
+      "fenced": 0.45,
+      "cap_hit": 0.35
+    },
+    {
+      "model": "llama3.2:latest",
+      "method": "original",
+      "n": 20,
+      "old": 0.35,
+      "fixed": 0.65,
+      "fenced": 0.35,
+      "cap_hit": 0.3
+    },
+    {
+      "model": "mistral:latest",
+      "method": "capef_full",
+      "n": 20,
+      "old": 0.0,
+      "fixed": 0.45,
+      "fenced": 1.0,
+      "cap_hit": 0.4
+    },
+    {
+      "model": "mistral:latest",
+      "method": "original",
+      "n": 20,
+      "old": 0.0,
+      "fixed": 0.3,
+      "fenced": 1.0,
+      "cap_hit": 0.6
+    }
+  ],
+  "humaneval_fixed_mcnemar": [
+    {
+      "model": "llama2:latest",
+      "orig_right_capef_wrong": 1,
+      "orig_wrong_capef_right": 1,
+      "mcnemar_exact_p": 1.0
+    },
+    {
+      "model": "llama3.2:latest",
+      "orig_right_capef_wrong": 0,
+      "orig_wrong_capef_right": 1,
+      "mcnemar_exact_p": 1.0
+    },
+    {
+      "model": "mistral:latest",
+      "orig_right_capef_wrong": 1,
+      "orig_wrong_capef_right": 4,
+      "mcnemar_exact_p": 0.375
+    }
+  ],
+  "run_order_and_loading": "From round2_public_benchmark.py: for each model (llama3.2, mistral, llama2), all original prompts ran as one CodeCarbon batch, then all CAPEF prompts as a second batch; no warm-up request; Ollama loads the model on the first request, so model loading fell inside the first (original) batch of each model. Tracking mode was 'process', which measures the Python client, not the Ollama server."
+}

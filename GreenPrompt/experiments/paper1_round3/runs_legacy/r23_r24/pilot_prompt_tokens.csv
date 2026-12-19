@@ -1,0 +1,71 @@
+benchmark,id,orig_cl100k,capef_cl100k,orig_llama32,capef_llama32,orig_t5_with_prefix,over_128_t5,capef_identical,capef_added_sentences
+gsm8k,gsm8k_0000,112,140,112,140,126,False,False,Compare in a short table or at most 5 bullets. | Keep the whole answer under 100 words. | Focus only on the key differences.
+gsm8k,gsm8k_0001,37,55,37,55,50,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0002,41,52,41,52,56,False,False,Answer directly in one or two sentences. | No preamble.
+gsm8k,gsm8k_0003,42,60,42,60,50,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0004,96,114,96,114,107,False,False,"On the second street, each child is joined by another child and on the third street, every child in the existing group is joined with another 2 children. | Respond in at most 60 words. | Be direct; no preamble. | No fluff."
+gsm8k,gsm8k_0005,32,39,32,39,44,False,False,Respond in at most 60 words.
+gsm8k,gsm8k_0006,34,45,34,45,43,False,False,Answer directly in one or two sentences. | No preamble.
+gsm8k,gsm8k_0007,78,85,78,85,97,False,False,Write at most 150 words.
+gsm8k,gsm8k_0008,41,59,41,59,47,False,False,Vincent can buy flowers in packages of 3 for $2.50 or in packages with 2 for $1. | Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0009,52,69,52,69,66,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0010,98,106,98,106,108,False,False,"Sara babysits the neighbor's kids 4 times, earning $5 each time she babysit them. | Her parents pay her $4 each time they mows the lawn. | Respond in at most 60 words. | Be direct; no preamble. | No fluff."
+gsm8k,gsm8k_0011,41,58,41,58,58,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0012,34,52,34,52,44,False,False,Jillian's handbag cost $20 less than 3 times as much as her shoe cost. | Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0013,56,74,56,74,74,False,False,"Two days later, the cost offilling each balloon was increased by $20. | Respond in at most 60 words. | Be direct; no preamble. | No fluff."
+gsm8k,gsm8k_0014,70,88,70,88,80,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0015,63,81,63,81,79,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0016,52,68,52,68,59,False,False,"If the orchids have 5 petals and daisi have 10 petals, how many more petals do the daisy have compared to the orchid? | Respond in at most 60 words. | Be direct; no preamble. | No fluff."
+gsm8k,gsm8k_0017,33,39,33,39,40,False,False,Respond in at most 60 words.
+gsm8k,gsm8k_0018,50,68,50,68,60,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0019,31,49,31,49,44,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0020,80,96,80,96,91,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0021,32,50,32,50,40,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0022,61,79,61,79,69,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0023,74,92,74,92,84,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0024,72,90,72,90,95,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0025,58,65,58,65,70,False,False,Write at most 150 words.
+gsm8k,gsm8k_0026,53,71,53,71,64,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0027,39,57,39,57,48,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0028,58,76,58,76,74,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0029,53,70,53,70,67,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0030,29,47,29,47,41,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0031,51,67,51,67,55,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0032,30,48,30,48,43,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0033,52,68,52,68,63,False,False,"She trades 3 sapphireas for two rubies. | If sapphirens are worth $800 and rubies are worth $1200, how much money are all her jewels worth? | Respond in at most 60 words. | Be direct; no preamble. | No fluff."
+gsm8k,gsm8k_0034,83,101,83,101,93,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0035,33,58,33,58,45,False,False,What is the total dollar amount in a stack that contains two thirds of the pennies into the cup? | Answer in at most 100 words. | Use at most 5 short bullet points. | Use simple language a beginner can understand.
+gsm8k,gsm8k_0036,75,92,75,92,82,False,False,"Solo has to read 4 pages from his Science textbook, 20 pages from its Social Studies textbook, 7 pages from her History textbook and 8 pages from their Geography textbook. | Respond in at most 60 words. | Be direct; no preamble. | No fluff."
+gsm8k,gsm8k_0037,65,83,65,83,73,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0038,69,83,69,83,77,False,False,Heather's razors come 4 to a pack and cost $4.00 per pack. | Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0039,53,71,53,71,67,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0040,69,80,69,80,80,False,False,"Give the final answer first, then a short solution."
+gsm8k,gsm8k_0041,61,82,61,82,62,False,False,"What is the total area, in square feet, of the home? | Answer in at most 100 words. | Use at most 5 short bullet points. | Use simple language a beginner can understand."
+gsm8k,gsm8k_0042,56,74,56,74,67,False,False,"Rayna has 60 more dollars than Kassidy, and Kassidas has 3/4 times as much money as Aurelia. | Respond in at most 60 words. | Be direct; no preamble. | No fluff."
+gsm8k,gsm8k_0043,71,89,71,89,82,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0044,72,94,72,94,93,False,False,Answer in at most 100 words. | Use at most 5 short bullet points. | Use simple language a beginner can understand.
+gsm8k,gsm8k_0045,59,77,59,77,70,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0046,66,77,66,77,78,False,False,"Give the final answer first, then a short solution."
+gsm8k,gsm8k_0047,46,64,46,64,58,False,False,He is planning to pack the apples with eight apples in a pack. | Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0048,48,63,48,63,56,False,False,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+gsm8k,gsm8k_0049,74,92,74,92,85,False,False,"He got a special introductory deal where the first 6 months were $8 a month, then it went up to the normal price of $12 amonth. | After 8 months of the normal rate, the service increased its price to $14 a week. | Respond in at most 60 words. | Be direct; no preamble. | No fluff."
+humaneval,HumanEval/135,98,97,98,97,108,False,True,
+humaneval,HumanEval/115,318,317,318,317,326,True,True,
+humaneval,HumanEval/131,66,65,66,65,86,False,True,
+humaneval,HumanEval/55,47,46,47,46,60,False,True,
+humaneval,HumanEval/95,164,163,164,163,256,True,True,
+humaneval,HumanEval/29,81,81,81,81,144,True,True,
+humaneval,HumanEval/157,103,102,103,102,123,False,True,
+humaneval,HumanEval/51,117,116,117,116,180,True,True,
+humaneval,HumanEval/101,111,110,111,110,135,True,True,
+humaneval,HumanEval/145,110,109,110,109,140,True,True,
+humaneval,HumanEval/19,99,99,99,99,156,True,True,
+humaneval,HumanEval/85,50,49,50,49,72,False,True,
+humaneval,HumanEval/15,63,62,63,62,88,False,True,
+humaneval,HumanEval/66,107,106,107,106,151,True,True,
+humaneval,HumanEval/24,47,46,47,46,70,False,True,
+humaneval,HumanEval/30,108,107,108,107,98,False,True,
+humaneval,HumanEval/132,128,127,128,127,197,True,True,
+humaneval,HumanEval/105,271,270,271,270,262,True,True,
+humaneval,HumanEval/152,225,224,225,224,232,True,True,
+humaneval,HumanEval/16,65,64,65,64,99,False,True,

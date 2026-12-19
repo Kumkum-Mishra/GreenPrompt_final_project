@@ -1,0 +1,10 @@
+{
+  "retrieved_utc": "20261218T0643Z",
+  "n_models": 472,
+  "raw_sha256": "6c9bd597bbb1665a6700c7852235237bbdf0d9d4d8cae00c1a368428ef1bc57b",
+  "catalogue_csv_sha256": "c19edc848b6cf03f406fded243db108f393c2ed1a76c3d0ef6e259a5bbc03e86",
+  "n_open_weight": 186,
+  "n_with_throughput": 0,
+  "n_with_latency": 0,
+  "n_endpoint_errors": 0
+}

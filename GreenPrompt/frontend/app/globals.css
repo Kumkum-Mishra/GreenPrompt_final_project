@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------ tokens
+   Light = warm paper; dark = chosen steps (not an inversion).
+   Series colours are the validated categorical slots (dataviz palette):
+   1 blue = dense models, 2 orange = mixture-of-experts, 3 aqua, 4 yellow.  */
+:root {
+  color-scheme: light;
+  --bg: 250 249 246;
+  --surface: 255 255 255;
+  --surface-2: 244 243 239;
+  --ink: 22 24 29;
+  --ink-2: 74 79 89;
+  --ink-3: 96 102 113;
+  --line: 228 226 220;
+  --line-strong: 200 197 189;
+  --accent: 15 110 79;
+  --accent-strong: 10 84 60;
+  --accent-soft: 226 241 234;
+  --on-accent: 255 255 255;
+  --series-1: 37 125 224;
+  --series-2: 244 114 48;
+  --series-3: 0 184 148;
+  --series-4: 242 166 0;
+  --good: 0 108 16;
+  --warn: 146 90 0;
+  --bad: 196 43 44;
+  --shadow: 22 24 29;
+  --grid: 231 231 231;
+  --axis: 194 194 194;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: 14 16 19;
+  --surface: 22 25 30;
+  --surface-2: 29 33 40;
+  --ink: 236 237 239;
+  --ink-2: 182 187 196;
+  --ink-3: 156 162 172;
+  --line: 44 49 57;
+  --line-strong: 66 72 82;
+  --accent: 74 189 145;
+  --accent-strong: 120 210 175;
+  --accent-soft: 22 52 42;
+  --on-accent: 8 22 16;
+  --series-1: 51 140 237;
+  --series-2: 231 102 36;
+  --series-3: 0 168 136;
+  --series-4: 210 142 5;
+  --good: 83 197 86;
+  --warn: 240 180 60;
+  --bad: 244 122 122;
+  --shadow: 0 0 0;
+  --grid: 48 48 48;
+  --axis: 71 71 71;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+    line-height: 1.6;
+  }
+  h1, h2, h3 {
+    @apply font-serif text-ink;
+    font-optical-sizing: auto;
+    letter-spacing: -0.01em;
+  }
+  ::selection {
+    background: rgb(var(--accent) / 0.2);
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  code, kbd, pre, samp {
+    @apply font-mono;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-2xs font-semibold uppercase tracking-[0.14em] text-accent;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+  .panel {
+    @apply rounded-lg border border-line bg-surface shadow-card;
+  }
+  .hairline {
+    @apply border-line;
+  }
+  .link {
+    @apply text-accent underline decoration-accent/30 underline-offset-[3px] transition-colors hover:decoration-accent;
+  }
+  .prose-body {
+    @apply max-w-prose text-[0.975rem] leading-7 text-ink-2;
+  }
+  .prose-body p + p {
+    @apply mt-4;
+  }
+  .prose-body strong {
+    @apply font-semibold text-ink;
+  }
+}
+
+/* Grid children may shrink below their content width, so a wide table or
+   equation scrolls inside its own box instead of widening the page. */
+.grid > * {
+  min-width: 0;
+}
+
+/* KaTeX picks up the ink colour */
+.katex {
+  font-size: 1.08em;
+  color: rgb(var(--ink));
+}
+.katex-display {
+  margin: 0;
+  font-size: 1.18em;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+@media (max-width: 640px) {
+  .katex-display {
+    font-size: 1em;
+  }
+}
+
+/* Recharts: let tokens drive chart chrome */
+.recharts-cartesian-grid line {
+  stroke: rgb(var(--grid));
+}
+.recharts-cartesian-axis-line,
+.recharts-cartesian-axis-tick-line {
+  stroke: rgb(var(--axis));
+}
+.recharts-text {
+  fill: rgb(var(--ink-3));
+  font-size: 11px;
+}
+.recharts-label {
+  fill: rgb(var(--ink-2));
+}
+
+/* Range input */
+input[type="range"].range {
+  @apply h-1.5 w-full cursor-pointer appearance-none rounded-full bg-line;
+  accent-color: rgb(var(--accent));
+}
+input[type="range"].range::-webkit-slider-thumb {
+  @apply h-4 w-4 appearance-none rounded-full border-2 border-surface bg-accent shadow;
+}
+input[type="range"].range::-moz-range-thumb {
+  @apply h-4 w-4 rounded-full border-2 border-surface bg-accent shadow;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}

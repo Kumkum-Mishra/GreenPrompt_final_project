@@ -1,0 +1,3 @@
+model,n_pairs,icc_2_1,mean_abs_rel_diff
+llama3.2:latest,716,0.9842,0.051
+mistral:7b-instruct-v0.3-q4_0,716,0.99,0.0462

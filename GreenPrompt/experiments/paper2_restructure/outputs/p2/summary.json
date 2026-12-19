@@ -1,0 +1,116 @@
+{
+  "items_complete": 800,
+  "policy_choices": {
+    "always_large": "gemma4:26b",
+    "always_small": "ministral-3:3b",
+    "catalogue_gmes": "gemma4:26b",
+    "task_pick": {
+      "gsm8k": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+      "mmlu": "gemma4:26b",
+      "squad": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+      "mbpp": "qwen3:30b-a3b-instruct-2507-q4_K_M"
+    },
+    "dgmes_pick_counts": {
+      "llama3.2:3b": 609,
+      "gemma4:26b": 191
+    }
+  },
+  "holm": {
+    "H1": 0.0,
+    "H1b": 0.0,
+    "H3": 0.0,
+    "H6": 0.0,
+    "H4a": 0.00019998000199980003,
+    "H2": 0.29747025297470253
+  },
+  "p_raw": {
+    "H1": 0.0,
+    "H1b": 0.0,
+    "H2": 0.29747025297470253,
+    "H3": 0.0,
+    "H4a": 9.999000099990002e-05,
+    "H6": 0.0
+  },
+  "hypotheses": {
+    "H1": {
+      "tau": 0.2087912087912088,
+      "ci": [
+        0.18681318681318684,
+        0.23076923076923078
+      ],
+      "supported": true
+    },
+    "H1b": {
+      "tau": 0.6483516483516484,
+      "ci": [
+        0.6043956043956044,
+        0.6703296703296704
+      ],
+      "supported": true
+    },
+    "H2": {
+      "rho": 0.15198274753762903,
+      "p_one_sided": 0.29747025297470253,
+      "supported": false
+    },
+    "H3": {
+      "tau": 0.6923076923076924,
+      "ci": [
+        0.6923076923076924,
+        0.7362637362637363
+      ],
+      "supported": true
+    },
+    "H4": {
+      "rho_active_cd": 0.9359914623240068,
+      "p_one_sided": 9.999000099990002e-05,
+      "tasks_with_reversed_pair": 4,
+      "supported": true
+    },
+    "H5": {
+      "tasks_sign_correct": 4,
+      "supported": true
+    },
+    "H6": {
+      "task_policy_saving": 0.12036530387114353,
+      "task_policy_ci": [
+        0.08567833578600605,
+        0.15220924497859079
+      ],
+      "task_policy_guard": false,
+      "dgmes_minus_task_saving": 0.3684987121084651,
+      "dgmes_minus_task_ci": [
+        0.3209996679530557,
+        0.4157188532252624
+      ],
+      "supported": false
+    }
+  },
+  "mcdm_top1": {
+    "saw_minmax": "gemma4:26b",
+    "saw_log": "gemma4:26b",
+    "saw_rank": "gemma4:26b",
+    "topsis": "gemma4:26b",
+    "vikor": "gemma4:26b"
+  },
+  "models": [
+    "ministral-3:3b",
+    "llama3.2:3b",
+    "gemma3:4b",
+    "llama3.1:8b",
+    "granite4.2:8b",
+    "qwen3.5:9b",
+    "gemma3:12b",
+    "mistral-nemo:12b",
+    "phi4:14b",
+    "mistral-small3.2:24b",
+    "gemma3:27b",
+    "qwen3:30b-a3b-instruct-2507-q4_K_M",
+    "gemma4:26b",
+    "qwen3:32b"
+  ],
+  "split": {
+    "cal": 400,
+    "test": 400
+  }
+}

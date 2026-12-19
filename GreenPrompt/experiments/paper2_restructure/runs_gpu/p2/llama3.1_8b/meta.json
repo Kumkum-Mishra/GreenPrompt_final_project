@@ -1,0 +1,33 @@
+{
+  "model": "llama3.1:8b",
+  "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+      "llama"
+    ],
+    "parameter_size": "8.0B",
+    "quantization_level": "Q4_K_M"
+  },
+  "capabilities": [
+    "completion",
+    "tools"
+  ],
+  "think_disabled": false,
+  "num_ctx": 8192,
+  "size_vram": 5951214059,
+  "gpu": {
+    "name": "NVIDIA A100-PCIE-40GB",
+    "driver": "615.78.08",
+    "vbios": "92.00.90.00.08",
+    "power_limit_w": 250.0,
+    "memory_total_gb": 42.94967296,
+    "max_sm_clock_mhz": 1410,
+    "persistence_mode": 1
+  },
+  "ollama": "ollama version is 0.40.22",
+  "started_utc": "2026-12-18T11:22:16Z",
+  "finished_utc": "2026-12-18T12:22:30Z"
+}

@@ -1,0 +1,19 @@
+{
+  "gpu": {
+    "name": "NVIDIA A100-PCIE-40GB",
+    "driver": "615.78.08",
+    "vbios": "92.00.90.00.08",
+    "power_limit_w": 250.0,
+    "memory_total_gb": 42.94967296,
+    "max_sm_clock_mhz": 1410,
+    "persistence_mode": 1
+  },
+  "ollama": "ollama version is 0.40.22",
+  "digests": "NAME                             ID              SIZE      MODIFIED    \nmistral:7b-instruct-v0.3-q4_0    3944fe81ec14    4.1 GB    4 hours ago    \nllama3.2:latest                  a80c4f17acd5    2.0 GB    4 hours ago",
+  "npred": {
+    "A": 64,
+    "B": 384
+  },
+  "retest": 0.25,
+  "started_utc": "2026-12-17T09:22:21Z"
+}

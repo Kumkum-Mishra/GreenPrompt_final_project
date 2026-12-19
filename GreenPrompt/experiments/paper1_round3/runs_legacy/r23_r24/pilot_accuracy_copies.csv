@@ -1,0 +1,15 @@
+benchmark,model,method,copy,n,accuracy,mean_latency_s,mean_eval_count
+gsm8k,llama2:latest,capef_full,1,50,0.1,33.051,57.44
+gsm8k,llama2:latest,original,1,50,0.08,66.136,178.76
+gsm8k,llama3.2:latest,capef_full,1,50,0.7,21.181,77.16
+gsm8k,llama3.2:latest,capef_full,2,50,0.7,49.133,77.16
+gsm8k,llama3.2:latest,original,1,50,0.64,27.609,169.2
+gsm8k,mistral:latest,capef_full,1,50,0.22,32.838,63.78
+gsm8k,mistral:latest,original,1,50,0.42,66.863,203.88
+humaneval,llama2:latest,capef_full,1,20,0.0,95.166,227.85
+humaneval,llama2:latest,original,1,20,0.0,88.849,254.4
+humaneval,llama3.2:latest,capef_full,1,20,0.35,439.856,193.4
+humaneval,llama3.2:latest,capef_full,2,20,0.35,37.68,193.4
+humaneval,llama3.2:latest,original,1,20,0.35,34.238,172.85
+humaneval,mistral:latest,capef_full,1,20,0.0,85.111,225.3
+humaneval,mistral:latest,original,1,20,0.0,95.51,236.1

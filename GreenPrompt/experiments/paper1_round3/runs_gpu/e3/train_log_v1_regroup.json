@@ -1,0 +1,36 @@
+{
+  "mode": "v1_regroup",
+  "cfg": {
+    "max_in": 128,
+    "max_tgt": 96,
+    "epochs": 3,
+    "bs": 16,
+    "lr": 0.0003,
+    "patience": null
+  },
+  "n_train": 8020,
+  "n_val": 1007,
+  "n_train_groups": 825,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.05943569663306327,
+      "val_loss": 0.024067972297270646,
+      "elapsed_s": 44.421923875808716
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0071304100389366016,
+      "val_loss": 0.02747260873855522,
+      "elapsed_s": 83.44804668426514
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.004067336257702051,
+      "val_loss": 0.029629045907263816,
+      "elapsed_s": 123.4570038318634
+    }
+  ],
+  "best_val_loss": 0.024067972297270646,
+  "train_seconds": 123.45715188980103
+}

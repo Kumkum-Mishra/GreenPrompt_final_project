@@ -1,0 +1,15 @@
+openrouter_id,ollama_tag,family,params_B,active_params_B,context_length,price_in_per_M,price_out_per_M,median_ep_price_out_per_M,n_endpoints,quantizations,note
+mistralai/ministral-3b-2512,ministral-3:3b,Mistral,3.0,3.0,131072,0.1,0.1,0.1,1,unknown,
+meta-llama/llama-3.2-3b-instruct,llama3.2:3b,Llama,3.2,3.2,131072,0.05,0.33,0.33,1,bf16,also in Paper 1
+google/gemma-3-4b-it,gemma3:4b,Gemma,4.0,4.0,131072,0.05,0.1,0.09,4,bf16,
+meta-llama/llama-3.1-8b-instruct,llama3.1:8b,Llama,8.0,8.0,131072,0.05,0.08,0.15,4,bf16;fp8;unknown,
+ibm-granite/granite-4.2-8b,granite4.2:8b,Granite,8.0,8.0,131072,0.06,0.15,0.15,1,bf16,
+qwen/qwen3.5-9b,qwen3.5:9b,Qwen,9.0,9.0,262144,0.063,0.092,0.15,10,bf16;fp4;fp8;unknown,hybrid thinking: run with thinking off
+google/gemma-3-12b-it,gemma3:12b,Gemma,12.0,12.0,131072,0.05,0.15,0.1875,4,bf16;int4,
+mistralai/mistral-nemo,mistral-nemo:12b,Mistral,12.0,12.0,131072,0.029,0.03,0.03,5,fp8;int4,
+microsoft/phi-4,phi4:14b,Phi,14.0,14.0,16384,0.07,0.14,0.126,2,bf16,
+mistralai/mistral-small-3.2-24b-instruct,mistral-small3.2:24b,Mistral,24.0,24.0,131072,0.075,0.2,0.25,4,bf16;fp8,
+google/gemma-3-27b-it,gemma3:27b,Gemma,27.0,27.0,131072,0.08,0.16,0.24,5,fp8,
+qwen/qwen3-30b-a3b-instruct-2507,qwen3:30b-a3b-instruct-2507-q4_K_M,Qwen,30.0,3.0,262144,0.1,0.3,0.3,2,fp8,"mixture of experts, 3B active"
+google/gemma-4-26b-a4b-it,gemma4:26b,Gemma,26.0,4.0,262144,0.032878,0.120553,0.3,14,bf16;fp4;fp8;int4;unknown,"mixture of experts, 4B active"
+qwen/qwen3-32b,qwen3:32b,Qwen,32.0,32.0,131072,0.08,0.28,0.4,5,fp8,hybrid thinking: run with thinking off

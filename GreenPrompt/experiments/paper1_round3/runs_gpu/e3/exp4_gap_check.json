@@ -1,0 +1,16 @@
+{
+  "n_exp3_flant5": 200,
+  "n_exp4": 200,
+  "n_shared_prompts": 200,
+  "same_original_token_counts": 1.0,
+  "exp3_flant5_mean_per_prompt_pct": 26.93,
+  "exp3_flant5_pooled_pct": 25.36,
+  "exp4_pipeline_mean_per_prompt_pct": 16.35,
+  "exp4_pipeline_pooled_pct": 13.3,
+  "same_output_text": 0.415,
+  "pipeline_output_longer_than_top_beam": 96,
+  "pipeline_output_shorter_than_top_beam": 15,
+  "constraint_suffix_in_pipeline_outputs": 7,
+  "constraint_suffix_in_originals": 4,
+  "constraint_suffix_in_flant5_outputs": 4
+}

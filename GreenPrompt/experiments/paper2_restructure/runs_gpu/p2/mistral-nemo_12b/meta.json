@@ -1,0 +1,33 @@
+{
+  "model": "mistral-nemo:12b",
+  "digest": "e7e06d107c6c86ed0cf45445f1790720b5092149c4c95f4d965844e9afbfdc89",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+      "llama"
+    ],
+    "parameter_size": "12.2B",
+    "quantization_level": "Q4_0"
+  },
+  "capabilities": [
+    "completion",
+    "tools"
+  ],
+  "think_disabled": false,
+  "num_ctx": 8192,
+  "size_vram": 8305361551,
+  "gpu": {
+    "name": "NVIDIA A100-PCIE-40GB",
+    "driver": "615.78.08",
+    "vbios": "92.00.90.00.08",
+    "power_limit_w": 250.0,
+    "memory_total_gb": 42.94967296,
+    "max_sm_clock_mhz": 1410,
+    "persistence_mode": 0
+  },
+  "ollama": "ollama version is 0.40.22",
+  "started_utc": "2026-12-18T16:07:39Z",
+  "finished_utc": "2026-12-18T17:06:09Z"
+}

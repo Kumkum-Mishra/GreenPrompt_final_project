@@ -1,0 +1,13 @@
+model,workload,condition,observed_break_even_level,r_observed,levels_with_S_ci_above_0,a_J,b_J_per_token,c_p,cp_r_minus_b,L_star_pred_segment_tokens
+llama3.2:latest,A,I2,,0.0,,-7.17893,0.35628,0.0227,-0.35628,inf
+llama3.2:latest,A,I3,,0.50499,,5.88132,0.00973,0.0227,0.00173,3396.11679
+llama3.2:latest,A,I5,,0.48199,,,,,,
+llama3.2:latest,B,I2,,0.04737,,-7.17893,0.35628,0.0227,-0.3552,inf
+llama3.2:latest,B,I3,,0.46597,,5.88132,0.00973,0.0227,0.00085,6951.62824
+llama3.2:latest,B,I5,,45.0,,,,,,
+mistral:7b-instruct-v0.3-q4_0,A,I2,,0.0,,-7.17893,0.35628,0.04322,-0.35628,inf
+mistral:7b-instruct-v0.3-q4_0,A,I3,,0.53221,,5.88132,0.00973,0.04322,0.01327,443.23051
+mistral:7b-instruct-v0.3-q4_0,A,I5,,0.58726,,,,,,
+mistral:7b-instruct-v0.3-q4_0,B,I2,,0.05263,,-7.17893,0.35628,0.04322,-0.354,inf
+mistral:7b-instruct-v0.3-q4_0,B,I3,,0.50258,,5.88132,0.00973,0.04322,0.01199,490.58341
+mistral:7b-instruct-v0.3-q4_0,B,I5,,62.0,,,,,,

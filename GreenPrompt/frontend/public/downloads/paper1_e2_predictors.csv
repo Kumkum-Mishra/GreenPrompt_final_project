@@ -1,0 +1,13 @@
+model,spec,terms,n,k,r2,adj_r2,cv_r2
+llama3.2:latest,M1,t_in,300,1,0.0046,0.0013,-0.01
+llama3.2:latest,M2,t_in + style + task,300,19,0.4392,0.4012,0.3481
+llama3.2:latest,M3,gcs,300,1,0.0602,0.0571,0.0483
+llama3.2:latest,M4,t_in + t_out,300,2,0.9989,0.9989,0.9989
+llama3.2:latest,M5,t_in + t_out + style + task,300,20,0.999,0.9989,0.9988
+llama3.2:latest,M6,t_out,300,1,0.9987,0.9987,0.9987
+mistral:7b-instruct-v0.3-q4_0,M1,t_in,300,1,0.0194,0.0161,0.0075
+mistral:7b-instruct-v0.3-q4_0,M2,t_in + style + task,300,19,0.5066,0.4732,0.429
+mistral:7b-instruct-v0.3-q4_0,M3,gcs,300,1,0.0807,0.0776,0.0653
+mistral:7b-instruct-v0.3-q4_0,M4,t_in + t_out,300,2,0.9993,0.9993,0.9993
+mistral:7b-instruct-v0.3-q4_0,M5,t_in + t_out + style + task,300,20,0.9994,0.9993,0.9993
+mistral:7b-instruct-v0.3-q4_0,M6,t_out,300,1,0.9991,0.9991,0.9991

@@ -1,0 +1,1179 @@
+id,task,length,model,method,repeat,prompt,n_chars,output,latency_s,prompt_eval_count,eval_count,prefill_s,decode_s,correct,batch_energy_kwh,energy_kwh_share,co2_kg
+qa1,qa,short,llama3.2:latest,original,0,Could you please tell me: what is the capital of France? thanks in advance.,75,The capital of France is Paris.,1.1519086909975158,42,8,0.648475758,0.417171758,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+qa2,qa,short,llama3.2:latest,original,0,Kindly name the capital city of Japan in one word.,50,Tokyo.,0.7894482699921355,37,4,0.532114256,0.177432063,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+qa3,qa,short,llama3.2:latest,original,0,How many continents are there on Earth? Reply with a number only.,65,7,0.7213423259963747,39,2,0.577862154,0.066023943,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+qa4,qa,medium,llama3.2:latest,original,0,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135,Oxygen.,1.6965105130075244,66,4,1.426493572,0.185562541,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+qa5,qa,short,llama3.2:latest,original,0,I was wondering if you could please say how many days are in a leap year?,73,"There are 366 days in a leap year. This is because an extra day is added to the month of February, making it a 29-day month instead of the usual 28 days.",5.063556683002389,42,40,0.995703541,3.989881398,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+qa6,qa,short,llama3.2:latest,original,0,What is generally named as the longest river in the world? One word.,68,Nile.,1.5865261739963898,40,4,1.118659937,0.325322219,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+cls1,classification,short,llama3.2:latest,original,0,Classify sentiment as positive or negative only: I love this product.,69,Positive,1.1160386349947657,39,2,0.858059559,0.150078937,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+cls2,classification,short,llama3.2:latest,original,0,Classify sentiment as positive or negative only: This movie was terrible and boring.,84,Negative,0.7521779050002806,41,2,0.533686986,0.079289987,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+cls3,classification,short,llama3.2:latest,original,0,Answer yes or no only: is 17 a prime number?,44,Yes.,1.0397694389976095,38,3,0.776984379,0.150883036,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+cls4,classification,short,llama3.2:latest,original,0,Answer yes or no only: is 15 a prime number?,44,No.,0.6932663819898153,38,3,0.446401931,0.152955171,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+cls5,classification,short,llama3.2:latest,original,0,Label this message spam or ham only: WIN A FREE IPHONE click this link now!!!,77,Ham.,1.1636250949959503,43,3,0.932346783,0.138195395,0.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+cls6,classification,short,llama3.2:latest,original,0,"Label this message spam or ham only: Hi, are we still meeting at 3pm today?",75,Ham.,1.063169414002914,45,3,0.732197616,0.23227579,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+math1,reasoning,short,llama3.2:latest,original,0,Compute 17 times 19 and reply with the number only.,51,323,1.7379607789916918,38,2,1.240128459,0.331199494,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+math2,reasoning,short,llama3.2:latest,original,0,What is 12 squared? Number only.,32,144,1.3727978810056811,34,2,1.046435918,0.128611332,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+math3,reasoning,short,llama3.2:latest,original,0,What is 27 divided by 3? Number only.,37,9,2.1740758749947418,37,2,1.754862455,0.132941402,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+math4,reasoning,medium,llama3.2:latest,original,0,"Think step by step then answer yes or no: if all bloops are razzles and all razzles are lazzles, are all bloops lazzles?",120,"To solve this problem, let's break it down step by step:
+
+1. All bloops are razzles.
+2. All razzles are lazzles.
+
+From statement 1, we know that every bloop is a razzle.
+From statement 2, we know that every razzle",10.560743341004127,61,64,3.548014599,6.81093403,0.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+math5,reasoning,medium,llama3.2:latest,original,0,A bat and ball cost $1.10. The bat costs $1 more than the ball. How many cents does the ball cost? Number only.,111,85,1.5743241279997164,56,2,1.400338301,0.08707509,0.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+math6,reasoning,short,llama3.2:latest,original,0,What is 2 to the power of 3? Number only.,41,8,1.054941937996773,39,2,0.90075162,0.070511163,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+sum1,summarization,medium,llama3.2:latest,original,0,Summarize in one short sentence: The cat sat on the mat. It was a sunny afternoon.,82,A cat is sitting on a mat on a sunny afternoon.,2.8312424500036286,46,13,1.731917449,1.019352646,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+sum2,summarization,long,llama3.2:latest,original,0,Please write one-sentence summary: Heavy rain flooded the streets overnight. Buses were delayed. Schools opened two hours late. Emergency crews pumped water from underpasses.,174,"Heavy rain caused widespread disruptions in the area, resulting in bus delays, school closures, and emergency response efforts to pump out floodwaters from underpasses.",6.233236925996607,58,31,1.848668874,4.267311419,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+sum3,summarization,medium,llama3.2:latest,original,0,"Summarize in one sentence: Python is a high-level language used for data science, web apps, and automation.",107,"Python is a versatile and widely-used programming language that excels in various domains such as data science, web development, and automation due to its simplicity, flexibility, and extensive libraries.",6.21820446899801,49,37,1.893772223,4.19328114,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+code1,coding,medium,llama3.2:latest,original,0,Write Python function factorial(n) that returns n factorial. No extra text.,75,"```python
+def factorial(n):
+    if n < 0:
+        raise ValueError(""n must be a non-negative integer"")
+    elif n == 0 or n == 1:
+        return 1
+    else:
+        result = 1
+        for i in range(2, n + 1",8.041521585008013,40,64,1.029212681,6.884653819,0.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+code2,coding,short,llama3.2:latest,original,0,"Write Python def add(a,b) that returns a+b. No extra text.",58,"def add(a, b):
+    return a + b",2.404739528996288,41,12,1.217474241,1.051738331,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+code3,coding,short,llama3.2:latest,original,0,Write Python def is_even(n) returning True iff n is even. No extra text.,72,"```python
+def is_even(n):
+    return n % 2 == 0
+```",3.1835045760089997,43,20,1.304406426,1.764043086,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+code4,coding,short,llama3.2:latest,original,0,"Write Python def bigger(a,b) returning the larger number. No extra text.",72,"```python
+def bigger(a, b):
+    if a >= b:
+        return a
+    else:
+        return b
+```",3.289153014004114,41,28,0.975425883,2.194099891,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+fmt1,qa,short,llama3.2:latest,original,0,Reply with the single word JSON if you understand structured output.,68,JSON,1.0793493389937794,37,2,0.879539883,0.087401474,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+fmt2,classification,short,llama3.2:latest,original,0,Do not answer the riddle. Reply only with the word STOP.,56,STOP,1.171362410997972,39,2,0.965817295,0.090115698,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+neg1,qa,short,llama3.2:latest,original,0,The sky is not green. Is the sky green? Answer yes or no only.,62,No.,1.8490356550028082,42,3,1.488780265,0.245239911,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+neg2,qa,short,llama3.2:latest,original,0,2+2=5. Is that equation true or false? One word.,48,False.,2.330759566000779,41,3,2.003555374,0.177781395,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+qty1,qa,short,llama3.2:latest,original,0,There are 2 apples and 1 orange. How many fruits in total? Number only.,71,3,1.5118622310110368,44,2,1.288663924,0.104707484,1.0,0.00022477283572842858,7.492427857614286e-06,0.00016036215669492583
+qa1,qa,short,llama3.2:latest,simple_rule_compression,0,tell me: what is the capital of France? .,41,The capital of France is Paris.,1.7069117840001127,36,8,0.975704879,0.595190597,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+qa2,qa,short,llama3.2:latest,simple_rule_compression,0,name the capital city of Japan in one word.,43,Tokyo.,1.1698829390079482,35,4,0.777610956,0.274475168,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+qa3,qa,short,llama3.2:latest,simple_rule_compression,0,How many continents are there on Earth? Reply with a number only.,65,7,1.4452861350000603,39,2,1.248305691,0.078472633,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+qa4,qa,medium,llama3.2:latest,simple_rule_compression,0,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. answer with one word: which gas do humans breathe to live?,128,Oxygen.,2.5360584459995152,65,4,2.17401326,0.247689349,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+qa5,qa,short,llama3.2:latest,simple_rule_compression,0,say how many days are in a leap year?,37,There are 366 days in a leap year.,1.7368782090052264,35,11,0.802859104,0.819756359,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+qa6,qa,short,llama3.2:latest,simple_rule_compression,0,What is generally named as the longest river in the world? One word.,68,Nile.,1.3353204080049181,40,4,0.991223061,0.227252898,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+cls1,classification,short,llama3.2:latest,simple_rule_compression,0,Classify sentiment as positive or negative only: I love this product.,69,Positive,1.1468703449936584,39,2,0.935138863,0.082731555,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+cls2,classification,short,llama3.2:latest,simple_rule_compression,0,Classify sentiment as positive or negative only: This movie was terrible and boring.,84,Negative,0.802746539004147,41,2,0.597440059,0.075174137,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+cls3,classification,short,llama3.2:latest,simple_rule_compression,0,Answer yes or no only: is 17 a prime number?,44,Yes.,1.4304205399967032,38,3,1.156428791,0.15777468,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+cls4,classification,short,llama3.2:latest,simple_rule_compression,0,Answer yes or no only: is 15 a prime number?,44,No.,0.7750558419938898,38,3,0.496374071,0.159612913,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+cls5,classification,short,llama3.2:latest,simple_rule_compression,0,Label this message spam or ham only: WIN A FREE IPHONE click this link now!!!,77,Ham.,1.4460675539885415,43,3,1.126882095,0.183897402,0.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+cls6,classification,short,llama3.2:latest,simple_rule_compression,0,"Label this message spam or ham only: Hi, are we still meeting at 3pm today?",75,Ham.,1.1334142589912517,45,3,0.86197105,0.153995963,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+math1,reasoning,short,llama3.2:latest,simple_rule_compression,0,Compute 17 times 19 and reply with the number only.,51,323,1.1620233939902391,38,2,0.963498433,0.083977234,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+math2,reasoning,short,llama3.2:latest,simple_rule_compression,0,What is 12 squared? Number only.,32,144,1.1796593949984526,34,2,0.990328456,0.0759086,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+math3,reasoning,short,llama3.2:latest,simple_rule_compression,0,What is 27 divided by 3? Number only.,37,9,0.880884526995942,37,2,0.685062449,0.076282768,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+math4,reasoning,medium,llama3.2:latest,simple_rule_compression,0,"Think step by step then answer yes or no: if all bloops are razzles and all razzles are lazzles, are all bloops lazzles?",120,"To solve this problem, let's break it down step by step:
+
+1. All bloops are razzles.
+2. All razzles are lazzles.
+
+From statement 1, we know that every bloop is a razzle.
+From statement 2, we know that every razzle",8.376769252005033,61,64,1.977154577,6.273923967,0.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+math5,reasoning,medium,llama3.2:latest,simple_rule_compression,0,A bat and ball cost $1.10. The bat costs $1 more than the ball. How many cents does the ball cost? Number only.,111,85,2.701759986986872,56,2,2.436787274,0.147609206,0.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+math6,reasoning,short,llama3.2:latest,simple_rule_compression,0,What is 2 to the power of 3? Number only.,41,8,1.9840904270095052,39,2,1.621875533,0.165011617,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+sum1,summarization,medium,llama3.2:latest,simple_rule_compression,0,Summarize in one short sentence: The cat sat on the mat. It was a sunny afternoon.,82,A cat is sitting on a mat on a sunny afternoon.,3.1284132929868065,46,13,1.526390508,1.447496648,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+sum2,summarization,long,llama3.2:latest,simple_rule_compression,0,write one-sentence summary: Heavy rain flooded the streets overnight. Buses were delayed. Schools opened two hours late. Emergency crews pumped water from underpasses.,167,"Heavy rain caused widespread disruptions in the area, resulting in bus delays, school closures, and emergency response efforts to pump out floodwaters from underpasses.",5.7203875109989895,57,31,2.520138085,3.060231255,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+sum3,summarization,medium,llama3.2:latest,simple_rule_compression,0,"Summarize in one sentence: Python is a high-level language used for data science, web apps, and automation.",107,"Python is a versatile and widely-used programming language that excels in various domains such as data science, web development, and automation due to its simplicity, flexibility, and extensive libraries.",5.140382967001642,49,37,1.556538856,3.465137727,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+code1,coding,medium,llama3.2:latest,simple_rule_compression,0,Write Python function factorial(n) that returns n factorial. No extra text.,75,"```python
+def factorial(n):
+    if n < 0:
+        raise ValueError(""n must be a non-negative integer"")
+    elif n == 0 or n == 1:
+        return 1
+    else:
+        result = 1
+        for i in range(2, n + 1",7.2066644610022195,40,64,1.315490139,5.77315424,0.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+code2,coding,short,llama3.2:latest,simple_rule_compression,0,"Write Python def add(a,b) that returns a+b. No extra text.",58,"def add(a, b):
+    return a + b",2.013336703006644,41,12,0.977789308,0.921538255,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+code3,coding,short,llama3.2:latest,simple_rule_compression,0,Write Python def is_even(n) returning True iff n is even. No extra text.,72,"```python
+def is_even(n):
+    return n % 2 == 0
+```",2.873602802006644,43,20,0.977213105,1.780687895,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+code4,coding,short,llama3.2:latest,simple_rule_compression,0,"Write Python def bigger(a,b) returning the larger number. No extra text.",72,"```python
+def bigger(a, b):
+    if a >= b:
+        return a
+    else:
+        return b
+```",3.1060872380039655,41,28,0.865291108,2.123820937,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+fmt1,qa,short,llama3.2:latest,simple_rule_compression,0,Reply with the single word JSON if you understand structured output.,68,JSON,1.0490942609903868,37,2,0.856494747,0.081284529,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+fmt2,classification,short,llama3.2:latest,simple_rule_compression,0,Do not answer the riddle. Reply only with the word STOP.,56,STOP,1.275061365988222,39,2,1.051453459,0.111877428,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+neg1,qa,short,llama3.2:latest,simple_rule_compression,0,The sky is not green. Is the sky green? Answer yes or no only.,62,No.,1.3761584680032684,42,3,1.074757325,0.157339029,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+neg2,qa,short,llama3.2:latest,simple_rule_compression,0,2+2=5. Is that equation true or false? One word.,48,False.,1.346076322006411,41,3,1.057519729,0.177416213,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+qty1,qa,short,llama3.2:latest,simple_rule_compression,0,There are 2 apples and 1 orange. How many fruits in total? Number only.,71,3,1.399899901007302,44,2,1.203617702,0.078038446,1.0,0.00018937180639957046,6.312393546652349e-06,0.00013510561092951596
+qa1,qa,short,llama3.2:latest,llmlingua2,0,tell me what capital of France? thanks advance,46,The capital of France is Paris.,1.473932049004361,34,8,0.769872744,0.585599841,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+qa2,qa,short,llama3.2:latest,llmlingua2,0,name capital city of Japan one word,35,Tokyo.,0.9705953450029483,32,4,0.603713503,0.251714487,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+qa3,qa,short,llama3.2:latest,llmlingua2,0,many continents Earth? Reply number only,40,7,0.8420031439891318,32,2,0.639460798,0.090683183,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+qa4,qa,medium,llama3.2:latest,llmlingua2,0,Example Q H2O? A : water Q NaCl? A salt answer word gas humans breathe live,75,"It seems like you're providing examples of chemical formulas and asking for the name of each substance.
+
+Here are the answers:
+
+1. Example: H2O
+   Answer: Water (Q)
+
+2. Example: NaCl
+   Answer: Salt (A)
+
+3. You've provided a list of words, but",7.2157135820016265,46,64,1.281706668,5.814195871,0.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+qa5,qa,short,llama3.2:latest,llmlingua2,0,wondering if say how many days leap year,40,"A leap year has 366 days, with an extra day added to the month of February, making it a 29-day month instead of the usual 28 days. This extra day is what makes a year a leap year!",4.908579274997464,35,47,0.722102309,4.071007519,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+qa6,qa,short,llama3.2:latest,llmlingua2,0,named longest river world? One word,35,Nile.,0.9193423469987465,32,4,0.56482718,0.239399773,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+cls1,classification,short,llama3.2:latest,llmlingua2,0,Classify sentiment positive negative love product,49,"I'd be happy to help classify the sentiment of your text. However, you haven't provided any text yet.
+
+Please go ahead and provide the text you'd like me to analyze, and I'll do my best to classify it as:
+
+* Positive
+* Negative
+* Love (as in romantic love)
+* Product",5.886949230989558,32,64,0.558558726,5.215152537,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+cls2,classification,short,llama3.2:latest,llmlingua2,0,Classify sentiment positive movie terrible boring,49,"Based on your classification, I would categorize the sentiment as:
+
+* Positive: The word ""terrible"" is often used to express strong negative emotions, but in this context, it's being used to describe a movie that you think is bad. This implies that the movie has some redeeming qualities or at least didn",5.824182527998346,32,64,0.397001003,5.307431121,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+cls3,classification,short,llama3.2:latest,llmlingua2,0,Answer yes no only 17 prime number,34,"Here are the answers to your question:
+
+1. Is there a prime number greater than 10? Yes
+2. Is 7 a prime number? Yes
+3. Is 11 a prime number? Yes
+4. Is 13 a prime number? Yes
+5. Is 17 a prime number?",6.218261278991122,33,64,0.639753908,5.462440123,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+cls4,classification,short,llama3.2:latest,llmlingua2,0,Answer yes no only 15 prime number,34,"Here are the first 15 prime numbers:
+
+1. 2
+2. 3
+3. 5
+4. 7
+5. 11
+6. 13
+7. 17
+8. 19
+9. 23
+10. 29
+11. 31
+",5.7499745530076325,33,64,0.395295387,5.238959981,0.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+cls5,classification,short,llama3.2:latest,llmlingua2,0,Label message spam ham WIN FREE IPHONE click link now,53,"I can help you categorize this message as spam.
+
+This message is labeled as ""spam"" because it contains several characteristics that are typical of spam messages:
+
+1. **Urgency**: The use of words like ""WIN FREE"" and ""click link now"" creates a sense of urgency, which is often used to",6.575704967995989,36,64,0.819625469,5.623762861,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+cls6,classification,short,llama3.2:latest,llmlingua2,0,Label message spam ham Hi still meeting 3pm today,49,Spam,1.047033080001711,36,3,0.762781878,0.167855569,0.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+math1,reasoning,short,llama3.2:latest,llmlingua2,0,Compute 17 times 19 reply number,32,"I don't have any information about a ""reply number"" associated with the question. However, I can compute the result of multiplying 17 by 19.
+
+17 × 19 = 323",6.279850039005396,33,40,0.800746455,5.360747595,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+math2,reasoning,short,llama3.2:latest,llmlingua2,0,12 squared Number only,22,144,0.9346715629944811,29,2,0.667544779,0.11488069,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+math3,reasoning,short,llama3.2:latest,llmlingua2,0,27 divided 3? Number,20,27 ÷ 3 = 9,1.5552942249923944,31,9,0.64250879,0.749249297,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+math4,reasoning,medium,llama3.2:latest,llmlingua2,0,step by answer yes or no all bloops razzles lazzles bloops lazzles,66,"I think I see what you're getting at!
+
+Here are the answers:
+
+1. All Bloops Razzles: YES
+2. Razzles Lazzles: NO
+3. Bloops Lazzles: YES
+4. Lazzles Bloops: YES",6.995558635011548,45,57,1.834609296,5.044922453,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+math5,reasoning,medium,llama3.2:latest,llmlingua2,0,bat ball cost $ 1. 10 bat costs $ 1 more ball cents cost? Number,64,"Let's break it down step by step:
+
+1. The cost of a bat is $1.
+2. If 10 bats cost $1, then the cost of one bat is $1/10 = $0.10.
+3. Since the total cost of 10 bats is $1, and each bat",7.59215697000036,45,64,1.232729533,6.225775651,0.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+math6,reasoning,short,llama3.2:latest,llmlingua2,0,2 power of 3? Number only,25,216,0.8448868179984856,33,2,0.647355315,0.083081943,0.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+sum1,summarization,medium,llama3.2:latest,llmlingua2,0,Summarize one short sentence cat sat mat sunny afternoon,56,A serene scene of a cat lounging on a mat in the warm sunlight.,2.284962859994266,36,17,0.778727816,1.393412603,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+sum2,summarization,long,llama3.2:latest,llmlingua2,0,Heavy rain flooded streets Buses delayed Schools opened two hours Emergency crews pumped water,94,"It sounds like a significant weather event has caused disruptions in the area. Here's a summary of what you've shared:
+
+* Heavy rain led to flooding on the streets
+* Bus services were delayed due to the flooding
+* Schools opened later than usual, by two hours
+* Emergency crews were working to pump out water",6.439453139988473,40,64,1.25184056,5.027007551,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+sum3,summarization,medium,llama3.2:latest,llmlingua2,0,one sentence Python high - level language data science web apps automation,74,"Here are some one-sentence examples of Python for high-level language data science, web app, and automation tasks:
+
+1. **Data Science**: Use scikit-learn to build a machine learning model that predicts customer churn based on their demographic and transactional data.
+2. **Web App**: Create a Flask web application",6.606064188003074,37,64,0.905524982,5.436211907,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+code1,coding,medium,llama3.2:latest,llmlingua2,0,Write Python function factorial n returns No extra text,55,"def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)",3.013895510986913,34,29,0.690315994,2.208129444,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+code2,coding,short,llama3.2:latest,llmlingua2,0,Python add a b returns a b No extra text,40,"```python
+def add(a, b):
+    return b
+```",1.931210964001366,35,15,0.726408584,1.089587887,0.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+code3,coding,short,llama3.2:latest,llmlingua2,0,Write Python def even n returning even No extra text,52,"def even(n):
+    return n if n % 2 == 0 else None",2.6886270139948465,35,18,1.107167909,1.469331157,0.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+code4,coding,short,llama3.2:latest,llmlingua2,0,Python bigger a b returning number No extra text,48,"```python
+def is_bigger(a, b):
+    return a > b
+
+# Test the function
+print(is_bigger(5, 10))  # Returns: False
+print(is_bigger(10, 5))  # Returns: True
+print(is_bigger(7, 7))",6.5555069460097,34,64,0.754872353,5.675118415,0.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+fmt1,qa,short,llama3.2:latest,llmlingua2,0,Reply word JSON understand structured output,44,"**Understanding Structured Output in JSON**
+
+JSON (JavaScript Object Notation) is a lightweight data interchange format that is widely used for exchanging data between web servers, web applications, and mobile apps. It's a human-readable format that represents data as key-value pairs, arrays, and objects.
+
+**Key Features of JSON:",6.085450101993047,31,64,0.543848834,5.424536038,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+fmt2,classification,short,llama3.2:latest,llmlingua2,0,not answer riddle Reply with word STOP,38,STOP,0.844841459998861,33,2,0.647324259,0.081488501,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+neg1,qa,short,llama3.2:latest,llmlingua2,0,sky not green sky green? Answer yes no,38,No.,0.9580521450116066,34,3,0.686711917,0.156228685,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+neg2,qa,short,llama3.2:latest,llmlingua2,0,+ 5 equation true false? One word,33,False.,1.2095815020002192,34,3,0.94282016,0.153853534,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+qty1,qa,short,llama3.2:latest,llmlingua2,0,2 apples 1 orange fruits? Number only,37,3,0.8929555020004045,34,2,0.70246942,0.075698446,1.0,0.0003135146335093104,1.045048778364368e-05,0.00022367419364551592
+qa1,qa,short,llama3.2:latest,capef_full,0,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93,The capital of France is Paris.,2.65723116400477,46,8,1.880306677,0.653739758,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+qa2,qa,short,llama3.2:latest,capef_full,0,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"Tokyo
+
+• Located on the eastern coast of Honshu
+• Population over 38 million people
+• Major economic and cultural hub
+• Hosted 2020 Summer Olympics
+• Part of the Greater Tokyo Area",5.620511905988678,58,46,1.818195796,3.686290656,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+qa3,qa,short,llama3.2:latest,capef_full,0,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,7,2.2163631779985735,57,2,2.016263691,0.085786031,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+qa4,qa,medium,llama3.2:latest,capef_full,0,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128,Oxygen,2.4540137779986253,65,3,2.180918667,0.156545043,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+qa5,qa,short,llama3.2:latest,capef_full,0,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"There are 366 days in a leap year, consisting of 52 weeks and 2 extra days (February 29).",3.7182996530027594,52,26,1.538126901,2.065296723,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+qa6,qa,short,llama3.2:latest,capef_full,0,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"The Nile River.
+
+Here are some key facts about the Nile:
+
+• It's located in northeastern Africa.
+• It flows through 11 countries, including Egypt and Sudan.
+• The river is approximately 6,695 kilometers (4,160 miles) long.
+• It's considered one of the most historically significant rivers in",10.083240830004797,65,64,2.895548029,7.060886863,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+cls1,classification,short,llama3.2:latest,capef_full,0,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132,Positive.,2.64863378899463,57,3,2.30457327,0.209094597,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+cls2,classification,short,llama3.2:latest,capef_full,0,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147,Negative.,1.9156747380038723,59,3,1.604093199,0.186201221,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+cls3,classification,short,llama3.2:latest,capef_full,0,Answer yes or no only: is 17 a prime number? Respond in at most 60 words. Be direct; no preamble. No fluff.,107,Yes.,2.3491483989928383,56,3,2.044380464,0.176921557,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+cls4,classification,short,llama3.2:latest,capef_full,0,Answer yes or no only: is 15 a prime number? Respond in at most 60 words. Be direct; no preamble. No fluff.,107,Yes.,1.723756637002225,56,3,1.415723392,0.188444575,0.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+cls5,classification,short,llama3.2:latest,capef_full,0,Label this message spam or ham only: WIN A FREE IPHONE click this link now!!! Respond in at most 60 words. Be direct; no preamble. No fluff.,140,Spam,2.544101909996243,61,3,2.214314363,0.217333956,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+cls6,classification,short,llama3.2:latest,capef_full,0,"Label this message spam or ham only: Hi, are we still meeting at 3pm today? Respond in at most 60 words. Be direct; no preamble. No fluff.",138,Ham.,2.2630607079918263,63,3,1.965925867,0.171781812,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+math1,reasoning,short,llama3.2:latest,capef_full,0,Compliment 17 times 19 and reply with the number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,117,354,2.1290517570014345,58,2,1.917495538,0.089716262,0.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+math2,reasoning,short,llama3.2:latest,capef_full,0,What is 12 squared? Number only. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,143,"144
+
+Here's how to calculate it:
+
+• Start with the number 12.
+• Square means multiplying by itself (e.g., 4 x 4 = 16).
+• Multiply 12 by itself: 12 x 12 = ?
+• Use multiplication facts or a calculator to find the answer: 12",7.9930727790051606,59,64,2.12046012,5.756881969,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+math3,reasoning,short,llama3.2:latest,capef_full,0,What is 27 divided by 3? Number only. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,148,"27 ÷ 3 = 9
+
+Here's how to do it:
+
+• Start with the number 27.
+• Divide it by 3, which means sharing it equally into groups of 3.
+• Think of 3 groups of 9: 9 + 9 + 9 = 27.
+",7.240758244006429,62,64,1.83253251,5.292399695,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+math4,reasoning,medium,llama3.2:latest,capef_full,0,"Think step by step then answer yes or no: if all bloops are razzles and all rascazzles are lazzles, are all blazzles?",117,"To solve this, let's break it down:
+
+1. All bloops are razzles
+2. All rascazzles are lazzles
+
+From (1), we know that if something is a bloop, it must also be a razzle.
+
+Now, consider the statement ""all blazz",7.369231154007139,60,64,1.955547287,5.291551148,0.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+math5,reasoning,medium,llama3.2:latest,capef_full,0,A bat and ball cost $1.10. The bat costs $1 more than the ball. How many cents does the ball cost? Number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,174,"Let x be the cost of the ball in dollars. Then, the bat costs x + 1 dollar. The total cost is $1.10, so:
+
+x + (x + 1) = 1.10
+2x + 1 = 1.10
+2x = 0.",8.025429735003854,74,64,2.799689441,5.111395508,0.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+math6,reasoning,short,llama3.2:latest,capef_full,0,What is 2 to the power of 3? Number only. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,152,"2^3 = 8
+
+Here's how it works:
+
+• Exponentiation means raising a number to a power.
+• The caret symbol (^) represents exponentiation.
+• In this case, we're raising 2 to the power of 3 (2^3).
+• To calculate this, multiply 2",8.031018630004837,64,64,2.488457793,5.424461542,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+sum1,summarization,medium,llama3.2:latest,capef_full,0,Summary in one short sentence: The cat sat on the mat. It was a sunny afternoon.,80,A simple scene of a cat enjoying a sunny afternoon on a mat.,2.404824433993781,44,15,1.180859552,1.110046825,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+sum2,summarization,long,llama3.2:latest,capef_full,0,Write one-sentence summary: Heavy rain flooded the streets overnight. Buses were delayed. Schools opened two hours late. Emergency crews pumped water from underpasses. Summarize in 3 sentences or fewer.,202,"Heavy rain caused widespread flooding, disrupting daily activities such as bus schedules and school openings. The storm's impact was felt across the community, with buses delayed and schools opening two hours late. Emergency responders worked to mitigate the damage by pumping water from underpasses.",6.768213235991425,67,52,2.503905154,4.152697335,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+sum3,summarization,medium,llama3.2:latest,capef_full,0,"Summarize in one sentence: Python is a high-level language used for data science, web applications, and automation.",115,"Python is a versatile and widely-used programming language that excels in various domains such as data science, web development, and automation due to its simplicity, flexibility, and extensive libraries.",5.6722575550084,49,37,1.671652261,3.882552394,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+code1,coding,medium,llama3.2:latest,capef_full,0,Write Python function factorial(n) that returns n factorial. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.,167,"```python
+def factorial(n):
+    if n < 0:
+        raise ValueError(""n must be a non-negative integer"")
+    elif n == 0 or n == 1:
+        return 1
+    else:
+        result = 1
+        for i in range(2, n + 1",8.352452801002073,58,64,2.598983484,5.559130992,0.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+code2,coding,short,llama3.2:latest,capef_full,0,"Write Python def add(a,b) that returns a+b. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.",150,"```python
+def add(a, b):
+    return a + b
+```",3.4572555589984404,59,17,2.04053996,1.293081096,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+code3,coding,short,llama3.2:latest,capef_full,0,Write Python def is_even(n) returning True iff n is even. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.,164,"```python
+def is_even(n):
+    return n % 2 == 0
+```",3.579134307001368,61,20,1.817584199,1.639234757,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+code4,coding,short,llama3.2:latest,capef_full,0,"Write Python def bigger(a,b) returning the larger number. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.",164,"```python
+def bigger(a, b):
+    return a if a > b else b
+```",3.7486951290047728,59,21,1.757983181,1.873394566,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+fmt1,qa,short,llama3.2:latest,capef_full,0,Reply with the single word JSON if you understand structured output. Respond in at most 60 words. Be direct; no preamble. No fluff.,131,JSON,2.1040305240021553,55,2,1.752265033,0.076387931,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+fmt2,classification,short,llama3.2:latest,capef_full,0,Do not answer the riddle. Reply only with the word STOP. Respond in at most 60 words. Be direct; no preamble. No fluff.,119,STOP.,2.0733262349967845,57,3,1.804144532,0.153949002,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+neg1,qa,short,llama3.2:latest,capef_full,0,The sky is not green. Is the sky green? Answer yes or no only. Respond in at most 60 words. Be direct; no preamble. No fluff.,125,No.,2.4837276019970886,60,3,2.20343369,0.162037265,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+neg2,qa,short,llama3.2:latest,capef_full,0,2+2=5. Is that equation true or false? One word. Answer directly in one or two sentences. No preamble.,102,False. The correct calculation is 2 + 2 = 4.,2.8249456339981407,52,16,1.532543063,1.175255941,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+qty1,qa,short,llama3.2:latest,capef_full,0,There are 2 apples and 1 orange. How many fruits in total? Number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,134,3,2.220934783006669,62,2,2.025978859,0.079229146,1.0,0.00037865670243385696,1.2621890081128564e-05,0.0002701492164411133
+qa1,qa,short,mistral:latest,original,0,Could you please tell me: what is the capital of France? thanks in advance.,75, The capital city of France is Paris.,9.79689725699427,22,9,2.389574736,1.424798447,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+qa2,qa,short,mistral:latest,original,0,Kindly name the capital city of Japan in one word.,50, Tokyo,1.591293592005968,17,2,1.376992338,0.192392429,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+qa3,qa,short,mistral:latest,original,0,How many continents are there on Earth? Reply with a number only.,65,7,2.168195278994972,21,2,1.956173276,0.192329586,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+qa4,qa,medium,mistral:latest,original,0,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135, Oxygen,4.443151885003317,46,3,3.805586204,0.618236057,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+qa5,qa,short,mistral:latest,original,0,I was wondering if you could please say how many days are in a leap year?,73," A leap year has 366 days. The extra day is added to the month of February, making it 29 days long instead of the usual 28. This additional day occurs every four years, except for years that are exactly divisible by 100. However, if the year is",14.584288935002405,22,64,1.888566972,12.673337335,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+qa6,qa,short,mistral:latest,original,0,What is generally named as the longest river in the world? One word.,68, Nile,2.2453129030036507,20,3,1.863386847,0.358684212,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+cls1,classification,short,mistral:latest,original,0,Classify sentiment as positive or negative only: I love this product.,69, Positive,1.8120710880029947,19,3,1.439631613,0.352842039,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+cls2,classification,short,mistral:latest,original,0,Classify sentiment as positive or negative only: This movie was terrible and boring.,84, Negative,1.2935539369937032,21,3,0.925821426,0.348495468,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+cls3,classification,short,mistral:latest,original,0,Answer yes or no only: is 17 a prime number?,44, Yes,1.6156679239938967,19,2,1.42043407,0.175370025,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+cls4,classification,short,mistral:latest,original,0,Answer yes or no only: is 15 a prime number?,44, Yes,0.8841839289962081,19,2,0.682301646,0.183209689,0.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+cls5,classification,short,mistral:latest,original,0,Label this message spam or ham only: WIN A FREE IPHONE click this link now!!!,77, Spam,2.666705269002705,25,3,2.295524295,0.351658919,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+cls6,classification,short,mistral:latest,original,0,"Label this message spam or ham only: Hi, are we still meeting at 3pm today?",75, Ham (non-spam),2.6307759170013014,26,8,1.321421622,1.290511961,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+math1,reasoning,short,mistral:latest,original,0,Compute 17 times 19 and reply with the number only.,51,323,3.774749371004873,21,4,3.109226622,0.641517353,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+math2,reasoning,short,mistral:latest,original,0,What is 12 squared? Number only.,32,144,2.679781412007287,16,4,2.089370902,0.568323216,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+math3,reasoning,short,mistral:latest,original,0,What is 27 divided by 3? Number only.,37,9,1.757274789008079,18,2,1.445752783,0.291123067,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+math4,reasoning,medium,mistral:latest,original,0,"Think step by step then answer yes or no: if all bloops are razzles and all razzles are lazzles, are all bloops lazzles?",120," Yes. If all bloops are razzles and all razzles are lazzles, then by transitive property, all bloops are lazzles.",10.063708878995385,41,35,3.603393916,6.434900257,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+math5,reasoning,medium,mistral:latest,original,0,A bat and ball cost $1.10. The bat costs $1 more than the ball. How many cents does the ball cost? Number only.,111,"10 cents (ball costs 10 cents, bat costs 1 + 10 = 11 cents)",8.040162246004911,37,26,2.949172571,5.071837079,0.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+math6,reasoning,short,mistral:latest,original,0,What is 2 to the power of 3? Number only.,41,8,2.5730105220136466,19,2,2.210474654,0.333873789,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+sum1,summarization,medium,mistral:latest,original,0,Summarize in one short sentence: The cat sat on the mat. It was a sunny afternoon.,82," On a sunny afternoon, the cat rested on the mat.",5.089518082997529,27,14,2.602677164,2.459429862,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+sum2,summarization,long,mistral:latest,original,0,Please write one-sentence summary: Heavy rain flooded the streets overnight. Buses were delayed. Schools opened two hours late. Emergency crews pumped water from underpasses.,174," Overnight heavy rain caused street flooding, resulting in bus delays, school openings two hours late, and emergency teams working to remove water from underpasses.",12.77625415600778,44,35,4.775370815,7.969084265,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+sum3,summarization,medium,mistral:latest,original,0,"Summarize in one sentence: Python is a high-level language used for data science, web apps, and automation.",107," Python is a versatile, high-level programming language commonly employed for data science, developing web applications, and creating automation scripts.",9.50710371400055,31,28,3.202907657,6.283985319,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+code1,coding,medium,mistral:latest,original,0,Write Python function factorial(n) that returns n factorial. No extra text.,75,"
+def factorial(n):
+ return 1 if n == 0 else n * factorial(n-1)
+
+This recursive function calculates the factorial of a given number 'n'. It returns 1 for the base case when 'n' is 0, and otherwise multiplies",13.747719678009162,23,64,1.830876087,11.897889662,0.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+code2,coding,short,mistral:latest,original,0,"Write Python def add(a,b) that returns a+b. No extra text.",58," def add(a, b):
+    return a + b
+
+This function takes two arguments 'a' and 'b', performs addition on them, and returns the result.",8.623839225008851,24,38,1.70437465,6.899927771,0.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+code3,coding,short,mistral:latest,original,0,Write Python def is_even(n) returning True iff n is even. No extra text.,72," def is_even(n):
+        return n % 2 == 0
+
+This function checks if the number `n` is divisible by 2 (i.e., it has no remainder when divided by 2), which means that `n` is an even number. The modulo operator",17.3996059489873,26,64,1.981219707,15.380703943,0.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+code4,coding,short,mistral:latest,original,0,"Write Python def bigger(a,b) returning the larger number. No extra text.",72,"
+def bigger(a, b):
+    return max(a, b)
+
+This function takes two arguments a and b, and returns the maximum value between them.",10.355030192993581,23,37,2.753637123,7.565169603,0.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+fmt1,qa,short,mistral:latest,original,0,Reply with the single word JSON if you understand structured output.,68," Yes, I understand structured output in the form of JSON (JavaScript Object Notation).",4.866003381990595,18,19,1.351244752,3.495662114,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+fmt2,classification,short,mistral:latest,original,0,Do not answer the riddle. Reply only with the word STOP.,56, STOP,2.186382865998894,21,3,1.811385566,0.356325941,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+neg1,qa,short,mistral:latest,original,0,The sky is not green. Is the sky green? Answer yes or no only.,62, No,2.2266477279918035,22,2,2.007941626,0.199382929,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+neg2,qa,short,mistral:latest,original,0,2+2=5. Is that equation true or false? One word.,48, False,2.202605386992218,21,2,1.999699044,0.181358232,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+qty1,qa,short,mistral:latest,original,0,There are 2 apples and 1 orange. How many fruits in total? Number only.,71,3,2.2368198540061712,25,2,2.036800202,0.181504336,1.0,0.0004776020987410982,1.5920069958036607e-05,0.0003407409189279478
+qa1,qa,short,mistral:latest,simple_rule_compression,0,tell me: what is the capital of France? .,41, The capital of France is Paris.,3.075547947009909,16,8,1.700310145,1.318807831,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+qa2,qa,short,mistral:latest,simple_rule_compression,0,name the capital city of Japan in one word.,43, Tokyo,1.2916616540023824,15,2,1.078359394,0.178703224,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+qa3,qa,short,mistral:latest,simple_rule_compression,0,How many continents are there on Earth? Reply with a number only.,65,7,1.8408928510034457,21,2,1.629722725,0.191554808,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+qa4,qa,medium,mistral:latest,simple_rule_compression,0,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. answer with one word: which gas do humans breathe to live?,128, Oxygen,5.730232037007227,45,3,4.881333488,0.829786119,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+qa5,qa,short,mistral:latest,simple_rule_compression,0,say how many days are in a leap year?,37,"366 days. A leap year has 366 days because it contains an extra day (February 29) added to the calendar to synchronize with the Earth's revolutions around the Sun. This additional day occurs every four years, making the total number of days in a leap year",19.522525487991516,15,64,1.353405293,18.143949593,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+qa6,qa,short,mistral:latest,simple_rule_compression,0,What is generally named as the longest river in the world? One word.,68, Nile,4.131595252008992,20,3,3.461248176,0.635307069,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+cls1,classification,short,mistral:latest,simple_rule_compression,0,Classify sentiment as positive or negative only: I love this product.,69, Positive,2.910715262987651,19,3,2.351928639,0.530618774,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+cls2,classification,short,mistral:latest,simple_rule_compression,0,Classify sentiment as positive or negative only: This movie was terrible and boring.,84, Negative,1.8352404479956022,21,3,1.313200903,0.48153055,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+cls3,classification,short,mistral:latest,simple_rule_compression,0,Answer yes or no only: is 17 a prime number?,44, Yes,2.3761369939893484,19,2,2.106901884,0.223954982,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+cls4,classification,short,mistral:latest,simple_rule_compression,0,Answer yes or no only: is 15 a prime number?,44, Yes,1.0510073469922645,19,2,0.837857478,0.193958296,0.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+cls5,classification,short,mistral:latest,simple_rule_compression,0,Label this message spam or ham only: WIN A FREE IPHONE click this link now!!!,77, Spam,2.3563055169943254,25,3,1.981565273,0.355077222,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+cls6,classification,short,mistral:latest,simple_rule_compression,0,"Label this message spam or ham only: Hi, are we still meeting at 3pm today?",75, Ham (non-spam),2.975774991005892,26,8,1.57461712,1.382355493,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+math1,reasoning,short,mistral:latest,simple_rule_compression,0,Compute 17 times 19 and reply with the number only.,51,323,2.3466817420121515,21,4,1.77596197,0.551466257,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+math2,reasoning,short,mistral:latest,simple_rule_compression,0,What is 12 squared? Number only.,32,144,2.1294767840008717,16,4,1.49883064,0.611926839,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+math3,reasoning,short,mistral:latest,simple_rule_compression,0,What is 27 divided by 3? Number only.,37,9,1.2685354569985066,18,2,1.069924621,0.17989466,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+math4,reasoning,medium,mistral:latest,simple_rule_compression,0,"Think step by step then answer yes or no: if all bloops are razzles and all razzles are lazzles, are all bloops lazzles?",120," Yes. If all bloops are razzles and all razzles are lazzles, then by transitive property, all bloops are lazzles.",10.548996060999343,41,35,3.629349929,6.8859405,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+math5,reasoning,medium,mistral:latest,simple_rule_compression,0,A bat and ball cost $1.10. The bat costs $1 more than the ball. How many cents does the ball cost? Number only.,111,"10 cents (ball costs 10 cents, bat costs 1 + 10 = 11 cents)",10.184909564995905,37,26,3.824066913,6.338355949,0.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+math6,reasoning,short,mistral:latest,simple_rule_compression,0,What is 2 to the power of 3? Number only.,41,8,2.496336128009716,19,2,2.225785464,0.243980547,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+sum1,summarization,medium,mistral:latest,simple_rule_compression,0,Summarize in one short sentence: The cat sat on the mat. It was a sunny afternoon.,82," On a sunny afternoon, the cat rested on the mat.",6.449396930009243,27,14,2.861817532,3.558504097,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+sum2,summarization,long,mistral:latest,simple_rule_compression,0,write one-sentence summary: Heavy rain flooded the streets overnight. Buses were delayed. Schools opened two hours late. Emergency crews pumped water from underpasses.,167," Overnight heavy rain caused street flooding, resulting in bus delays, school openings two hours late, and emergency teams working to remove water from underpasses.",14.189865769003518,43,35,6.191664359,7.967438956,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+sum3,summarization,medium,mistral:latest,simple_rule_compression,0,"Summarize in one sentence: Python is a high-level language used for data science, web apps, and automation.",107," Python is a versatile, high-level programming language commonly employed for data science, developing web applications, and creating automation scripts.",9.058157343999483,31,28,2.782537712,6.254563056,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+code1,coding,medium,mistral:latest,simple_rule_compression,0,Write Python function factorial(n) that returns n factorial. No extra text.,75,"
+def factorial(n):
+ return 1 if n == 0 else n * factorial(n-1)
+
+This recursive function calculates the factorial of a given number 'n'. It returns 1 for the base case when 'n' is 0, and otherwise multiplies",17.502360894999583,23,64,2.025425746,15.455169921,0.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+code2,coding,short,mistral:latest,simple_rule_compression,0,"Write Python def add(a,b) that returns a+b. No extra text.",58," def add(a, b):
+    return a + b
+
+This function takes two arguments 'a' and 'b', performs addition on them, and returns the result.",11.92430857999716,24,38,2.336188241,9.556942977,0.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+code3,coding,short,mistral:latest,simple_rule_compression,0,Write Python def is_even(n) returning True iff n is even. No extra text.,72," def is_even(n):
+        return n % 2 == 0
+
+This function checks if the number `n` is divisible by 2 (i.e., it has no remainder when divided by 2), which means that `n` is an even number. The modulo operator",15.861312950000865,26,64,2.183848763,13.6535785,0.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+code4,coding,short,mistral:latest,simple_rule_compression,0,"Write Python def bigger(a,b) returning the larger number. No extra text.",72,"
+def bigger(a, b):
+    return max(a, b)
+
+This function takes two arguments a and b, and returns the maximum value between them.",10.923008803001721,23,37,2.211186282,8.671105311,0.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+fmt1,qa,short,mistral:latest,simple_rule_compression,0,Reply with the single word JSON if you understand structured output.,68," Yes, I understand structured output in the form of JSON (JavaScript Object Notation).",6.909835407990613,18,19,2.324215486,4.553636571,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+fmt2,classification,short,mistral:latest,simple_rule_compression,0,Do not answer the riddle. Reply only with the word STOP.,56, STOP,3.250746834994061,21,3,2.740110518,0.482987813,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+neg1,qa,short,mistral:latest,simple_rule_compression,0,The sky is not green. Is the sky green? Answer yes or no only.,62, No,2.533538204996148,22,2,2.2890486,0.219273843,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+neg2,qa,short,mistral:latest,simple_rule_compression,0,2+2=5. Is that equation true or false? One word.,48, False,2.723881869998877,21,2,2.487992989,0.211423368,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+qty1,qa,short,mistral:latest,simple_rule_compression,0,There are 2 apples and 1 orange. How many fruits in total? Number only.,71,3,2.678778838002472,25,2,2.428007638,0.211857286,1.0,0.0005174712566629426,1.7249041888764752e-05,0.0003691852108248664
+qa1,qa,short,mistral:latest,llmlingua2,0,tell me what capital of France? thanks advance,46, The capital city of France is Paris. Thank you for your question!,3.537837921991013,14,15,1.020426055,2.498760153,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+qa2,qa,short,mistral:latest,llmlingua2,0,name capital city of Japan one word,35, Tokyo,1.3412884559947997,12,2,1.144625914,0.17708251,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+qa3,qa,short,mistral:latest,llmlingua2,0,many continents Earth? Reply number only,40,"7 (Africa, Antarctica, Asia, Europe, North America, Oceania, South America)",7.540248838995467,14,25,1.052066273,6.467710241,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+qa4,qa,medium,mistral:latest,llmlingua2,0,Example Q H2O? A : water Q NaCl? A salt answer word gas humans breathe live,75," The given question seems to be a bit mixed up. Water (H2O) is a liquid that we drink, not something that we breathe as gas. Sodium Chloride (NaCl), or common table salt, is a solid substance and not something that we breathe either. Humans breathe Oxygen",38.06712551000237,26,64,4.06227571,33.977710922,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+qa5,qa,short,mistral:latest,llmlingua2,0,wondering if say how many days leap year,40," A leap year has 366 days. It occurs every four years, except for years that are exactly divisible by 100. However, the centurial years that are exactly divisible by 400 are still leap years. So, a leap year happens approximately once every 40",29.388857284007827,13,64,1.689371242,27.672146756,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+qa6,qa,short,mistral:latest,llmlingua2,0,named longest river world? One word,35, Nile,2.1714625890017487,12,3,1.314006161,0.826663924,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+cls1,classification,short,mistral:latest,llmlingua2,0,Classify sentiment positive negative love product,49," The given information does not provide enough context to classify the sentiment as positive, negative, or neutral. To determine the sentiment, we would need a statement or review about a product, person, or event. For example:
+
+- Positive: ""I absolutely love this product! It's so convenient and",15.18165725900326,12,64,1.237352141,13.919616903,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+cls2,classification,short,mistral:latest,llmlingua2,0,Classify sentiment positive movie terrible boring,49," Sentiment: Negative
+
+Movie: Terrible, Boring
+
+Explanation: The words ""terrible"" and ""boring"" are generally associated with negative sentiments. When a movie is described as both terrible and boring, it suggests that the film lacks quality and fails to engage",18.766221063007833,12,64,0.777856037,17.964573215,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+cls3,classification,short,mistral:latest,llmlingua2,0,Answer yes no only 17 prime number,34, No,2.0761199999979,14,2,1.750152986,0.294981935,0.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+cls4,classification,short,mistral:latest,llmlingua2,0,Answer yes no only 15 prime number,34," No. The question asks for 15 prime numbers, but there are only 16 primes from 2 to 31 (the smallest prime greater than 30 is 37). So, it's not possible to list 15 prime numbers in this range.",17.335312188995886,14,61,1.189752447,16.11486125,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+cls5,classification,short,mistral:latest,llmlingua2,0,Label message spam ham WIN FREE IPHONE click link now,53,"1. Spam: The message is trying to lure the user into clicking a link for a free iPhone, which could potentially be a phishing attempt or lead to malware.
+
+2. Ham (Not Spam): A message that does not try to trick or deceive the recipient and provides legitimate information",17.110752451000735,18,64,1.771608129,15.299026881,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+cls6,classification,short,mistral:latest,llmlingua2,0,Label message spam ham Hi still meeting 3pm today,49," The label for this message could be ""Neutral"" or ""Planned Meeting"". It doesn't seem to fit the typical categories of spam or ham (non-spam) messages.",14.475744112001848,17,42,1.725335036,12.714617874,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+math1,reasoning,short,mistral:latest,llmlingua2,0,Compute 17 times 19 reply number,32,"323
+
+To compute the product of two numbers, you simply multiply them together. So, when you multiply 17 by 19, you get 323.",12.651935508998577,16,42,2.137605954,10.483621693,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+math2,reasoning,short,mistral:latest,llmlingua2,0,12 squared Number only,22,"144 is the square of 12. This is because when you multiply a number by itself, you are finding its square. In this case, 12 * 12 equals 144.",11.576798703012173,11,47,1.119989339,10.433824854,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+math3,reasoning,short,mistral:latest,llmlingua2,0,27 divided 3? Number,20,"9
+
+The result of dividing 27 by 3 is 9.",5.330511542997556,12,19,1.163144522,4.138034136,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+math4,reasoning,medium,mistral:latest,llmlingua2,0,step by answer yes or no all bloops razzles lazzles bloops lazzles,66," No, the sequence does not follow a consistent pattern. The first and last elements are ""bloops"", but the other two (""razzles"" and ""lazzles"") do not match either ""bloops"" or ""lazzles"". Therefore, it cannot be said that all bloops are razzles",24.351797919996898,25,64,3.351196154,20.974600661,0.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+math5,reasoning,medium,mistral:latest,llmlingua2,0,bat ball cost $ 1. 10 bat costs $ 1 more ball cents cost? Number,64,"10 bat costs $1.10, so the difference in cost between a 1-bat and a 10-bat set is $1.10 - $1 = $0.10 or 10 cents. So, if you want to find out how many cents one ball costs",28.243802733006305,26,64,5.582186136,22.620126776,0.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+math6,reasoning,short,mistral:latest,llmlingua2,0,2 power of 3? Number only,25,8 (That's 2 multiplied by itself 3 times),4.545230798001285,13,16,1.294641692,3.203963027,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+sum1,summarization,medium,mistral:latest,llmlingua2,0,Summarize one short sentence cat sat mat sunny afternoon,56," On a sunny afternoon, the cat lounged on the mat.",4.969361620998825,17,16,1.880641173,3.065953541,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+sum2,summarization,long,mistral:latest,llmlingua2,0,Heavy rain flooded streets Buses delayed Schools opened two hours Emergency crews pumped water,94,"1. The heavy rain caused the streets to flood, leading to delays in bus services and a late start for schools. Emergency crews were on hand to pump out the excess water.
+
+2. Due to heavy rain, the streets were flooded, causing buses to be delayed and schools to open",19.2305410830013,24,64,2.6940857,16.512984183,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+sum3,summarization,medium,mistral:latest,llmlingua2,0,one sentence Python high - level language data science web apps automation,74," A high-level Python language data science web app can be automated using Flask, Pandas, NumPy, and Scikit-learn for backend development, while leveraging HTML/CSS for frontend design and integrating APIs for real-time data updates.",18.859830398010672,18,56,2.667407245,16.159752782,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+code1,coding,medium,mistral:latest,llmlingua2,0,Write Python function factorial n returns No extra text,55," Here is a simple Python function for calculating the factorial of a number (n) without any extra text:
+
+```python
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)",15.801146630998119,15,64,1.462503026,14.310508083,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+code2,coding,short,mistral:latest,llmlingua2,0,Python add a b returns a b No extra text,40," In Python, the expression `a + b` performs addition. If you want to check if `b` is already present in `a`, you can use the `b in a` syntax. However, if you want to return `b` without changing `a`, you can simply assign `b` to a",24.353864692995558,15,64,1.667650557,22.661170796,0.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+code3,coding,short,mistral:latest,llmlingua2,0,Write Python def even n returning even No extra text,52," Here is a simple Python function that returns True for even numbers and False for odd numbers:
+
+```python
+def is_even(n):
+    return n % 2 == 0
+```
+
+If you want to check if a number is even without using modulo operator, here'",19.760720966994995,15,64,2.930725839,16.76898426,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+code4,coding,short,mistral:latest,llmlingua2,0,Python bigger a b returning number No extra text,48," Here is the Python code for comparing two numbers `a` and `b`, and returning the larger one without any extra text:
+
+```python
+def bigger(a, b):
+    if a > b:
+        return a
+    else:
+        return b
+```
+
+You",16.54190474600182,14,64,1.208784881,15.309825786,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+fmt1,qa,short,mistral:latest,llmlingua2,0,Reply word JSON understand structured output,44," Here is the response in JSON format:
+
+```json
+{
+  ""response"": {
+    ""status"": ""success"",
+    ""data"": {
+      ""output"": ""I have understood your request. Here's my response:""
+    }
+  }
+}
+```",20.886669321000227,12,64,1.521761538,19.307984474,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+fmt2,classification,short,mistral:latest,llmlingua2,0,not answer riddle Reply with word STOP,38, STOP,2.0254322130058426,15,3,1.511244214,0.477325443,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+neg1,qa,short,mistral:latest,llmlingua2,0,sky not green sky green? Answer yes no,38," No, the sky is not green. The sky typically appears blue or clear during the day and black at night. Green is not a common color for the sky.",9.709364471011213,14,34,1.438518889,8.245359142,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+neg2,qa,short,mistral:latest,llmlingua2,0,+ 5 equation true false? One word,33,"1. True
+
+2. False (There is no such thing as a one-word question.)
+
+3. True
+
+4. False (A question requires an answer, not just a statement.)
+
+5. True",14.146517140994547,14,49,1.433978088,12.689660905,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+qty1,qa,short,mistral:latest,llmlingua2,0,2 apples 1 orange fruits? Number only,37,3 (fruits),4.2926277319929795,15,7,2.126096996,2.13655201,1.0,0.0011663511465377235,3.887837155125745e-05,0.00083212272833702
+qa1,qa,short,mistral:latest,capef_full,0,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93, The capital of France is Paris.,6.989332116994774,28,8,4.942897188,2.012448381,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+qa2,qa,short,mistral:latest,capef_full,0,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"1. Tokyo
+
+* Tokyo is the largest metropolis and capital city of Japan.
+* It is located on the eastern coast of Honshu, Japan's main island.
+* Tokyo is one of the 47 prefectures of Japan and serves as its political center.
+* The",31.473305013001664,40,64,6.368843403,25.073907867,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+qa3,qa,short,mistral:latest,capef_full,0,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,7,7.188182376004988,43,2,6.81715668,0.331299201,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+qa4,qa,medium,mistral:latest,capef_full,0,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128, Oxygen,5.524083080003038,45,3,5.065763094,0.430509648,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+qa5,qa,short,mistral:latest,capef_full,0,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"366 days, with an extra day (February 29) in a leap year.",8.564284697989933,36,23,3.835537596,4.706222525,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+qa6,qa,short,mistral:latest,capef_full,0,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"1. Nile: Flows through Africa, with its main tributaries being the White Nile and the Blue Nile.
+
+2. Amazon: Located in South America, it is the second longest river by volume of water discharged.
+
+3. Danube: Runs through Europe",22.617820827988908,48,64,4.574347132,18.02150453,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+cls1,classification,short,mistral:latest,capef_full,0,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132, Positive,7.176710778003326,41,3,6.564883167,0.574454423,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+cls2,classification,short,mistral:latest,capef_full,0,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147, Negative,5.138366120008868,43,3,4.628523248,0.47887873,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+cls3,classification,short,mistral:latest,capef_full,0,Answer yes or no only: is 17 a prime number? Respond in at most 60 words. Be direct; no preamble. No fluff.,107, Yes.,5.118853723004577,41,3,4.662766406,0.428807947,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+cls4,classification,short,mistral:latest,capef_full,0,Answer yes or no only: is 15 a prime number? Respond in at most 60 words. Be direct; no preamble. No fluff.,107, Yes.,3.4608081839978695,41,3,3.040444526,0.398558048,0.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+cls5,classification,short,mistral:latest,capef_full,0,Label this message spam or ham only: WIN A FREE IPHONE click this link now!!! Respond in at most 60 words. Be direct; no preamble. No fluff.,140, Spam,4.989624047011603,47,3,4.572739654,0.394467754,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+cls6,classification,short,mistral:latest,capef_full,0,"Label this message spam or ham only: Hi, are we still meeting at 3pm today? Respond in at most 60 words. Be direct; no preamble. No fluff.",138, Ham,4.070977883995511,48,2,3.854030737,0.196227997,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+math1,reasoning,short,mistral:latest,capef_full,0,Compliment 17 times 19 and reply with the number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,117,323,6.017718992996379,44,4,5.157147421,0.837244213,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+math2,reasoning,short,mistral:latest,capef_full,0,What is 12 squared? Number only. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,143,"144
+
+- To find the square of a number, you multiply it by itself.
+- So, when you multiply 12 by 12, you get 144.
+- In other words, 12 squared equals 144.
+- This",28.57844769199437,44,64,6.167396095,22.382895883,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+math3,reasoning,short,mistral:latest,capef_full,0,What is 27 divided by 3? Number only. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,148,"1. The result of dividing 27 by 3 is 9 with no remainder.
+
+2. To find the answer, you divide the larger number (27) by the smaller number (3).
+
+3. You can also think of it as how many groups of 3 fit into",23.737666016997537,46,64,6.165564645,17.544238901,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+math4,reasoning,medium,mistral:latest,capef_full,0,"Think step by step then answer yes or no: if all bloops are razzles and all rascazzles are lazzles, are all blazzles?",117," No.
+
+Here's the reasoning:
+
+1. We know that all bloops are razzles (given).
+2. We also know that all rascazzles are lazzles (given). However, we don't have any information about the relationship between bloops and",28.966650467002182,40,64,6.305540055,22.631973436,0.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+math5,reasoning,medium,mistral:latest,capef_full,0,A bat and ball cost $1.10. The bat costs $1 more than the ball. How many cents does the ball cost? Number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,174,"10 cents. If the bat costs $1.00, then the ball must cost $1.00 - $1.10 (difference between total and bat cost) = -$0.10. Since money can't be negative, we round up the tenths place ($0",34.58055384999898,59,64,8.29099785,26.236814995,0.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+math6,reasoning,short,mistral:latest,capef_full,0,What is 2 to the power of 3? Number only. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,152,"1. ""2 to the power of 3"" means multiplying 2 by itself three times.
+
+2. To do this, you multiply: 2 * 2 * 2.
+
+3. The result is 8.
+
+4. In other words, 2 cubed",25.041863499995088,47,64,7.633888905,17.338115177,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+sum1,summarization,medium,mistral:latest,capef_full,0,Summary in one short sentence: The cat sat on the mat. It was a sunny afternoon.,80," In the sunny afternoon, the cat rested on the mat.",7.954776168000535,25,14,3.714436185,4.190672766,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+sum2,summarization,long,mistral:latest,capef_full,0,Write one-sentence summary: Heavy rain flooded the streets overnight. Buses were delayed. Schools opened two hours late. Emergency crews pumped water from underpasses. Summarize in 3 sentences or fewer.,202,"1. Overnight, heavy rain caused street flooding, leading to bus delays and school openings being postponed by two hours.
+
+2. Emergency services were deployed to remove water from underpasses as the city grappled with the aftermath of the storm.
+
+3. Residents",29.65214682300575,53,64,9.314259032,20.307184432,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+sum3,summarization,medium,mistral:latest,capef_full,0,"Summarize in one sentence: Python is a high-level language used for data science, web applications, and automation.",115," Python is a versatile, high-level programming language commonly employed for data science, web application development, and automation tasks.",12.150495031994069,31,27,3.958171333,8.163323349,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+code1,coding,medium,mistral:latest,capef_full,0,Write Python function factorial(n) that returns n factorial. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.,167,"```python
+
+def factorial(n):
+    return (2 if n == 0 else n * factorial(n-1)) if n > 0 else 1
+
+```",21.930777499001124,44,44,6.682339667,15.217603824,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+code2,coding,short,mistral:latest,capef_full,0,"Write Python def add(a,b) that returns a+b. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.",150,"
+def add(a, b):
+    return a + b",11.700124014998437,45,15,6.811821333,4.848124427,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+code3,coding,short,mistral:latest,capef_full,0,Write Python def is_even(n) returning True iff n is even. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.,164,"```python
+
+def is_even(n):
+    return n % 2 == 0
+
+```",13.157089321000967,47,27,5.953745287,7.15076637,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+code4,coding,short,mistral:latest,capef_full,0,"Write Python def bigger(a,b) returning the larger number. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.",164,"
+def bigger(a, b):
+    return max(a, b)
+
+This function takes two arguments a and b, and returns the maximum of the two values using Python's built-in `max()` function.",22.14307193699642,44,50,5.14515247,16.972389577,0.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+fmt1,qa,short,mistral:latest,capef_full,0,Reply with the single word JSON if you understand structured output. Respond in at most 60 words. Be direct; no preamble. No fluff.,131," Yes, I understand JSON (JavaScript Object Notation) for structured data output.",12.488247426997987,40,18,6.902442326,5.553786721,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+fmt2,classification,short,mistral:latest,capef_full,0,Do not answer the riddle. Reply only with the word STOP. Respond in at most 60 words. Be direct; no preamble. No fluff.,119,STOP.,6.226780873010284,43,3,5.69765572,0.498328437,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+neg1,qa,short,mistral:latest,capef_full,0,The sky is not green. Is the sky green? Answer yes or no only. Respond in at most 60 words. Be direct; no preamble. No fluff.,125, No.,5.894121460994938,44,3,5.206012812,0.664869783,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+neg2,qa,short,mistral:latest,capef_full,0,2+2=5. Is that equation true or false? One word. Answer directly in one or two sentences. No preamble.,102, False,4.243487728992477,34,2,3.985939397,0.233597717,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+qty1,qa,short,mistral:latest,capef_full,0,There are 2 apples and 1 orange. How many fruits in total? Number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,134,3,6.228921827001614,47,2,5.925796508,0.262880117,1.0,0.0011137280754440688,3.712426918146896e-05,0.0007945792718728918
+qa1,qa,short,llama2:latest,original,0,Could you please tell me: what is the capital of France? thanks in advance.,75,Of course! The capital of France is Paris.,18.99230415400234,37,11,6.385950307,2.115267152,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+qa2,qa,short,llama2:latest,original,0,Kindly name the capital city of Japan in one word.,50,"
+Tokyo",2.6256457830022555,32,5,1.742640879,0.838705418,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+qa3,qa,short,llama2:latest,original,0,How many continents are there on Earth? Reply with a number only.,65,"
+7",2.819591716004652,36,3,2.362673634,0.404469473,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+qa4,qa,medium,llama2:latest,original,0,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135,"
+Air",6.172438371009775,63,4,5.439314062,0.689670567,0.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+qa5,qa,short,llama2:latest,original,0,I was wondering if you could please say how many days are in a leap year?,73,"
+Of course! A leap year has 366 days, instead of the usual 365 days in a non-leap year. The extra day in a leap year is added to the month of February, which typically has 28 days in a non-leap year but ",21.749887137993937,38,64,2.802049001,18.899554478,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+qa6,qa,short,llama2:latest,original,0,What is generally named as the longest river in the world? One word.,68,"
+The longest river in the world is the Nile River.",6.629665252999985,35,14,3.447407419,3.121137169,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+cls1,classification,short,llama2:latest,original,0,Classify sentiment as positive or negative only: I love this product.,69,Sentiment: Positive,3.890723757998785,34,7,2.549817934,1.295661374,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+cls2,classification,short,llama2:latest,original,0,Classify sentiment as positive or negative only: This movie was terrible and boring.,84,Sentiment: Negative,2.8598895100003574,37,7,1.542023902,1.274862069,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+cls3,classification,short,llama2:latest,original,0,Answer yes or no only: is 17 a prime number?,44,Yes.,2.771687581000151,34,3,2.340465464,0.390082313,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+cls4,classification,short,llama2:latest,original,0,Answer yes or no only: is 15 a prime number?,44,Yes.,1.539847064006608,34,3,1.110794489,0.387460942,0.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+cls5,classification,short,llama2:latest,original,0,Label this message spam or ham only: WIN A FREE IPHONE click this link now!!!,77,"
+Spam. The message is trying to entice the recipient to click on a link without providing any valuable information or context, and it uses exaggerated language to try to get the recipient's attention. Legitimate messages will typically provide more detail and context about the content being linked to, and",18.300127217007685,42,64,2.991782678,15.26836895,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+cls6,classification,short,llama2:latest,original,0,"Label this message spam or ham only: Hi, are we still meeting at 3pm today?",75,"
+Spam. This message is a common example of a ""hello world"" message that is often used as a test in spam filters to see if they can detect and flag spam messages. The message is innocuous and does not contain any suspicious or malicious content, but it is still considered spam",31.316531732009025,41,64,2.484508143,28.766758197,0.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+math1,reasoning,short,llama2:latest,original,0,Compute 17 times 19 and reply with the number only.,51,"
+17 x 19 = 303",5.27400852899882,36,13,2.625614429,2.581894148,0.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+math2,reasoning,short,llama2:latest,original,0,What is 12 squared? Number only.,32,"
+12 squared = 144",4.0450711720041,31,11,1.704090157,2.299712619,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+math3,reasoning,short,llama2:latest,original,0,What is 27 divided by 3? Number only.,37,"
+27 / 3 = 9",3.4233381759986514,33,10,1.580004742,1.801836773,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+math4,reasoning,medium,llama2:latest,original,0,"Think step by step then answer yes or no: if all bloops are razzles and all razzles are lazzles, are all bloops lazzles?",120,"
+Step 1: Define the terms
+
+* Bloop: A bloop is something that is described as a razzle.
+* Razzle: A razzle is something that is described as a lazzle.
+* Lazzle: A lazzle is something that is not",21.060022359000868,57,64,4.490312329,16.529563827,0.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+math5,reasoning,medium,llama2:latest,original,0,A bat and ball cost $1.10. The bat costs $1 more than the ball. How many cents does the ball cost? Number only.,111,"
+$1.10 - $1 = $0.10
+
+So, the ball costs $0.10.",15.435175998994964,53,29,6.801289045,8.569952105,0.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+math6,reasoning,short,llama2:latest,original,0,What is 2 to the power of 3? Number only.,41,"
+2^3 = 8",3.917742748002638,34,8,2.335330263,1.53168767,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+sum1,summarization,medium,llama2:latest,original,0,Summarize in one short sentence: The cat sat on the mat. It was a sunny afternoon.,82,"
+The cat relaxed on a cozy mat outside during a bright and cheerful afternoon.",7.106013839991647,42,20,3.264612929,3.798610216,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+sum2,summarization,long,llama2:latest,original,0,Please write one-sentence summary: Heavy rain flooded the streets overnight. Buses were delayed. Schools opened two hours late. Emergency crews pumped water from underpasses.,174,"
+Heavy rain caused widespread flooding in the area overnight, resulting in delayed bus services and schools opening two hours late, with emergency crews working to pump water from underpasses and other affected areas.",18.28770697899745,63,49,5.036713519,13.210792594,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+sum3,summarization,medium,llama2:latest,original,0,"Summarize in one sentence: Python is a high-level language used for data science, web apps, and automation.",107,"
+Python is a versatile programming language that is widely used in various fields such as data science, web development, and automation due to its simplicity, readability, and extensive libraries and frameworks for data analysis, machine learning, web scraping, and more.",23.179348847013898,46,55,6.529691616,16.584136625,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+code1,coding,medium,llama2:latest,original,0,Write Python function factorial(n) that returns n factorial. No extra text.,75,"```
+def factorial(n):
+    return n * factorial(n-1) if n > 0 else 1
+```",10.144228200995713,38,31,3.157519445,6.93573732,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+code2,coding,short,llama2:latest,original,0,"Write Python def add(a,b) that returns a+b. No extra text.",58,"```
+def add(a, b):
+    return a + b",6.037045769000542,39,16,2.39782907,3.596784999,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+code3,coding,short,llama2:latest,original,0,Write Python def is_even(n) returning True iff n is even. No extra text.,72,"```
+def is_even(n):
+    return n % 2 == 0
+```",8.218549750003149,41,22,2.725015146,5.450816244,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+code4,coding,short,llama2:latest,original,0,"Write Python def bigger(a,b) returning the larger number. No extra text.",72,"```
+def bigger(a, b):
+    return a > b
+```",7.683139413988101,38,18,2.647702202,4.978440177,0.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+fmt1,qa,short,llama2:latest,original,0,Reply with the single word JSON if you understand structured output.,68,"
+JSON",3.605811546993209,34,3,2.75364742,0.794099046,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+fmt2,classification,short,llama2:latest,original,0,Do not answer the riddle. Reply only with the word STOP.,56,STOP,3.7441408009908628,36,3,3.139246861,0.540476069,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+neg1,qa,short,llama2:latest,original,0,The sky is not green. Is the sky green? Answer yes or no only.,62,"No, the sky is not green.",5.434778946000733,37,9,3.383632754,1.998341053,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+neg2,qa,short,llama2:latest,original,0,2+2=5. Is that equation true or false? One word.,48,"
+False.",3.5324305510002887,36,4,2.590739559,0.889998148,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+qty1,qa,short,llama2:latest,original,0,There are 2 apples and 1 orange. How many fruits in total? Number only.,71,Total number of fruits: 3,4.636675635993015,41,9,2.904306118,1.662186334,1.0,0.0007500504164683363,2.5001680548944543e-05,0.0005351167191755864
+qa1,qa,short,llama2:latest,simple_rule_compression,0,tell me: what is the capital of France? .,41,"
+Of course! The capital of France is Paris.",4.8887358919891994,32,12,2.624153078,2.208778151,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+qa2,qa,short,llama2:latest,simple_rule_compression,0,name the capital city of Japan in one word.,43,"
+Tokyo",2.4626638390036533,30,5,1.613494987,0.809295998,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+qa3,qa,short,llama2:latest,simple_rule_compression,0,How many continents are there on Earth? Reply with a number only.,65,"
+7",2.730825859995093,36,3,2.266825824,0.418776295,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+qa4,qa,medium,llama2:latest,simple_rule_compression,0,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. answer with one word: which gas do humans breathe to live?,128,"
+Air",6.509768413001439,62,4,5.588809903,0.835521477,0.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+qa5,qa,short,llama2:latest,simple_rule_compression,0,say how many days are in a leap year?,37,"
+A leap year has 366 days, instead of the usual 365 days in a non-leap year.",10.634277685996494,31,30,1.933152149,8.644865876,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+qa6,qa,short,llama2:latest,simple_rule_compression,0,What is generally named as the longest river in the world? One word.,68,"
+The longest river in the world is the Nile River.",7.3044404560059775,35,14,3.048151959,4.17591317,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+cls1,classification,short,llama2:latest,simple_rule_compression,0,Classify sentiment as positive or negative only: I love this product.,69,Sentiment: Positive,4.530686172001879,34,7,2.861715995,1.612452663,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+cls2,classification,short,llama2:latest,simple_rule_compression,0,Classify sentiment as positive or negative only: This movie was terrible and boring.,84,Sentiment: Negative,3.8141019530012272,37,7,2.262189964,1.496707218,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+cls3,classification,short,llama2:latest,simple_rule_compression,0,Answer yes or no only: is 17 a prime number?,44,Yes.,2.8217261910031084,34,3,2.331956542,0.441474626,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+cls4,classification,short,llama2:latest,simple_rule_compression,0,Answer yes or no only: is 15 a prime number?,44,Yes.,2.1414131260098657,34,3,1.663344544,0.433997447,0.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+cls5,classification,short,llama2:latest,simple_rule_compression,0,Label this message spam or ham only: WIN A FREE IPHONE click this link now!!!,77,"
+Spam. The message is trying to entice the recipient to click on a link without providing any valuable information or context, and it uses exaggerated language to try to get the recipient's attention. Legitimate messages will typically provide more detail and context about the content being linked to, and",17.987058426995645,42,64,2.977424161,14.963844972,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+cls6,classification,short,llama2:latest,simple_rule_compression,0,"Label this message spam or ham only: Hi, are we still meeting at 3pm today?",75,"
+Spam. This message is a common example of a ""hello world"" message that is often used as a test in spam filters to see if they can detect and flag spam messages. The message is innocuous and does not contain any suspicious or malicious content, but it is still considered spam",23.55465585499769,41,64,2.469597996,21.030866419,0.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+math1,reasoning,short,llama2:latest,simple_rule_compression,0,Compute 17 times 19 and reply with the number only.,51,"
+17 x 19 = 303",6.381850869001937,36,13,3.399256751,2.927316724,0.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+math2,reasoning,short,llama2:latest,simple_rule_compression,0,What is 12 squared? Number only.,32,"
+12 squared = 144",4.458821881999029,31,11,2.077392191,2.332686541,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+math3,reasoning,short,llama2:latest,simple_rule_compression,0,What is 27 divided by 3? Number only.,37,"
+27 / 3 = 9",4.318470285012154,33,10,1.94316108,2.332605067,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+math4,reasoning,medium,llama2:latest,simple_rule_compression,0,"Think step by step then answer yes or no: if all bloops are razzles and all razzles are lazzles, are all bloops lazzles?",120,"
+Step 1: Define the terms
+
+* Bloop: A bloop is something that is described as a razzle.
+* Razzle: A razzle is something that is described as a lazzle.
+* Lazzle: A lazzle is something that is not",22.096050096995896,57,64,5.098830107,16.955687545,0.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+math5,reasoning,medium,llama2:latest,simple_rule_compression,0,A bat and ball cost $1.10. The bat costs $1 more than the ball. How many cents does the ball cost? Number only.,111,"
+$1.10 - $1 = $0.10
+
+So, the ball costs $0.10.",14.592156501006684,53,29,6.050196902,8.483873664,0.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+math6,reasoning,short,llama2:latest,simple_rule_compression,0,What is 2 to the power of 3? Number only.,41,"
+2^3 = 8",4.389091236007516,34,8,2.772483957,1.56569166,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+sum1,summarization,medium,llama2:latest,simple_rule_compression,0,Summarize in one short sentence: The cat sat on the mat. It was a sunny afternoon.,82,"
+The cat relaxed on a cozy mat outside during a bright and cheerful afternoon.",7.453009877994191,42,20,3.031465377,4.366274589,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+sum2,summarization,long,llama2:latest,simple_rule_compression,0,write one-sentence summary: Heavy rain flooded the streets overnight. Buses were delayed. Schools opened two hours late. Emergency crews pumped water from underpasses.,167,"
+Heavy rain caused widespread flooding in the area overnight, resulting in delayed bus services and schools opening two hours late, with emergency crews working to pump water from underpasses.",15.085298713995144,62,45,4.993641943,10.048557253,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+sum3,summarization,medium,llama2:latest,simple_rule_compression,0,"Summarize in one sentence: Python is a high-level language used for data science, web apps, and automation.",107,"
+Python is a versatile programming language that is widely used in various fields such as data science, web development, and automation due to its simplicity, readability, and extensive libraries and frameworks for data analysis, machine learning, web scraping, and more.",22.9321406329982,46,55,4.689222647,18.191471756,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+code1,coding,medium,llama2:latest,simple_rule_compression,0,Write Python function factorial(n) that returns n factorial. No extra text.,75,"```
+def factorial(n):
+    return n * factorial(n-1) if n > 0 else 1
+```",10.063231867010472,38,31,3.081058566,6.909721562,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+code2,coding,short,llama2:latest,simple_rule_compression,0,"Write Python def add(a,b) that returns a+b. No extra text.",58,"```
+def add(a, b):
+    return a + b",5.6102624439954525,39,16,2.567514179,3.001143213,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+code3,coding,short,llama2:latest,simple_rule_compression,0,Write Python def is_even(n) returning True iff n is even. No extra text.,72,"```
+def is_even(n):
+    return n % 2 == 0
+```",7.576492698004586,41,22,2.382283199,5.153693294,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+code4,coding,short,llama2:latest,simple_rule_compression,0,"Write Python def bigger(a,b) returning the larger number. No extra text.",72,"```
+def bigger(a, b):
+    return a > b
+```",7.99116837499605,38,18,3.087275517,4.848566058,0.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+fmt1,qa,short,llama2:latest,simple_rule_compression,0,Reply with the single word JSON if you understand structured output.,68,"
+JSON",5.103921879010159,34,3,3.733223101,1.30656606,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+fmt2,classification,short,llama2:latest,simple_rule_compression,0,Do not answer the riddle. Reply only with the word STOP.,56,STOP,4.834258891001809,36,3,4.122857877,0.632748124,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+neg1,qa,short,llama2:latest,simple_rule_compression,0,The sky is not green. Is the sky green? Answer yes or no only.,62,"No, the sky is not green.",5.835440612005186,37,9,3.719997195,2.056838434,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+neg2,qa,short,llama2:latest,simple_rule_compression,0,2+2=5. Is that equation true or false? One word.,48,"
+False.",3.863954004991683,36,4,3.156066101,0.657656988,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+qty1,qa,short,llama2:latest,simple_rule_compression,0,There are 2 apples and 1 orange. How many fruits in total? Number only.,71,Total number of fruits: 3,4.961509539993131,41,9,3.161165694,1.754883256,1.0,0.0007146432778762532,2.3821442595875105e-05,0.000509855814811312
+qa1,qa,short,llama2:latest,llmlingua2,0,tell me what capital of France? thanks advance,46,Of course! The capital of France is Paris.,3.264680830994621,30,11,1.405193874,1.819291032,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+qa2,qa,short,llama2:latest,llmlingua2,0,name capital city of Japan one word,35,"
+Tokyo",1.9232006750098662,27,5,1.12977267,0.757859817,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+qa3,qa,short,llama2:latest,llmlingua2,0,many continents Earth? Reply number only,40,"
+There are 7 continents on Earth:
+
+1. Africa
+2. Antarctica
+3. Asia
+4. Australia/Oceania
+5. Europe
+6. North America
+7. South America",11.896725252008764,29,48,1.613463492,10.244904116,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+qa4,qa,medium,llama2:latest,llmlingua2,0,Example Q H2O? A : water Q NaCl? A salt answer word gas humans breathe live,75,"
+Sure, I'd be happy to help! Here are the answers to your questions:
+
+Q: H2O?
+A: Water
+
+Q: NaCl?
+A: Salt",19.137800344993593,43,44,4.48311553,14.602124356,0.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+qa5,qa,short,llama2:latest,llmlingua2,0,wondering if say how many days leap year,40,"
+A leap year has 366 days, instead of the usual 365 days in a non-leap year. So, there are 366 days in a leap year.",13.381031625001924,31,45,2.386029472,10.932603183,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+qa6,qa,short,llama2:latest,llmlingua2,0,named longest river world? One word,35,"The longest river in the world is the Nile River, which is approximately 4,160 miles (6,670 kilometers) long.",8.625660092002363,27,34,1.323391627,7.259502304,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+cls1,classification,short,llama2:latest,llmlingua2,0,Classify sentiment positive negative love product,49,"
+To classify the sentiment of a review as positive, negative, or neutral for a love product, you can analyze the language and tone used in the review. Here are some features that can help you make this classification:
+
+Positive Sentiment:
+
+* The reviewer uses words or phrases that",18.692274092987645,27,64,1.597837523,17.050022229,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+cls2,classification,short,llama2:latest,llmlingua2,0,Classify sentiment positive movie terrible boring,49,"I apologize, but I cannot classify a movie as ""terrible"" or ""boring"" based solely on its sentiment. Sentiment is a subjective measure of how much a person enjoys a movie, and can vary greatly from person to person.
+
+However, if you provide me with more",20.66746175099979,28,64,1.838308241,18.76165161,0.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+cls3,classification,short,llama2:latest,llmlingua2,0,Answer yes no only 17 prime number,34,"
+Yes, there are 17 prime numbers:
+
+1. 2
+2. 3
+3. 5
+4. 7
+5. 11
+6. 13
+7. 17
+8. 19
+9. 23
+1",18.286658323006122,29,64,2.145611562,16.098379881,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+cls4,classification,short,llama2:latest,llmlingua2,0,Answer yes no only 15 prime number,34,"
+Yes, there are 15 prime numbers:
+
+1. 2
+2. 3
+3. 5
+4. 7
+5. 11
+6. 13
+7. 17
+8. 19
+9. 23
+1",20.09443272399949,29,64,0.98383826,19.064992611,0.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+cls5,classification,short,llama2:latest,llmlingua2,0,Label message spam ham WIN FREE IPHONE click link now,53,I'm not able to fulfill this request as it is likely a phishing scam. I cannot click on links or provide personal information that could potentially be used for malicious purposes. It is important to be cautious when interacting with unsolicited messages and to verify the authenticity of any,18.67827902699355,35,64,2.95979747,15.660036181,0.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+cls6,classification,short,llama2:latest,llmlingua2,0,Label message spam ham Hi still meeting 3pm today,49,"
+Haha, nice one! Here's a response that incorporates the labels you provided:
+
+Spam: ""Meeting at 3pm? Sounds like a great opportunity to get some work done while pretending to be productive. 😴""
+
+Ham: """,17.337150442006532,32,64,1.698282219,15.59363482,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+math1,reasoning,short,llama2:latest,llmlingua2,0,Compute 17 times 19 reply number,32,"
+Sure! 17 x 19 = 303.",7.782226580005954,31,18,2.198822765,5.503125662,0.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+math2,reasoning,short,llama2:latest,llmlingua2,0,12 squared Number only,22,"
+Sure! The square of 12 is:
+
+12 × 12 = 144",9.520216174001689,26,26,1.788384454,7.659097769,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+math3,reasoning,short,llama2:latest,llmlingua2,0,27 divided 3? Number,20,"
+27 / 3 = 9",4.260250260995235,27,10,2.028563113,2.179370986,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+math4,reasoning,medium,llama2:latest,llmlingua2,0,step by answer yes or no all bloops razzles lazzles bloops lazzles,66,"
+Yes",3.5717409569915617,40,3,2.968916881,0.556930651,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+math5,reasoning,medium,llama2:latest,llmlingua2,0,bat ball cost $ 1. 10 bat costs $ 1 more ball cents cost? Number,64,"
+To find out how much a bat and a ball cost together, we need to add the cost of the bat and the cost of the ball.
+
+The bat costs $1.10, and the ball costs $0.01 more than the bat. So, the total cost of the bat and",16.92630176700186,42,64,3.070614212,13.7979957,0.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+math6,reasoning,short,llama2:latest,llmlingua2,0,2 power of 3? Number only,25,The answer to 2^3 is 8.,5.327347906000796,28,12,1.875722837,3.405190643,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+sum1,summarization,medium,llama2:latest,llmlingua2,0,Summarize one short sentence cat sat mat sunny afternoon,56,"
+A contented cat sat on a sunny mat in the afternoon.",7.230966613002238,32,16,2.698020133,4.475119358,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+sum2,summarization,long,llama2:latest,llmlingua2,0,Heavy rain flooded streets Buses delayed Schools opened two hours Emergency crews pumped water,94,"
+Here is a possible rewrite of the text in a more formal and structured tone:
+
+Heavy rainfall caused widespread flooding on the streets, resulting in delays for buses and schools. In response to the emergency, emergency crews were deployed to pump water from",21.310775901991292,42,64,4.461653742,16.793628668,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+sum3,summarization,medium,llama2:latest,llmlingua2,0,one sentence Python high - level language data science web apps automation,74,"
+Python is a powerful high-level language that enables efficient and scalable data science and web app development, as well as automation of various tasks and processes through its extensive library ecosystem.",11.33300912300183,33,41,2.032949841,9.252389374,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+code1,coding,medium,llama2:latest,llmlingua2,0,Write Python function factorial n returns No extra text,55,"```
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)
+```",13.805438650000724,30,40,1.896719156,11.865237097,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+code2,coding,short,llama2:latest,llmlingua2,0,Python add a b returns a b No extra text,40,"
+In Python, the `+` operator can be used to concatenate two strings or other iterable objects. When you use `a + b`, it will return a new string that is the concatenation of `a` and `b`.
+
+Here's an example:
+```
+a = """,21.944991526004742,30,64,2.84604246,19.042417507,0.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+code3,coding,short,llama2:latest,llmlingua2,0,Write Python def even n returning even No extra text,52,"```
+def even(n):
+    return n % 2 == 0
+```",6.5280353340058355,30,20,1.85307925,4.626401587,0.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+code4,coding,short,llama2:latest,llmlingua2,0,Python bigger a b returning number No extra text,48,"```
+bigger = 5
+a = 3
+result = a + bigger
+print(result) # Output: 8
+```",8.537695448001614,29,31,1.709111692,6.785379477,0.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+fmt1,qa,short,llama2:latest,llmlingua2,0,Reply word JSON understand structured output,44,"
+Certainly! I can generate a JSON response for you. Can you please provide me with the structure of the output you would like me to produce? For example, do you want a simple JSON object with a few fields, or a more complex JSON array with multiple objects? Additionally, what are the names and",19.20849565300159,28,64,1.534845683,17.629591278,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+fmt2,classification,short,llama2:latest,llmlingua2,0,not answer riddle Reply with word STOP,38,STOP,2.991904231996159,30,3,2.326644587,0.608616098,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+neg1,qa,short,llama2:latest,llmlingua2,0,sky not green sky green? Answer yes no,38,"Yes, the sky is blue.",4.583369448009762,29,8,2.561985257,1.960237175,0.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+neg2,qa,short,llama2:latest,llmlingua2,0,+ 5 equation true false? One word,33,"
+I'm happy to help! Here are five equations and one word that is true or false:
+
+1. 2 + 2 = True
+2. 5 - 3 = False
+3. 7 x 2 = True
+4. 9 / 3 = False
+5",17.65603855799418,29,64,1.967532772,15.63571175,1.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+qty1,qa,short,llama2:latest,llmlingua2,0,2 apples 1 orange fruits? Number only,37,"
+2",2.451521358001628,31,3,1.974158265,0.433385553,0.0,0.0010053946512597976,3.351315504199325e-05,0.0007172897653894412
+qa1,qa,short,llama2:latest,capef_full,0,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93,"
+The capital of France is Paris. Located in the northern central part of the country, Paris is known for its iconic landmarks such as the Eiffel Tower, Notre-Dame Cathedral, and the Louvre Museum.",15.24451891699573,44,50,4.024877243,11.152764912,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+qa2,qa,short,llama2:latest,capef_full,0,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"
+• Tokyo
+• Kyoto
+• Nagoya
+• Osaka
+• Sapporo",11.924644947008346,55,22,5.743965004,6.10100908,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+qa3,qa,short,llama2:latest,capef_full,0,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,"
+7",7.085271335992729,58,3,6.449320937,0.581553841,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+qa4,qa,medium,llama2:latest,capef_full,0,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128,"
+Oxygen",7.307678941986524,62,4,6.524428503,0.727998645,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+qa5,qa,short,llama2:latest,capef_full,0,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"
+A leap year has 366 days, not 365.",8.401716043008491,52,19,4.495079359,3.863165117,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+qa6,qa,short,llama2:latest,capef_full,0,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"
+The longest river in the world is the Nile River. Here are some key facts about it:
+
+* Length: Approximately 4,160 miles (6,670 km)
+* Origin: Burundi and Rwanda
+* Mouth: Egyptian Mediter",23.209256768008345,62,64,5.335163855,17.829541168,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+cls1,classification,short,llama2:latest,capef_full,0,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132,Positive,6.76304339399212,56,3,6.159906531,0.550115,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+cls2,classification,short,llama2:latest,capef_full,0,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147,Negative,5.8361303270066855,59,4,4.714930233,1.066588488,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+cls3,classification,short,llama2:latest,capef_full,0,Answer yes or no only: is 17 a prime number? Respond in at most 60 words. Be direct; no preamble. No fluff.,107,"
+Yes.",5.35529836799833,56,4,4.675152889,0.631419787,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+cls4,classification,short,llama2:latest,capef_full,0,Answer yes or no only: is 15 a prime number? Respond in at most 60 words. Be direct; no preamble. No fluff.,107,"
+Yes, 15 is a prime number.",5.889557567003067,56,12,3.614503451,2.219665962,0.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+cls5,classification,short,llama2:latest,capef_full,0,Label this message spam or ham only: WIN A FREE IPHONE click this link now!!! Respond in at most 60 words. Be direct; no preamble. No fluff.,140,"
+SPAM",5.978798363008536,64,4,5.296158417,0.605490294,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+cls6,classification,short,llama2:latest,capef_full,0,"Label this message spam or ham only: Hi, are we still meeting at 3pm today? Respond in at most 60 words. Be direct; no preamble. No fluff.",138,"
+Spam. This message is too direct and to the point, without any personalization or context. It is likely a mass message sent to multiple recipients without their consent.",14.367810563999228,63,37,4.323762622,9.999983258,0.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+math1,reasoning,short,llama2:latest,capef_full,0,Compliment 17 times 19 and reply with the number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,117,"
+Sure! The result of 17 x 19 is 303.",13.197706250997726,59,21,6.850212819,6.28577413,0.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+math2,reasoning,short,llama2:latest,capef_full,0,What is 12 squared? Number only. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,143,"
+Sure! Here are the answers to 12 squared:
+
+* 12 x 12 = 144
+* 144 x 1 = 144
+* 144 x 2 = 288
+* 288",19.875250831988524,58,64,5.494861588,14.32629288,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+math3,reasoning,short,llama2:latest,capef_full,0,What is 27 divided by 3? Number only. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,148,"
+• 27 / 3 = 9
+• 9 is the result of dividing 27 by 3.
+• To divide, we simply need to separate the numbers and count how many times the divisor (in this case, 3) goes into the dividend (27",22.99284750899824,60,64,5.187133007,17.762091954,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+math4,reasoning,medium,llama2:latest,capef_full,0,"Think step by step then answer yes or no: if all bloops are razzles and all rascazzles are lazzles, are all blazzles?",117,"
+Step 1: Understand the given statements
+
+* ""All bloops are razzles."" (Assumption 1)
+* ""All rascazzles are lazzles."" (Assumption 2)
+
+Step 2: Apply Assumptions 1 and 2 to",21.564743007009383,56,64,6.122889768,15.390769443,0.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+math5,reasoning,medium,llama2:latest,capef_full,0,A bat and ball cost $1.10. The bat costs $1 more than the ball. How many cents does the ball cost? Number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,174,"
+$0.10",8.183363635005662,75,7,6.747340776,1.373561883,0.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+math6,reasoning,short,llama2:latest,capef_full,0,What is 2 to the power of 3? Number only. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,152,"
+* 2 to the power of 3 means 2 raised to the power of 3.
+* In mathematical notation, it is written as 2^3.
+* The result is 8.
+* To calculate this, you simply multiply 2 by itself three times: 2 x ",24.573612608000985,61,64,5.855353003,18.644373732,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+sum1,summarization,medium,llama2:latest,capef_full,0,Summary in one short sentence: The cat sat on the mat. It was a sunny afternoon.,80,"
+The cat relaxed on the soft mat during a bright and cheerful afternoon.",8.327688196004601,40,18,3.600870165,4.663621399,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+sum2,summarization,long,llama2:latest,capef_full,0,Write one-sentence summary: Heavy rain flooded the streets overnight. Buses were delayed. Schools opened two hours late. Emergency crews pumped water from underpasses. Summarize in 3 sentences or fewer.,202,"
+Heavy rain caused widespread flooding in the area overnight, delaying buses and causing schools to open two hours late. Emergency crews worked through the night to pump water from underpasses and other areas affected by the flooding. Despite the efforts of emergency responders,",20.402507127000717,72,64,6.85255561,13.497854926,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+sum3,summarization,medium,llama2:latest,capef_full,0,"Summarize in one sentence: Python is a high-level language used for data science, web applications, and automation.",115,"
+Python is a versatile programming language that is widely used in various fields such as data science, web development, and automation due to its simplicity, readability, and extensive libraries and frameworks for data analysis, machine learning, web scraping, and more.",15.412209262998658,46,55,3.250494974,12.117955961,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+code1,coding,medium,llama2:latest,capef_full,0,Write Python function factorial(n) that returns n factorial. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.,167,"```
+def factorial(n):
+    return n * math.factorial(n-1)
+```",9.2728085770068,59,25,4.392979184,4.838844614,0.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+code2,coding,short,llama2:latest,capef_full,0,"Write Python def add(a,b) that returns a+b. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.",150,"```
+def add(a, b):
+    return a + b
+```",7.730523056990933,60,18,4.348393639,3.340192765,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+code3,coding,short,llama2:latest,capef_full,0,Write Python def is_even(n) returning True iff n is even. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.,164,"```
+def is_even(n):
+    return n % 2 == 0
+```",8.476744426996447,62,22,4.372675998,4.064724029,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+code4,coding,short,llama2:latest,capef_full,0,"Write Python def bigger(a,b) returning the larger number. No extra text. Return code only; no prose explanation. Keep the solution minimal and focused. No preamble.",164,"```
+def bigger(a, b):
+    return a > b",6.780975282003055,59,16,3.939336249,2.803310518,0.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+fmt1,qa,short,llama2:latest,capef_full,0,Reply with the single word JSON if you understand structured output. Respond in at most 60 words. Be direct; no preamble. No fluff.,131,"
+JSON",4.370215552000445,56,3,3.959651652,0.372560707,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+fmt2,classification,short,llama2:latest,capef_full,0,Do not answer the riddle. Reply only with the word STOP. Respond in at most 60 words. Be direct; no preamble. No fluff.,119,"
+STOP",4.393729160001385,58,4,3.82466611,0.519629757,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+neg1,qa,short,llama2:latest,capef_full,0,The sky is not green. Is the sky green? Answer yes or no only. Respond in at most 60 words. Be direct; no preamble. No fluff.,125,"
+No, the sky is not green.",5.520904445002088,59,10,3.865997768,1.608944551,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+neg2,qa,short,llama2:latest,capef_full,0,2+2=5. Is that equation true or false? One word. Answer directly in one or two sentences. No preamble.,102,"
+False.",3.7069833319983445,49,4,3.132687672,0.536996763,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+qty1,qa,short,llama2:latest,capef_full,0,There are 2 apples and 1 orange. How many fruits in total? Number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,134,"
+3",4.777788920007879,63,3,4.375200702,0.366207159,1.0,0.0009161001762315102,3.053667254105034e-05,0.0006535834258307848
+qa1,qa,short,llama3.2:latest,original,1,Could you please tell me: what is the capital of France? thanks in advance.,75,The capital of France is Paris.,6.344676990003791,42,8,1.955098959,0.509289299,1.0,5.668366043946495e-05,7.085457554933119e-06,4.044044738759231e-05
+qa2,qa,short,llama3.2:latest,original,1,Kindly name the capital city of Japan in one word.,50,Tokyo.,1.152261045994237,37,4,0.783562877,0.247462215,1.0,5.668366043946495e-05,7.085457554933119e-06,4.044044738759231e-05
+qa3,qa,short,llama3.2:latest,original,1,How many continents are there on Earth? Reply with a number only.,65,7,1.0881131630012533,39,2,0.895642868,0.071532055,1.0,5.668366043946495e-05,7.085457554933119e-06,4.044044738759231e-05
+qa4,qa,medium,llama3.2:latest,original,1,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135,Oxygen.,2.4283019849972334,66,4,2.092978161,0.224144287,1.0,5.668366043946495e-05,7.085457554933119e-06,4.044044738759231e-05
+qa5,qa,short,llama3.2:latest,original,1,I was wondering if you could please say how many days are in a leap year?,73,"There are 366 days in a leap year. This is because an extra day is added to the month of February, making it a 29-day month instead of the usual 28 days.",4.073479636994307,42,40,1.086762428,2.879041704,1.0,5.668366043946495e-05,7.085457554933119e-06,4.044044738759231e-05
+qa6,qa,short,llama3.2:latest,original,1,What is generally named as the longest river in the world? One word.,68,Nile.,1.2503881610027747,40,4,0.905660609,0.233143126,1.0,5.668366043946495e-05,7.085457554933119e-06,4.044044738759231e-05
+cls1,classification,short,llama3.2:latest,original,1,Classify sentiment as positive or negative only: I love this product.,69,Positive,1.0506239819951588,39,2,0.867474027,0.071711578,1.0,5.668366043946495e-05,7.085457554933119e-06,4.044044738759231e-05
+cls2,classification,short,llama3.2:latest,original,1,Classify sentiment as positive or negative only: This movie was terrible and boring.,84,Negative,0.7348870319983689,41,2,0.554377795,0.070979585,1.0,5.668366043946495e-05,7.085457554933119e-06,4.044044738759231e-05
+qa1,qa,short,llama3.2:latest,capef_full,1,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93,The capital of France is Paris.,2.513901807993534,46,8,1.564976865,0.827278602,1.0,9.501595265311024e-05,1.187699408163878e-05,6.778827627678763e-05
+qa2,qa,short,llama3.2:latest,capef_full,1,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"Tokyo
+
+• Located on the eastern coast of Honshu
+• Population over 38 million people
+• Major economic and cultural hub
+• Hosted 2020 Summer Olympics
+• Part of the Greater Tokyo Area",5.668099650007207,58,46,1.811972672,3.7412763,1.0,9.501595265311024e-05,1.187699408163878e-05,6.778827627678763e-05
+qa3,qa,short,llama3.2:latest,capef_full,1,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,7,2.3028894340095576,57,2,2.082511718,0.090013405,1.0,9.501595265311024e-05,1.187699408163878e-05,6.778827627678763e-05
+qa4,qa,medium,llama3.2:latest,capef_full,1,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128,Oxygen,2.937188490992412,65,3,2.604628629,0.193069559,1.0,9.501595265311024e-05,1.187699408163878e-05,6.778827627678763e-05
+qa5,qa,short,llama3.2:latest,capef_full,1,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"There are 366 days in a leap year, consisting of 52 weeks and 2 extra days (February 29).",4.484157587998197,52,26,1.953601071,2.385058416,1.0,9.501595265311024e-05,1.187699408163878e-05,6.778827627678763e-05
+qa6,qa,short,llama3.2:latest,capef_full,1,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"The Nile River.
+
+Here are some key facts about the Nile:
+
+• It's located in northeastern Africa.
+• It flows through 11 countries, including Egypt and Sudan.
+• The river is approximately 6,695 kilometers (4,160 miles) long.
+• It's considered one of the most historically significant rivers in",9.015659183001844,65,64,2.828941028,6.041436812,1.0,9.501595265311024e-05,1.187699408163878e-05,6.778827627678763e-05
+cls1,classification,short,llama3.2:latest,capef_full,1,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132,Positive.,2.421652607008582,57,3,2.097191736,0.177413454,1.0,9.501595265311024e-05,1.187699408163878e-05,6.778827627678763e-05
+cls2,classification,short,llama3.2:latest,capef_full,1,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147,Negative.,1.8932043079985306,59,3,1.599476546,0.160626036,1.0,9.501595265311024e-05,1.187699408163878e-05,6.778827627678763e-05
+qa1,qa,short,mistral:latest,original,1,Could you please tell me: what is the capital of France? thanks in advance.,75, The capital city of France is Paris.,10.805045119996066,22,9,2.953690034,1.345084344,1.0,0.00010719652268403276,1.3399565335504094e-05,7.647839434021902e-05
+qa2,qa,short,mistral:latest,original,1,Kindly name the capital city of Japan in one word.,50, Tokyo,1.4180862859939225,17,2,1.215998462,0.180414529,1.0,0.00010719652268403276,1.3399565335504094e-05,7.647839434021902e-05
+qa3,qa,short,mistral:latest,original,1,How many continents are there on Earth? Reply with a number only.,65,7,2.0163451229891507,21,2,1.812532139,0.184119465,1.0,0.00010719652268403276,1.3399565335504094e-05,7.647839434021902e-05
+qa4,qa,medium,mistral:latest,original,1,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135, Oxygen,3.9054458440077724,46,3,3.557719786,0.328383706,1.0,0.00010719652268403276,1.3399565335504094e-05,7.647839434021902e-05
+qa5,qa,short,mistral:latest,original,1,I was wondering if you could please say how many days are in a leap year?,73," A leap year has 366 days. The extra day is added to the month of February, making it 29 days long instead of the usual 28. This additional day occurs every four years, except for years that are exactly divisible by 100. However, if the year is",12.063684815002489,22,64,1.626111081,10.41754304,1.0,0.00010719652268403276,1.3399565335504094e-05,7.647839434021902e-05
+qa6,qa,short,mistral:latest,original,1,What is generally named as the longest river in the world? One word.,68, Nile,1.882804363995092,20,3,1.52391921,0.340537105,1.0,0.00010719652268403276,1.3399565335504094e-05,7.647839434021902e-05
+cls1,classification,short,mistral:latest,original,1,Classify sentiment as positive or negative only: I love this product.,69, Positive,1.9774999630026286,19,3,1.561273371,0.396602099,1.0,0.00010719652268403276,1.3399565335504094e-05,7.647839434021902e-05
+cls2,classification,short,mistral:latest,original,1,Classify sentiment as positive or negative only: This movie was terrible and boring.,84, Negative,1.7351145339926006,21,3,1.144524961,0.566971949,1.0,0.00010719652268403276,1.3399565335504094e-05,7.647839434021902e-05
+qa1,qa,short,mistral:latest,capef_full,1,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93, The capital of France is Paris.,7.96282834399608,28,8,5.315745727,2.614640465,1.0,0.0002031281637090299,2.5391020463628738e-05,0.00014491996024473401
+qa2,qa,short,mistral:latest,capef_full,1,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"1. Tokyo
+
+* Tokyo is the largest metropolis and capital city of Japan.
+* It is located on the eastern coast of Honshu, Japan's main island.
+* Tokyo is one of the 47 prefectures of Japan and serves as its political center.
+* The",20.25980647400138,40,64,6.879075314,13.340565062,1.0,0.0002031281637090299,2.5391020463628738e-05,0.00014491996024473401
+qa3,qa,short,mistral:latest,capef_full,1,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,7,3.603224623002461,43,2,3.417440361,0.166033329,1.0,0.0002031281637090299,2.5391020463628738e-05,0.00014491996024473401
+qa4,qa,medium,mistral:latest,capef_full,1,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128, Oxygen,4.065738895005779,45,3,3.705513524,0.340900154,1.0,0.0002031281637090299,2.5391020463628738e-05,0.00014491996024473401
+qa5,qa,short,mistral:latest,capef_full,1,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"366 days, with an extra day (February 29) in a leap year.",6.946746223999071,36,23,2.974525462,3.953271753,1.0,0.0002031281637090299,2.5391020463628738e-05,0.00014491996024473401
+qa6,qa,short,mistral:latest,capef_full,1,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"1. Nile: Flows through Africa, with its main tributaries being the White Nile and the Blue Nile.
+
+2. Amazon: Located in South America, it is the second longest river by volume of water discharged.
+
+3. Danube: Runs through Europe",20.091302293003537,48,64,4.51821243,15.549871383,1.0,0.0002031281637090299,2.5391020463628738e-05,0.00014491996024473401
+cls1,classification,short,mistral:latest,capef_full,1,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132, Positive,5.4534897720004665,41,3,4.960087951,0.461897692,1.0,0.0002031281637090299,2.5391020463628738e-05,0.00014491996024473401
+cls2,classification,short,mistral:latest,capef_full,1,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147, Negative,3.847083657004987,43,3,3.425220741,0.396045536,1.0,0.0002031281637090299,2.5391020463628738e-05,0.00014491996024473401
+qa1,qa,short,llama2:latest,original,1,Could you please tell me: what is the capital of France? thanks in advance.,75,Of course! The capital of France is Paris.,3.400286727992352,37,11,1.79338786,1.56522818,1.0,0.00013530421660096196,1.6913027075120245e-05,9.65315755960069e-05
+qa2,qa,short,llama2:latest,original,1,Kindly name the capital city of Japan in one word.,50,"
+Tokyo",2.131986323001911,32,5,1.47711732,0.622344577,1.0,0.00013530421660096196,1.6913027075120245e-05,9.65315755960069e-05
+qa3,qa,short,llama2:latest,original,1,How many continents are there on Earth? Reply with a number only.,65,"
+7",2.066756758009433,36,3,1.72814712,0.307677189,1.0,0.00013530421660096196,1.6913027075120245e-05,9.65315755960069e-05
+qa4,qa,medium,llama2:latest,original,1,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135,"
+Air",4.272699991997797,63,4,3.735582996,0.503393321,0.0,0.00013530421660096196,1.6913027075120245e-05,9.65315755960069e-05
+qa5,qa,short,llama2:latest,original,1,I was wondering if you could please say how many days are in a leap year?,73,"
+Of course! A leap year has 366 days, instead of the usual 365 days in a non-leap year. The extra day in a leap year is added to the month of February, which typically has 28 days in a non-leap year but ",20.56382712299819,38,64,2.176891528,18.34253306,1.0,0.00013530421660096196,1.6913027075120245e-05,9.65315755960069e-05
+qa6,qa,short,llama2:latest,original,1,What is generally named as the longest river in the world? One word.,68,"
+The longest river in the world is the Nile River.",7.086353304999648,35,14,3.518801351,3.427618167,1.0,0.00013530421660096196,1.6913027075120245e-05,9.65315755960069e-05
+cls1,classification,short,llama2:latest,original,1,Classify sentiment as positive or negative only: I love this product.,69,Sentiment: Positive,3.6057387219916563,34,7,2.255627027,1.275924512,1.0,0.00013530421660096196,1.6913027075120245e-05,9.65315755960069e-05
+cls2,classification,short,llama2:latest,original,1,Classify sentiment as positive or negative only: This movie was terrible and boring.,84,Sentiment: Negative,2.628721895001945,37,7,1.533940646,1.051380249,1.0,0.00013530421660096196,1.6913027075120245e-05,9.65315755960069e-05
+qa1,qa,short,llama2:latest,capef_full,1,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93,"
+The capital of France is Paris. Located in the northern central part of the country, Paris is known for its iconic landmarks such as the Eiffel Tower, Notre-Dame Cathedral, and the Louvre Museum.",10.989140962003148,44,50,2.89905719,8.048431592,1.0,0.0001900375296281533,2.375469120351916e-05,0.0001355805651754393
+qa2,qa,short,llama2:latest,capef_full,1,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"
+• Tokyo
+• Kyoto
+• Nagoya
+• Osaka
+• Sapporo",6.61228953099635,55,22,3.208974367,3.370522263,1.0,0.0001900375296281533,2.375469120351916e-05,0.0001355805651754393
+qa3,qa,short,llama2:latest,capef_full,1,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,"
+7",3.8216147759958403,58,3,3.428251951,0.360054813,1.0,0.0001900375296281533,2.375469120351916e-05,0.0001355805651754393
+qa4,qa,medium,llama2:latest,capef_full,1,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128,"
+Oxygen",5.404390013005468,62,4,4.668981646,0.695335892,1.0,0.0001900375296281533,2.375469120351916e-05,0.0001355805651754393
+qa5,qa,short,llama2:latest,capef_full,1,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"
+A leap year has 366 days, not 365.",10.089765152995824,52,19,4.913565857,5.125976978,1.0,0.0001900375296281533,2.375469120351916e-05,0.0001355805651754393
+qa6,qa,short,llama2:latest,capef_full,1,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"
+The longest river in the world is the Nile River. Here are some key facts about it:
+
+* Length: Approximately 4,160 miles (6,670 km)
+* Origin: Burundi and Rwanda
+* Mouth: Egyptian Mediter",18.77249519599718,62,64,6.61078281,12.102049332,1.0,0.0001900375296281533,2.375469120351916e-05,0.0001355805651754393
+cls1,classification,short,llama2:latest,capef_full,1,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132,Positive,3.885040552006103,56,3,3.500946786,0.349590747,1.0,0.0001900375296281533,2.375469120351916e-05,0.0001355805651754393
+cls2,classification,short,llama2:latest,capef_full,1,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147,Negative,3.520745761998114,59,4,2.997766545,0.488284547,1.0,0.0001900375296281533,2.375469120351916e-05,0.0001355805651754393
+qa1,qa,short,llama3.2:latest,original,2,Could you please tell me: what is the capital of France? thanks in advance.,75,The capital of France is Paris.,2.290963824998471,42,8,1.638435412,0.52565257,1.0,4.650365250019762e-05,5.812956562524703e-06,3.317761234339349e-05
+qa2,qa,short,llama3.2:latest,original,2,Kindly name the capital city of Japan in one word.,50,Tokyo.,1.1319047669967404,37,4,0.798266892,0.223454669,1.0,4.650365250019762e-05,5.812956562524703e-06,3.317761234339349e-05
+qa3,qa,short,llama3.2:latest,original,2,How many continents are there on Earth? Reply with a number only.,65,7,1.0627747740072664,39,2,0.878634646,0.073521097,1.0,4.650365250019762e-05,5.812956562524703e-06,3.317761234339349e-05
+qa4,qa,medium,llama3.2:latest,original,2,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135,Oxygen.,2.4003620209987275,66,4,2.062262638,0.225320501,1.0,4.650365250019762e-05,5.812956562524703e-06,3.317761234339349e-05
+qa5,qa,short,llama3.2:latest,original,2,I was wondering if you could please say how many days are in a leap year?,73,"There are 366 days in a leap year. This is because an extra day is added to the month of February, making it a 29-day month instead of the usual 28 days.",4.041843268991215,42,40,1.026214785,2.905281027,1.0,4.650365250019762e-05,5.812956562524703e-06,3.317761234339349e-05
+qa6,qa,short,llama3.2:latest,original,2,What is generally named as the longest river in the world? One word.,68,Nile.,1.2858687810075935,40,4,0.933643854,0.241085832,1.0,4.650365250019762e-05,5.812956562524703e-06,3.317761234339349e-05
+cls1,classification,short,llama3.2:latest,original,2,Classify sentiment as positive or negative only: I love this product.,69,Positive,1.1076529279962415,39,2,0.91126828,0.082727239,1.0,4.650365250019762e-05,5.812956562524703e-06,3.317761234339349e-05
+cls2,classification,short,llama3.2:latest,original,2,Classify sentiment as positive or negative only: This movie was terrible and boring.,84,Negative,0.8069483040017076,41,2,0.598763802,0.085790041,1.0,4.650365250019762e-05,5.812956562524703e-06,3.317761234339349e-05
+qa1,qa,short,llama3.2:latest,capef_full,2,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93,The capital of France is Paris.,2.6878113459970336,46,8,1.691438555,0.865528944,1.0,9.430788514257404e-05,1.1788485642821755e-05,6.728311188400316e-05
+qa2,qa,short,llama3.2:latest,capef_full,2,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"Tokyo
+
+• Located on the eastern coast of Honshu
+• Population over 38 million people
+• Major economic and cultural hub
+• Hosted 2020 Summer Olympics
+• Part of the Greater Tokyo Area",6.421439363999525,58,46,2.000703576,4.286157292,1.0,9.430788514257404e-05,1.1788485642821755e-05,6.728311188400316e-05
+qa3,qa,short,llama3.2:latest,capef_full,2,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,7,2.5444346349977423,57,2,2.267292541,0.104103333,1.0,9.430788514257404e-05,1.1788485642821755e-05,6.728311188400316e-05
+qa4,qa,medium,llama3.2:latest,capef_full,2,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128,Oxygen,3.3057656869932543,65,3,2.943869868,0.204862998,1.0,9.430788514257404e-05,1.1788485642821755e-05,6.728311188400316e-05
+qa5,qa,short,llama3.2:latest,capef_full,2,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"There are 366 days in a leap year, consisting of 52 weeks and 2 extra days (February 29).",4.784190788996057,52,26,2.154431595,2.475173909,1.0,9.430788514257404e-05,1.1788485642821755e-05,6.728311188400316e-05
+qa6,qa,short,llama3.2:latest,capef_full,2,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"The Nile River.
+
+Here are some key facts about the Nile:
+
+• It's located in northeastern Africa.
+• It flows through 11 countries, including Egypt and Sudan.
+• The river is approximately 6,695 kilometers (4,160 miles) long.
+• It's considered one of the most historically significant rivers in",8.352609173001838,65,64,2.665885406,5.541436004,1.0,9.430788514257404e-05,1.1788485642821755e-05,6.728311188400316e-05
+cls1,classification,short,llama3.2:latest,capef_full,2,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132,Positive.,2.209943794994615,57,3,1.911419024,0.17217988,1.0,9.430788514257404e-05,1.1788485642821755e-05,6.728311188400316e-05
+cls2,classification,short,llama3.2:latest,capef_full,2,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147,Negative.,1.7844864709913963,59,3,1.501901316,0.157191395,1.0,9.430788514257404e-05,1.1788485642821755e-05,6.728311188400316e-05
+qa1,qa,short,mistral:latest,original,2,Could you please tell me: what is the capital of France? thanks in advance.,75, The capital city of France is Paris.,2.9594632020016434,22,9,1.606565961,1.333798932,1.0,0.00010200348449609349,1.2750435562011686e-05,7.277346798237744e-05
+qa2,qa,short,mistral:latest,original,2,Kindly name the capital city of Japan in one word.,50, Tokyo,1.420607423002366,17,2,1.238320646,0.16440476,1.0,0.00010200348449609349,1.2750435562011686e-05,7.277346798237744e-05
+qa3,qa,short,mistral:latest,original,2,How many continents are there on Earth? Reply with a number only.,65,7,1.8082719980011461,21,2,1.612293329,0.177181228,1.0,0.00010200348449609349,1.2750435562011686e-05,7.277346798237744e-05
+qa4,qa,medium,mistral:latest,original,2,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135, Oxygen,4.3237494669883745,46,3,3.976040324,0.329829727,1.0,0.00010200348449609349,1.2750435562011686e-05,7.277346798237744e-05
+qa5,qa,short,mistral:latest,original,2,I was wondering if you could please say how many days are in a leap year?,73," A leap year has 366 days. The extra day is added to the month of February, making it 29 days long instead of the usual 28. This additional day occurs every four years, except for years that are exactly divisible by 100. However, if the year is",15.52177232899703,22,64,1.685130868,13.811985798,1.0,0.00010200348449609349,1.2750435562011686e-05,7.277346798237744e-05
+qa6,qa,short,mistral:latest,original,2,What is generally named as the longest river in the world? One word.,68, Nile,3.245078164996812,20,3,2.632187639,0.58093245,1.0,0.00010200348449609349,1.2750435562011686e-05,7.277346798237744e-05
+cls1,classification,short,mistral:latest,original,2,Classify sentiment as positive or negative only: I love this product.,69, Positive,2.966194786989945,19,3,2.347751647,0.574269203,1.0,0.00010200348449609349,1.2750435562011686e-05,7.277346798237744e-05
+cls2,classification,short,mistral:latest,original,2,Classify sentiment as positive or negative only: This movie was terrible and boring.,84, Negative,2.094295058006537,21,3,1.465754366,0.571473293,1.0,0.00010200348449609349,1.2750435562011686e-05,7.277346798237744e-05
+qa1,qa,short,mistral:latest,capef_full,2,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93, The capital of France is Paris.,5.241815340006724,28,8,3.74227121,1.470913946,1.0,0.00020765234002529653,2.5956542503162066e-05,0.00014814769311998757
+qa2,qa,short,mistral:latest,capef_full,2,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"1. Tokyo
+
+* Tokyo is the largest metropolis and capital city of Japan.
+* It is located on the eastern coast of Honshu, Japan's main island.
+* Tokyo is one of the 47 prefectures of Japan and serves as its political center.
+* The",14.586869086997467,40,64,3.544095889,11.020590733,1.0,0.00020765234002529653,2.5956542503162066e-05,0.00014814769311998757
+qa3,qa,short,mistral:latest,capef_full,2,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,7,4.054085297000711,43,2,3.847857721,0.184624872,1.0,0.00020765234002529653,2.5956542503162066e-05,0.00014814769311998757
+qa4,qa,medium,mistral:latest,capef_full,2,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128, Oxygen,4.794922049986781,45,3,4.351640836,0.42094214,1.0,0.00020765234002529653,2.5956542503162066e-05,0.00014814769311998757
+qa5,qa,short,mistral:latest,capef_full,2,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"366 days, with an extra day (February 29) in a leap year.",8.753114132006885,36,23,3.76278926,4.964219354,1.0,0.00020765234002529653,2.5956542503162066e-05,0.00014814769311998757
+qa6,qa,short,mistral:latest,capef_full,2,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"1. Nile: Flows through Africa, with its main tributaries being the White Nile and the Blue Nile.
+
+2. Amazon: Located in South America, it is the second longest river by volume of water discharged.
+
+3. Danube: Runs through Europe",22.538924213004066,48,64,5.374181907,17.137408547,1.0,0.00020765234002529653,2.5956542503162066e-05,0.00014814769311998757
+cls1,classification,short,mistral:latest,capef_full,2,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132, Positive,6.383037895007874,41,3,5.584838986,0.771420028,1.0,0.00020765234002529653,2.5956542503162066e-05,0.00014814769311998757
+cls2,classification,short,mistral:latest,capef_full,2,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147, Negative,5.252798561996315,43,3,4.68872577,0.531951283,1.0,0.00020765234002529653,2.5956542503162066e-05,0.00014814769311998757
+qa1,qa,short,llama2:latest,original,2,Could you please tell me: what is the capital of France? thanks in advance.,75,Of course! The capital of France is Paris.,5.975448309996864,37,11,3.033179135,2.865684417,1.0,0.00015405817299460683,1.9257271624325854e-05,0.0001099114169994453
+qa2,qa,short,llama2:latest,original,2,Kindly name the capital city of Japan in one word.,50,"
+Tokyo",3.1829820099956123,32,5,2.209771262,0.920741366,1.0,0.00015405817299460683,1.9257271624325854e-05,0.0001099114169994453
+qa3,qa,short,llama2:latest,original,2,How many continents are there on Earth? Reply with a number only.,65,"
+7",2.869159457986825,36,3,2.407159604,0.418317044,1.0,0.00015405817299460683,1.9257271624325854e-05,0.0001099114169994453
+qa4,qa,medium,llama2:latest,original,2,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135,"
+Air",5.9812191289965995,63,4,5.317958238,0.619539792,0.0,0.00015405817299460683,1.9257271624325854e-05,0.0001099114169994453
+qa5,qa,short,llama2:latest,original,2,I was wondering if you could please say how many days are in a leap year?,73,"
+Of course! A leap year has 366 days, instead of the usual 365 days in a non-leap year. The extra day in a leap year is added to the month of February, which typically has 28 days in a non-leap year but ",18.91661254099745,38,64,2.350005338,16.526042079,1.0,0.00015405817299460683,1.9257271624325854e-05,0.0001099114169994453
+qa6,qa,short,llama2:latest,original,2,What is generally named as the longest river in the world? One word.,68,"
+The longest river in the world is the Nile River.",7.463436057994841,35,14,3.214459738,4.191343986,1.0,0.00015405817299460683,1.9257271624325854e-05,0.0001099114169994453
+cls1,classification,short,llama2:latest,original,2,Classify sentiment as positive or negative only: I love this product.,69,Sentiment: Positive,5.220453562011244,34,7,3.513633758,1.647051363,1.0,0.00015405817299460683,1.9257271624325854e-05,0.0001099114169994453
+cls2,classification,short,llama2:latest,original,2,Classify sentiment as positive or negative only: This movie was terrible and boring.,84,Sentiment: Negative,3.717492720010341,37,7,2.043730912,1.614982815,1.0,0.00015405817299460683,1.9257271624325854e-05,0.0001099114169994453
+qa1,qa,short,llama2:latest,capef_full,2,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93,"
+The capital of France is Paris. Located in the northern central part of the country, Paris is known for its iconic landmarks such as the Eiffel Tower, Notre-Dame Cathedral, and the Louvre Museum.",14.386077193004894,44,50,3.882587538,10.373353213,1.0,0.00023559451672018462,2.9449314590023077e-05,0.00016808278760336524
+qa2,qa,short,llama2:latest,capef_full,2,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"
+• Tokyo
+• Kyoto
+• Nagoya
+• Osaka
+• Sapporo",10.378281704004621,55,22,4.974876261,5.360760222,1.0,0.00023559451672018462,2.9449314590023077e-05,0.00016808278760336524
+qa3,qa,short,llama2:latest,capef_full,2,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,"
+7",6.409101571000065,58,3,5.593400409,0.744080825,1.0,0.00023559451672018462,2.9449314590023077e-05,0.00016808278760336524
+qa4,qa,medium,llama2:latest,capef_full,2,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128,"
+Oxygen",7.245536043992615,62,4,6.109321175,1.024540041,1.0,0.00023559451672018462,2.9449314590023077e-05,0.00016808278760336524
+qa5,qa,short,llama2:latest,capef_full,2,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"
+A leap year has 366 days, not 365.",8.943339391000336,52,19,4.489264201,4.38590075,1.0,0.00023559451672018462,2.9449314590023077e-05,0.00016808278760336524
+qa6,qa,short,llama2:latest,capef_full,2,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"
+The longest river in the world is the Nile River. Here are some key facts about it:
+
+* Length: Approximately 4,160 miles (6,670 km)
+* Origin: Burundi and Rwanda
+* Mouth: Egyptian Mediter",20.817881531998864,62,64,5.276130534,15.494699066,1.0,0.00023559451672018462,2.9449314590023077e-05,0.00016808278760336524
+cls1,classification,short,llama2:latest,capef_full,2,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132,Positive,6.675191973001347,56,3,6.064957921,0.554943184,1.0,0.00023559451672018462,2.9449314590023077e-05,0.00016808278760336524
+cls2,classification,short,llama2:latest,capef_full,2,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147,Negative,6.0394436640053755,59,4,5.014148968,0.964875035,1.0,0.00023559451672018462,2.9449314590023077e-05,0.00016808278760336524
+qa1,qa,short,llama3.2:latest,original,3,Could you please tell me: what is the capital of France? thanks in advance.,75,The capital of France is Paris.,2.15353561899974,42,8,1.333413449,0.637116662,1.0,4.660636831203843e-05,5.8257960390048034e-06,3.325089401490901e-05
+qa2,qa,short,llama3.2:latest,original,3,Kindly name the capital city of Japan in one word.,50,Tokyo.,1.4303168629994616,37,4,0.968289034,0.324876525,1.0,4.660636831203843e-05,5.8257960390048034e-06,3.325089401490901e-05
+qa3,qa,short,llama3.2:latest,original,3,How many continents are there on Earth? Reply with a number only.,65,7,1.2840358020039275,39,2,1.062326461,0.089816487,1.0,4.660636831203843e-05,5.8257960390048034e-06,3.325089401490901e-05
+qa4,qa,medium,llama3.2:latest,original,3,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135,Oxygen.,2.8188154809904518,66,4,2.425114128,0.263871322,1.0,4.660636831203843e-05,5.8257960390048034e-06,3.325089401490901e-05
+qa5,qa,short,llama3.2:latest,original,3,I was wondering if you could please say how many days are in a leap year?,73,"There are 366 days in a leap year. This is because an extra day is added to the month of February, making it a 29-day month instead of the usual 28 days.",4.9395415540057,42,40,1.441827202,3.372122962,1.0,4.660636831203843e-05,5.8257960390048034e-06,3.325089401490901e-05
+qa6,qa,short,llama3.2:latest,original,3,What is generally named as the longest river in the world? One word.,68,Nile.,1.442060303001199,40,4,1.063636411,0.254636606,1.0,4.660636831203843e-05,5.8257960390048034e-06,3.325089401490901e-05
+cls1,classification,short,llama3.2:latest,original,3,Classify sentiment as positive or negative only: I love this product.,69,Positive,1.2963967010000488,39,2,1.061464726,0.09850668,1.0,4.660636831203843e-05,5.8257960390048034e-06,3.325089401490901e-05
+cls2,classification,short,llama3.2:latest,original,3,Classify sentiment as positive or negative only: This movie was terrible and boring.,84,Negative,0.9014184779953212,41,2,0.673573749,0.091203375,1.0,4.660636831203843e-05,5.8257960390048034e-06,3.325089401490901e-05
+qa1,qa,short,llama3.2:latest,capef_full,3,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93,The capital of France is Paris.,3.5406395989994053,46,8,2.110002952,1.281376454,1.0,0.00019225055929333897,2.4031319911667372e-05,0.00013715943127279905
+qa2,qa,short,llama3.2:latest,capef_full,3,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"Tokyo
+
+• Located on the eastern coast of Honshu
+• Population over 38 million people
+• Major economic and cultural hub
+• Hosted 2020 Summer Olympics
+• Part of the Greater Tokyo Area",15.381499194001663,58,46,3.249337506,11.900045741,1.0,0.00019225055929333897,2.4031319911667372e-05,0.00013715943127279905
+qa3,qa,short,llama3.2:latest,capef_full,3,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,7,8.078626999005792,57,2,7.605130137,0.197661256,1.0,0.00019225055929333897,2.4031319911667372e-05,0.00013715943127279905
+qa4,qa,medium,llama3.2:latest,capef_full,3,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128,Oxygen,7.695196547007072,65,3,6.928372662,0.443220389,1.0,0.00019225055929333897,2.4031319911667372e-05,0.00013715943127279905
+qa5,qa,short,llama3.2:latest,capef_full,3,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"There are 366 days in a leap year, consisting of 52 weeks and 2 extra days (February 29).",7.4047496619896265,52,26,3.780754009,3.375847611,1.0,0.00019225055929333897,2.4031319911667372e-05,0.00013715943127279905
+qa6,qa,short,llama3.2:latest,capef_full,3,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"The Nile River.
+
+Here are some key facts about the Nile:
+
+• It's located in northeastern Africa.
+• It flows through 11 countries, including Egypt and Sudan.
+• The river is approximately 6,695 kilometers (4,160 miles) long.
+• It's considered one of the most historically significant rivers in",17.28782101799152,65,64,3.674679694,13.452947639,1.0,0.00019225055929333897,2.4031319911667372e-05,0.00013715943127279905
+cls1,classification,short,llama3.2:latest,capef_full,3,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132,Positive.,5.878122602996882,57,3,4.708909387,0.860985128,1.0,0.00019225055929333897,2.4031319911667372e-05,0.00013715943127279905
+cls2,classification,short,llama3.2:latest,capef_full,3,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147,Negative.,13.61717864900129,59,3,11.88569451,0.896348562,1.0,0.00019225055929333897,2.4031319911667372e-05,0.00013715943127279905
+qa1,qa,short,mistral:latest,original,3,Could you please tell me: what is the capital of France? thanks in advance.,75, The capital city of France is Paris.,15.386188314994797,22,9,10.281676249,5.009696999,1.0,0.00016690158039215383,2.086269754901923e-05,0.00011907443041655861
+qa2,qa,short,mistral:latest,original,3,Kindly name the capital city of Japan in one word.,50, Tokyo,4.342600856005447,17,2,3.944860807,0.360209136,1.0,0.00016690158039215383,2.086269754901923e-05,0.00011907443041655861
+qa3,qa,short,mistral:latest,original,3,How many continents are there on Earth? Reply with a number only.,65,7,3.9617522429907694,21,2,3.492162399,0.434194001,1.0,0.00016690158039215383,2.086269754901923e-05,0.00011907443041655861
+qa4,qa,medium,mistral:latest,original,3,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135, Oxygen,12.280554163007764,46,3,11.420752852,0.816552798,1.0,0.00016690158039215383,2.086269754901923e-05,0.00011907443041655861
+qa5,qa,short,mistral:latest,original,3,I was wondering if you could please say how many days are in a leap year?,73," A leap year has 366 days. The extra day is added to the month of February, making it 29 days long instead of the usual 28. This additional day occurs every four years, except for years that are exactly divisible by 100. However, if the year is",21.39137254000525,22,64,4.174042097,17.174009755,1.0,0.00016690158039215383,2.086269754901923e-05,0.00011907443041655861
+qa6,qa,short,mistral:latest,original,3,What is generally named as the longest river in the world? One word.,68, Nile,2.5621435240027495,20,3,2.052953672,0.484966889,1.0,0.00016690158039215383,2.086269754901923e-05,0.00011907443041655861
+cls1,classification,short,mistral:latest,original,3,Classify sentiment as positive or negative only: I love this product.,69, Positive,2.211056815009215,19,3,1.734954862,0.452143396,1.0,0.00016690158039215383,2.086269754901923e-05,0.00011907443041655861
+cls2,classification,short,mistral:latest,original,3,Classify sentiment as positive or negative only: This movie was terrible and boring.,84, Negative,1.7651905120001175,21,3,1.179222669,0.562433795,1.0,0.00016690158039215383,2.086269754901923e-05,0.00011907443041655861
+qa1,qa,short,mistral:latest,capef_full,3,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93, The capital of France is Paris.,5.297347035011626,28,8,3.674771888,1.598468656,1.0,0.0002526312922754933,3.1578911534436665e-05,0.00018023752179232024
+qa2,qa,short,mistral:latest,capef_full,3,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"1. Tokyo
+
+* Tokyo is the largest metropolis and capital city of Japan.
+* It is located on the eastern coast of Honshu, Japan's main island.
+* Tokyo is one of the 47 prefectures of Japan and serves as its political center.
+* The",23.327755922000506,40,64,3.980504967,19.322208232,1.0,0.0002526312922754933,3.1578911534436665e-05,0.00018023752179232024
+qa3,qa,short,mistral:latest,capef_full,3,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,7,7.193400375996134,43,2,6.881142754,0.274065979,1.0,0.0002526312922754933,3.1578911534436665e-05,0.00018023752179232024
+qa4,qa,medium,mistral:latest,capef_full,3,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128, Oxygen,5.908255515998462,45,3,5.453491332,0.423676119,1.0,0.0002526312922754933,3.1578911534436665e-05,0.00018023752179232024
+qa5,qa,short,mistral:latest,capef_full,3,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"366 days, with an extra day (February 29) in a leap year.",7.968743044999428,36,23,3.785223878,4.158538488,1.0,0.0002526312922754933,3.1578911534436665e-05,0.00018023752179232024
+qa6,qa,short,mistral:latest,capef_full,3,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"1. Nile: Flows through Africa, with its main tributaries being the White Nile and the Blue Nile.
+
+2. Amazon: Located in South America, it is the second longest river by volume of water discharged.
+
+3. Danube: Runs through Europe",25.69782855900121,48,64,4.890200081,20.776790903,1.0,0.0002526312922754933,3.1578911534436665e-05,0.00018023752179232024
+cls1,classification,short,mistral:latest,capef_full,3,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132, Positive,10.15439479800989,41,3,9.362097721,0.716799584,1.0,0.0002526312922754933,3.1578911534436665e-05,0.00018023752179232024
+cls2,classification,short,mistral:latest,capef_full,3,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147, Negative,4.833089164007106,43,3,4.308190928,0.492556729,1.0,0.0002526312922754933,3.1578911534436665e-05,0.00018023752179232024
+qa1,qa,short,llama2:latest,original,3,Could you please tell me: what is the capital of France? thanks in advance.,75,Of course! The capital of France is Paris.,4.3012655950005865,37,11,2.373576701,1.87492754,1.0,0.00015721997455508545,1.965249681938568e-05,0.00011216717586655472
+qa2,qa,short,llama2:latest,original,3,Kindly name the capital city of Japan in one word.,50,"
+Tokyo",2.533687369010295,32,5,1.77654237,0.72244476,1.0,0.00015721997455508545,1.965249681938568e-05,0.00011216717586655472
+qa3,qa,short,llama2:latest,original,3,How many continents are there on Earth? Reply with a number only.,65,"
+7",2.552729996998096,36,3,2.050849915,0.467121447,1.0,0.00015721997455508545,1.965249681938568e-05,0.00011216717586655472
+qa4,qa,medium,llama2:latest,original,3,Example: Q: What is H2O? A: water. Example: Q: What is NaCl? A: salt. Please answer with one word: which gas do humans breathe to live?,135,"
+Air",5.445179999995162,63,4,4.743028342,0.66376551,0.0,0.00015721997455508545,1.965249681938568e-05,0.00011216717586655472
+qa5,qa,short,llama2:latest,original,3,I was wondering if you could please say how many days are in a leap year?,73,"
+Of course! A leap year has 366 days, instead of the usual 365 days in a non-leap year. The extra day in a leap year is added to the month of February, which typically has 28 days in a non-leap year but ",26.12356842600275,38,64,2.861583296,23.21653967,1.0,0.00015721997455508545,1.965249681938568e-05,0.00011216717586655472
+qa6,qa,short,llama2:latest,original,3,What is generally named as the longest river in the world? One word.,68,"
+The longest river in the world is the Nile River.",6.734505446002004,35,14,3.387290657,3.273227744,1.0,0.00015721997455508545,1.965249681938568e-05,0.00011216717586655472
+cls1,classification,short,llama2:latest,original,3,Classify sentiment as positive or negative only: I love this product.,69,Sentiment: Positive,3.5826618150022114,34,7,2.286053193,1.250251118,1.0,0.00015721997455508545,1.965249681938568e-05,0.00011216717586655472
+cls2,classification,short,llama2:latest,original,3,Classify sentiment as positive or negative only: This movie was terrible and boring.,84,Sentiment: Negative,2.9268427250062814,37,7,1.627911166,1.25390444,1.0,0.00015721997455508545,1.965249681938568e-05,0.00011216717586655472
+qa1,qa,short,llama2:latest,capef_full,3,Tell me: what is the capital of France? Answer directly in one or two sentences. No preamble.,93,"
+The capital of France is Paris. Located in the northern central part of the country, Paris is known for its iconic landmarks such as the Eiffel Tower, Notre-Dame Cathedral, and the Louvre Museum.",25.81518952800252,44,50,4.398354357,21.376135361,1.0,0.00029135813902024423,3.641976737753053e-05,0.00020786684206074206
+qa2,qa,short,llama2:latest,capef_full,3,Kindly name the capital city of Japan in one word. Return at most 5 concise bullet points. Use a bulleted list only. No intro or outro.,135,"
+• Tokyo
+• Kyoto
+• Nagoya
+• Osaka
+• Sapporo",17.259671213992988,55,22,11.182260044,5.981029163,1.0,0.00029135813902024423,3.641976737753053e-05,0.00020786684206074206
+qa3,qa,short,llama2:latest,capef_full,3,How many continents are there on Earth? Reply with a number only. Respond in at most 60 words. Be direct; no preamble. No fluff.,128,"
+7",6.01159887999529,58,3,5.362469631,0.598795188,1.0,0.00029135813902024423,3.641976737753053e-05,0.00020786684206074206
+qa4,qa,medium,llama2:latest,capef_full,3,Example: Q: What is H2O? A: water. Example:Q: What are NaCl? A? salt. answer with one word: which gas do humans breathe to live?,128,"
+Oxygen",6.720806522993371,62,4,6.00126234,0.671299118,1.0,0.00029135813902024423,3.641976737753053e-05,0.00020786684206074206
+qa5,qa,short,llama2:latest,capef_full,3,How many days are in a leap year? Respond in at most 40 words. Be direct; no preamble. No fluff.,96,"
+A leap year has 366 days, not 365.",12.458343022997724,52,19,4.412835646,8.000193717,1.0,0.00029135813902024423,3.641976737753053e-05,0.00020786684206074206
+qa6,qa,short,llama2:latest,capef_full,3,What is generally named as the longest river in the world? One word. Answer in at most 100 words. Use at most 5 short bullet points. Use simple language a beginner can understand.,179,"
+The longest river in the world is the Nile River. Here are some key facts about it:
+
+* Length: Approximately 4,160 miles (6,670 km)
+* Origin: Burundi and Rwanda
+* Mouth: Egyptian Mediter",28.25752818500041,62,64,9.190261073,18.981973929,1.0,0.00029135813902024423,3.641976737753053e-05,0.00020786684206074206
+cls1,classification,short,llama2:latest,capef_full,3,Classify sentiment as positive or negative only: I love this product. Respond in at most 60 words. Be direct; no preamble. No fluff.,132,Positive,6.925688082003035,56,3,5.999792912,0.872454305,1.0,0.00029135813902024423,3.641976737753053e-05,0.00020786684206074206
+cls2,classification,short,llama2:latest,capef_full,3,Classify sentiment as positive or negative only: This movie was terrible and boring. Respond in at most 60 words. Be direct; no preamble. No fluff.,147,Negative,5.228960348991677,59,4,4.256664796,0.905793258,1.0,0.00029135813902024423,3.641976737753053e-05,0.00020786684206074206

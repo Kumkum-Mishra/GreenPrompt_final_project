@@ -1,0 +1,34 @@
+{
+  "model": "mistral-small3.2:24b",
+  "digest": "5a408ab55df5c1b5cf46533c368813b30bf9e4d8fc39263bf2a3338cfa3b895b",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "mistral3",
+    "families": [
+      "mistral3"
+    ],
+    "parameter_size": "24.0B",
+    "quantization_level": "Q4_K_M"
+  },
+  "capabilities": [
+    "completion",
+    "vision",
+    "tools"
+  ],
+  "think_disabled": false,
+  "num_ctx": 8192,
+  "size_vram": 16052691926,
+  "gpu": {
+    "name": "NVIDIA A100-PCIE-40GB",
+    "driver": "615.78.08",
+    "vbios": "92.00.90.00.08",
+    "power_limit_w": 250.0,
+    "memory_total_gb": 42.94967296,
+    "max_sm_clock_mhz": 1410,
+    "persistence_mode": 0
+  },
+  "ollama": "ollama version is 0.40.22",
+  "started_utc": "2026-12-18T18:28:41Z",
+  "finished_utc": "2026-12-18T19:44:15Z"
+}

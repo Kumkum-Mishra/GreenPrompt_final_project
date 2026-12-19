@@ -1,0 +1,7 @@
+criterion,lo,hi
+E_correct,0.0,0.675
+accuracy,0.0,1.0
+speed,0.0,0.842
+latency,0.0,0.486
+price,0.0,0.582
+context,0.0,0.999

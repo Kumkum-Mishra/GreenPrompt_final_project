@@ -1,0 +1,43 @@
+{
+  "mode": "v2",
+  "base": "google/flan-t5-base",
+  "cfg": {
+    "max_in": 512,
+    "max_tgt": 384,
+    "epochs": 10,
+    "bs": 32,
+    "lr": 0.0003,
+    "patience": 2
+  },
+  "n_train": 9448,
+  "n_val": 1204,
+  "n_train_groups": 9341,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.45745629001710864,
+      "val_loss": 0.2956930497434203,
+      "elapsed_s": 46.348602056503296
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2943449667780786,
+      "val_loss": 0.27778550267390983,
+      "elapsed_s": 93.02794528007507
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2058766750065056,
+      "val_loss": 0.2987890190623943,
+      "elapsed_s": 138.80066561698914
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1508790971962987,
+      "val_loss": 0.3322683676522347,
+      "elapsed_s": 183.0315601825714
+    }
+  ],
+  "best_val_loss": 0.27778550267390983,
+  "train_seconds": 183.03170156478882
+}

@@ -1,0 +1,4 @@
+hypothesis,tau,model_boot_lo,model_boot_hi,perm_p_one_sided
+H1,0.2088,-0.2683,0.7038,0.1705
+H1b,0.6484,0.2927,0.8961,0.0003
+H3,0.6923,0.4588,0.9013,

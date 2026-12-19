@@ -1,0 +1,59 @@
+# key | reference text (numbered by first citation in build_paper2.py). Lines starting with # are ignored.
+# VERIFY = written from memory with lower confidence; check before submission.
+helm | Liang P, Bommasani R, Lee T, et al. (2023) Holistic Evaluation of Language Models. Transactions on Machine Learning Research.
+arena | Chiang W-L, Zheng L, Sheng Y, et al. (2024) Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference. In: Proceedings of the 41st International Conference on Machine Learning (ICML), PMLR, vol 235, pp 8359–8388.
+openrouter | OpenRouter (2026) Models and endpoints API. https://openrouter.ai/api/v1/models. Snapshot retrieved 18 December 2026, 06:43 UTC; raw responses and SHA-256 hashes in the reproducibility bundle.
+hwangyoon | Hwang C-L, Yoon K (1981) Multiple Attribute Decision Making: Methods and Applications—A State-of-the-Art Survey. Lecture Notes in Economics and Mathematical Systems, vol 186. Springer. https://doi.org/10.1007/978-3-642-48318-9
+luccioni | Luccioni S, Jernite Y, Strubell E (2024) Power Hungry Processing: Watts Driving the Cost of AI Deployment? In: Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency (FAccT), pp 85–99. https://doi.org/10.1145/3630106.3658542
+samsi | Samsi S, Zhao D, McDonald J, Li B, Michaleas A, Jones M, Bergeron W, Kepner J, Tiwari D, Gadepally V (2023) From Words to Watts: Benchmarking the Energy Costs of Large Language Model Inference. In: 2023 IEEE High Performance Extreme Computing Conference (HPEC), pp 1–9.
+paper1 | Mishra K, Gola DK, Dhaka H, Kumar K (under review) When Does Prompt Compression Save Inference Energy? A Break-Even Model and Measurement Study of Input Compression and Output Control on Locally Served Language Models. Engineering Management Journal.
+mlenergy | Chung J-W, Liu J, Ma J, Wu R, Kweon OJ, Xia Y, Wu Z, Chowdhury M (2025) The ML.ENERGY Benchmark: Toward Automated Inference Energy Measurement and Optimization. arXiv:2505.06371.
+frugalgpt | Chen L, Zaharia M, Zou J (2024) FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance. Transactions on Machine Learning Research.
+hybridllm | Ding D, Mallick A, Wang C, Sim R, Mukherjee S, Rühle V, Lakshmanan LVS, Awadallah AH (2024) Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing. In: International Conference on Learning Representations (ICLR 2024).
+routellm | Ong I, Almahairi A, Wu V, Chiang W-L, Wu T, Gonzalez JE, Kadous MW, Stoica I (2025) RouteLLM: Learning to Route LLMs from Preference Data. In: International Conference on Learning Representations (ICLR 2025).
+automix | Aggarwal P, Madaan A, Anand A, Potharaju SP, Mishra S, Zhou P, Gupta A, Rajagopal D, Kappaganthu K, Yang Y, Upadhyay S, Faruqui M, Mausam (2024) AutoMix: Automatically Mixing Language Models. In: Advances in Neural Information Processing Systems (NeurIPS), vol 37.
+unified | Dekoninck J, Baader M, Vechev M (2025) A Unified Approach to Routing and Cascading for LLMs. In: Proceedings of the 42nd International Conference on Machine Learning (ICML), PMLR, vol 267, pp 12987–13010.
+oshea | O’Shea R, Deeney P, Triantaphyllou E, Diaz-Balteiro L, Tarim SA (2026) Weight Stability Intervals for Multi-Criteria Decision Analysis Using the Weighted Sum Model. Expert Systems with Applications 296:128460. https://doi.org/10.1016/j.eswa.2025.128460
+cruciani | Cruciani E, Verdecchia R (2025) Choosing to Be Green: Advancing Green AI via Dynamic Model Selection. In: Proceedings of the 2nd Workshop on Green-Aware Artificial Intelligence (Green-Aware AI@ECAI 2025), pp 92–100.
+smaa2 | Lahdelma R, Salminen P (2001) SMAA-2: Stochastic Multicriteria Acceptability Analysis for Group Decision Making. Operations Research 49(3):444–454.
+mmlu | Hendrycks D, Burns C, Basart S, Zou A, Mazeika M, Song D, Steinhardt J (2021) Measuring Massive Multitask Language Understanding. In: International Conference on Learning Representations (ICLR 2021).
+modelcards | Mitchell M, Wu S, Zaldivar A, Barnes P, Vasserman L, Hutchinson B, Spitzer E, Raji ID, Gebru T (2019) Model Cards for Model Reporting. In: Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT* 2019), pp 220–229. https://doi.org/10.1145/3287560.3287596
+mixllm | Wang X, Liu Y, Cheng W, Zhao X, Chen Z, Yu W, Fu Y, Chen H (2025) MixLLM: Dynamic Routing in Mixed Large Language Models. In: Proceedings of the 2025 Conference of the North American Chapter of the Association for Computational Linguistics (NAACL), pp 10912–10922. https://doi.org/10.18653/v1/2025.naacl-long.545
+yue | Yue M, Zhao J, Zhang M, Du L, Yao Z (2024) Large Language Model Cascades with Mixture of Thought Representations for Cost-Efficient Reasoning. In: International Conference on Learning Representations (ICLR 2024).
+jareno | Jareño J, Aragón-Jurado JM, De La Torre JC, Ruiz P, Dorronsoro B (2026) Energy-efficient large language models. Future Generation Computer Systems 182:108483. https://doi.org/10.1016/j.future.2026.108483
+vikor | Opricovic S, Tzeng G-H (2004) Compromise solution by MCDM methods: A comparative analysis of VIKOR and TOPSIS. European Journal of Operational Research 156(2):445–455.
+strubell | Strubell E, Ganesh A, McCallum A (2019) Energy and Policy Considerations for Deep Learning in NLP. In: Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics (ACL), pp 3645–3650. https://doi.org/10.18653/v1/P19-1355
+henderson | Henderson P, Hu J, Romoff J, Brunskill E, Jurafsky D, Pineau J (2020) Towards the Systematic Reporting of the Energy and Carbon Footprints of Machine Learning. Journal of Machine Learning Research 21(248):1–43.
+schwartz | Schwartz R, Dodge J, Smith NA, Etzioni O (2020) Green AI. Communications of the ACM 63(12):54–63.
+verdecchia | Verdecchia R, Sallou J, Cruz L (2023) A Systematic Review of Green AI. WIREs Data Mining and Knowledge Discovery 13(4):e1507. https://doi.org/10.1002/widm.1507
+vllm | Kwon W, Li Z, Zhuang S, Sheng Y, Zheng L, Yu CH, Gonzalez JE, Zhang H, Stoica I (2023) Efficient Memory Management for Large Language Model Serving with PagedAttention. In: Proceedings of the 29th Symposium on Operating Systems Principles (SOSP), pp 611–626. https://doi.org/10.1145/3600006.3613165
+distserve | Zhong Y, Liu S, Chen J, Hu J, Zhu Y, Liu X, Jin X, Zhang H (2024) DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving. In: 18th USENIX Symposium on Operating Systems Design and Implementation (OSDI 24), pp 193–210.
+mlperf | Reddi VJ, Cheng C, Kanter D, Mattson P, Schmuelling G, Wu C-J, Anderson B, Breughe M, Charlebois M, Chou W, et al. (2020) MLPerf Inference Benchmark. In: 2020 ACM/IEEE 47th Annual International Symposium on Computer Architecture (ISCA), pp 446–459. https://doi.org/10.1109/ISCA45697.2020.00045
+mlperfpower | Tschand A, Rajan ATR, Idgunji S, Ghosh A, Holleman J, Kiraly C, Ambalkar P, Borkar R, Chukka R, Cockrell T, et al. (2025) MLPerf Power: Benchmarking the Energy Efficiency of Machine Learning Systems from μWatts to MWatts for Sustainable AI. In: 2025 IEEE International Symposium on High-Performance Computer Architecture (HPCA). https://doi.org/10.1109/HPCA61900.2025.00092
+holm | Holm S (1979) A simple sequentially rejective multiple test procedure. Scandinavian Journal of Statistics 6(2):65–70.
+kendall | Kendall MG (1938) A new measure of rank correlation. Biometrika 30(1/2):81–93.
+efron | Efron B, Tibshirani RJ (1993) An Introduction to the Bootstrap. Chapman & Hall, New York.
+llama3 | Grattafiori A, Dubey A, Jauhri A, et al. (2024) The Llama 3 Herd of Models. arXiv:2407.21783.
+gemma3 | Gemma Team (2025) Gemma 3 Technical Report. arXiv:2503.19786.
+qwen3 | Yang A, Li A, Yang B, et al. (2025) Qwen3 Technical Report. arXiv:2505.09388.
+phi4 | Abdin M, Aneja J, Behl H, et al. (2024) Phi-4 Technical Report. arXiv:2412.08905.
+shazeer | Shazeer N, Mirhoseini A, Maziarz K, Davis A, Le Q, Hinton G, Dean J (2017) Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer. In: International Conference on Learning Representations (ICLR 2017).
+fedus | Fedus W, Zoph B, Shazeer N (2022) Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity. Journal of Machine Learning Research 23(120):1–39.
+ollama | Ollama (2026) Ollama, version 0.40.22. https://github.com/ollama/ollama.
+gsm8k | Cobbe K, Kosaraju V, Bavarian M, Chen M, Jun H, Kaiser L, Plappert M, Tworek J, Hilton J, Nakano R, Hesse C, Schulman J (2021) Training Verifiers to Solve Math Word Problems. arXiv:2110.14168.
+squad | Rajpurkar P, Zhang J, Lopyrev K, Liang P (2016) SQuAD: 100,000+ Questions for Machine Comprehension of Text. In: Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing (EMNLP), pp 2383–2392. https://doi.org/10.18653/v1/D16-1264
+mbpp | Austin J, Odena A, Nye M, Bosma M, Michalewski H, Dohan D, Jiang E, Cai C, Terry M, Le Q, Sutton C (2021) Program Synthesis with Large Language Models. arXiv:2108.07732.
+shrout | Shrout PE, Fleiss JL (1979) Intraclass correlations: Uses in assessing rater reliability. Psychological Bulletin 86(2):420–428.
+nosek | Nosek BA, Ebersole CR, DeHaven AC, Mellor DT (2018) The preregistration revolution. Proceedings of the National Academy of Sciences 115(11):2600–2606.
+# ---- added in revision (2026-12-19), energy-aware routing: verified on arXiv / publisher pages ----
+greenserv | Ziller T, Ilager S, Tundo A, Bartocci E, Mariani L, Brandic I (2026) GreenServ: Energy-Efficient Context-Aware Dynamic Routing for Multi-Model LLM Inference. arXiv:2601.17551.
+guide | Smirnova D, Nasiri H, Adamska M, Yu Z, Garraghan P (2026) Cost-Aware Model Orchestration for LLM-based Systems. In: Proceedings of the 6th European Workshop on Machine Learning and Systems (EuroMLSys '26), Edinburgh. https://doi.org/10.1145/3805621.3807624. Earlier version: Energy-Aware Data-Driven Model Selection in LLM-Orchestrated AI Systems, arXiv:2512.01099v1.
+measuredjoules | Siddiqui MAR, Rojas D, Yang C, Cui W, Shi Y, Chen Y (2026) Measured Joules, Learned Routes: Learning to Route for Energy-Efficient LLM Serving. arXiv:2609.23085.
+ellismohr | Ellis-Mohr AR, Hartman M, Varshney LR (2025) Energy-Aware Routing to Large Reasoning Models. arXiv:2601.00823.
+# VERIFY: only a Lero web page was found (no authors, venue or DOI). Replace with the journal record (ScienceDirect) before submission.
+pearl | Lero, the Research Ireland Centre for Software (2026) PEARL: Performance and Energy Aware Routing for LLMs. https://lero.ie/?p=8788.
+# ---- added in revision, Green AI context. VERIFY = written from memory; check details before submission ----
+patterson | Patterson D, Gonzalez J, Le Q, Liang C, Munguia L-M, Rothchild D, So D, Texier M, Dean J (2021) Carbon Emissions and Large Neural Network Training. arXiv:2104.10350.
+# VERIFY page range
+wusustainable | Wu C-J, Raghavendra R, Gupta U, Acun B, Ardalani N, Maeng K, Chang G, Behram FA, Huang J, Bai C, et al. (2022) Sustainable AI: Environmental Implications, Challenges and Opportunities. In: Proceedings of Machine Learning and Systems 4 (MLSys 2022), pp 795–813.
+bloom | Luccioni AS, Viguier S, Ligozat A-L (2023) Estimating the Carbon Footprint of BLOOM, a 176B Parameter Language Model. Journal of Machine Learning Research 24(253):1–15.

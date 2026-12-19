@@ -1,0 +1,34 @@
+{
+  "model": "ministral-3:3b",
+  "digest": "f04aa1c738f64e13c625b82ae92504fc0260fa6723b509ed1ece0fa188179b1d",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "mistral3",
+    "families": [
+      "mistral3"
+    ],
+    "parameter_size": "3.8B",
+    "quantization_level": "Q4_K_M"
+  },
+  "capabilities": [
+    "completion",
+    "vision",
+    "tools"
+  ],
+  "think_disabled": false,
+  "num_ctx": 8192,
+  "size_vram": 3464516074,
+  "gpu": {
+    "name": "NVIDIA A100-PCIE-40GB",
+    "driver": "615.78.08",
+    "vbios": "92.00.90.00.08",
+    "power_limit_w": 250.0,
+    "memory_total_gb": 42.94967296,
+    "max_sm_clock_mhz": 1410,
+    "persistence_mode": 1
+  },
+  "ollama": "ollama version is 0.40.22",
+  "started_utc": "2026-12-18T08:23:21Z",
+  "finished_utc": "2026-12-18T09:20:12Z"
+}

@@ -1,0 +1,25 @@
+study,cap,benchmark,model,method,n,cap_hit_rate
+Exp 6 gold-30,64,gold30,llama2:latest,capef_full,54,0.167
+Exp 6 gold-30,64,gold30,llama2:latest,llmlingua2,30,0.367
+Exp 6 gold-30,64,gold30,llama2:latest,original,54,0.13
+Exp 6 gold-30,64,gold30,llama2:latest,simple_rule_compression,30,0.1
+Exp 6 gold-30,64,gold30,llama3.2:latest,capef_full,54,0.185
+Exp 6 gold-30,64,gold30,llama3.2:latest,llmlingua2,30,0.367
+Exp 6 gold-30,64,gold30,llama3.2:latest,original,54,0.037
+Exp 6 gold-30,64,gold30,llama3.2:latest,simple_rule_compression,30,0.067
+Exp 6 gold-30,64,gold30,mistral:latest,capef_full,54,0.259
+Exp 6 gold-30,64,gold30,mistral:latest,llmlingua2,30,0.433
+Exp 6 gold-30,64,gold30,mistral:latest,original,54,0.111
+Exp 6 gold-30,64,gold30,mistral:latest,simple_rule_compression,30,0.1
+public pilot,256,gsm8k,llama2:latest,capef_full,50,0.0
+public pilot,256,gsm8k,llama2:latest,original,50,0.1
+public pilot,256,gsm8k,llama3.2:latest,capef_full,100,0.0
+public pilot,256,gsm8k,llama3.2:latest,original,50,0.1
+public pilot,256,gsm8k,mistral:latest,capef_full,50,0.02
+public pilot,256,gsm8k,mistral:latest,original,50,0.32
+public pilot,256,humaneval,llama2:latest,capef_full,20,0.7
+public pilot,256,humaneval,llama2:latest,original,20,0.95
+public pilot,256,humaneval,llama3.2:latest,capef_full,40,0.35
+public pilot,256,humaneval,llama3.2:latest,original,20,0.3
+public pilot,256,humaneval,mistral:latest,capef_full,20,0.4
+public pilot,256,humaneval,mistral:latest,original,20,0.6

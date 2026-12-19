@@ -1,0 +1,74 @@
+
+== e2_models
+                         model spec                       terms   n  k     r2  adj_r2   cv_r2
+              llama3.2:latest   M1                        t_in 300  1 0.0046  0.0013 -0.0100
+              llama3.2:latest   M2         t_in + style + task 300 19 0.4392  0.4012  0.3481
+              llama3.2:latest   M3                         gcs 300  1 0.0602  0.0571  0.0483
+              llama3.2:latest   M4                t_in + t_out 300  2 0.9989  0.9989  0.9989
+              llama3.2:latest   M5 t_in + t_out + style + task 300 20 0.9990  0.9989  0.9988
+              llama3.2:latest   M6                       t_out 300  1 0.9987  0.9987  0.9987
+mistral:7b-instruct-v0.3-q4_0   M1                        t_in 300  1 0.0194  0.0161  0.0075
+mistral:7b-instruct-v0.3-q4_0   M2         t_in + style + task 300 19 0.5066  0.4732  0.4290
+mistral:7b-instruct-v0.3-q4_0   M3                         gcs 300  1 0.0807  0.0776  0.0653
+mistral:7b-instruct-v0.3-q4_0   M4                t_in + t_out 300  2 0.9993  0.9993  0.9993
+mistral:7b-instruct-v0.3-q4_0   M5 t_in + t_out + style + task 300 20 0.9994  0.9993  0.9993
+mistral:7b-instruct-v0.3-q4_0   M6                       t_out 300  1 0.9991  0.9991  0.9991
+
+== e2_delta_r2
+                         model                         comparison  delta_r2     lo     hi
+              llama3.2:latest       style+task over T_in (M2-M1)    0.4346 0.3863 0.5472
+              llama3.2:latest            T_out over T_in (M4-M1)    0.9943 0.9674 0.9990
+              llama3.2:latest style+task over T_in+T_out (M5-M4)    0.0001 0.0001 0.0002
+              llama3.2:latest                GCS vs T_in (M3-M1)    0.0556 0.0197 0.0926
+mistral:7b-instruct-v0.3-q4_0       style+task over T_in (M2-M1)    0.4873 0.4306 0.5956
+mistral:7b-instruct-v0.3-q4_0            T_out over T_in (M4-M1)    0.9800 0.9415 0.9983
+mistral:7b-instruct-v0.3-q4_0 style+task over T_in+T_out (M5-M4)    0.0000 0.0000 0.0001
+mistral:7b-instruct-v0.3-q4_0                GCS vs T_in (M3-M1)    0.0613 0.0308 0.0942
+
+== e2_spearman
+                         model             variable    rho     lo     hi
+              llama3.2:latest                 t_in 0.2367 0.1264 0.3473
+              llama3.2:latest                  gcs 0.3431 0.2368 0.4451
+              llama3.2:latest                t_out 0.9812 0.9702 0.9886
+              llama3.2:latest              w_style 0.1841 0.0787 0.2860
+              llama3.2:latest          tok_dataset 0.2647 0.1575 0.3765
+              llama3.2:latest rho(GCS) - rho(T_in) 0.1065 0.0562 0.1576
+mistral:7b-instruct-v0.3-q4_0                 t_in 0.2923 0.1774 0.3968
+mistral:7b-instruct-v0.3-q4_0                  gcs 0.3994 0.2963 0.4968
+mistral:7b-instruct-v0.3-q4_0                t_out 0.9695 0.9540 0.9806
+mistral:7b-instruct-v0.3-q4_0              w_style 0.1492 0.0462 0.2444
+mistral:7b-instruct-v0.3-q4_0          tok_dataset 0.3096 0.1980 0.4123
+mistral:7b-instruct-v0.3-q4_0 rho(GCS) - rho(T_in) 0.1072 0.0590 0.1574
+
+== e2_e1_check
+                         model  r2_oos   mape  mean_obs  mean_pred  decode_share  prefill_share
+              llama3.2:latest  0.9971 0.0584  127.0739   124.0373        0.9873         0.0127
+mistral:7b-instruct-v0.3-q4_0  0.9990 0.0271  197.0936   195.0573        0.9865         0.0135
+
+== by style
+                         model             style  n   t_in  t_out  e_net  cap_hit  w_style
+              llama3.2:latest             Other 30  55.63 170.91 133.88     0.31     1.00
+              llama3.2:latest             ReAct 30  67.27 183.79 145.59     0.57     1.60
+              llama3.2:latest  chain-of-thought 30  62.57 186.21 146.60     0.49     1.50
+              llama3.2:latest          few-shot 30 129.13 115.92  93.91     0.23     1.20
+              llama3.2:latest          one-shot 30  85.00 103.92  83.58     0.24     1.10
+              llama3.2:latest persona-prompting 30  66.10 168.20 132.36     0.35     1.20
+              llama3.2:latest    role-prompting 30  63.93 162.38 128.45     0.33     1.15
+              llama3.2:latest structured-prompt 30  64.87 144.60 114.54     0.41     1.25
+              llama3.2:latest   tree-of-thought 30  58.90 215.87 169.49     0.66     1.70
+              llama3.2:latest         zero-shot 30  60.07 155.60 122.35     0.38     1.00
+mistral:7b-instruct-v0.3-q4_0             Other 30  43.63 173.75 205.66     0.33     1.00
+mistral:7b-instruct-v0.3-q4_0             ReAct 30  56.97 169.35 200.92     0.45     1.60
+mistral:7b-instruct-v0.3-q4_0  chain-of-thought 30  51.10 192.89 228.23     0.51     1.50
+mistral:7b-instruct-v0.3-q4_0          few-shot 30 124.13 137.79 167.87     0.33     1.20
+mistral:7b-instruct-v0.3-q4_0          one-shot 30  76.80 129.61 155.92     0.35     1.10
+mistral:7b-instruct-v0.3-q4_0 persona-prompting 30  55.47 160.51 190.74     0.43     1.20
+mistral:7b-instruct-v0.3-q4_0    role-prompting 30  52.57 163.15 193.88     0.39     1.15
+mistral:7b-instruct-v0.3-q4_0 structured-prompt 30  54.53 141.09 168.59     0.35     1.25
+mistral:7b-instruct-v0.3-q4_0   tree-of-thought 30  48.63 228.27 269.78     0.77     1.70
+mistral:7b-instruct-v0.3-q4_0         zero-shot 30  48.23 159.80 189.34     0.41     1.00
+
+T_in range per model:                                count  mean   std   min   25%   50%   75%    max
+model                                                                          
+llama3.2:latest                300.0  71.3  25.9  39.0  55.0  64.0  77.0  198.0
+mistral:7b-instruct-v0.3-q4_0  300.0  61.2  28.7  25.0  42.0  53.0  68.0  198.0

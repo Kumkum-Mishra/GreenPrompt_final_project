@@ -1,0 +1,15 @@
+workload,level,inp,outp,C,model
+A,150,1.468,-0.894,-6.018,llama3.2:latest
+A,500,5.918,-1.188,-11.77,llama3.2:latest
+A,1000,11.815,-2.973,-16.861,llama3.2:latest
+A,2000,23.476,-0.633,-26.279,llama3.2:latest
+B,2,3.387,-1.942,-6.228,llama3.2:latest
+B,8,13.465,-2.565,-16.056,llama3.2:latest
+B,16,27.103,10.377,-26.56,llama3.2:latest
+A,150,2.949,-9.63,-6.018,mistral:7b-instruct-v0.3-q4_0
+A,500,11.967,-9.268,-11.77,mistral:7b-instruct-v0.3-q4_0
+A,1000,23.781,-4.0,-16.861,mistral:7b-instruct-v0.3-q4_0
+A,2000,47.258,-6.971,-26.279,mistral:7b-instruct-v0.3-q4_0
+B,2,6.66,-14.796,-6.228,mistral:7b-instruct-v0.3-q4_0
+B,8,26.466,-32.498,-16.056,mistral:7b-instruct-v0.3-q4_0
+B,16,52.743,-19.854,-26.56,mistral:7b-instruct-v0.3-q4_0

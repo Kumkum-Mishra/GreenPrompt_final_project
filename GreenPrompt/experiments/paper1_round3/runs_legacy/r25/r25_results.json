@@ -1,0 +1,115 @@
+{
+  "spearman": {
+    "tokens_energy": 0.4532989006238718,
+    "gcs_energy": 0.31061046556482796,
+    "tokens_gcs": 0.7562078890162769,
+    "pearson_tokens_gcs": 0.8785266099385209
+  },
+  "tests_n40_on_spearman": {
+    "williams": [
+      1.3945472081494712,
+      0.1714696856294988
+    ],
+    "steiger_1980_correct": [
+      1.3637580381113763,
+      0.17264373096276564
+    ],
+    "meng_rosenthal_rubin": [
+      1.3602828059497167,
+      0.17374044727931992
+    ],
+    "steiger_round2_code_bug": [
+      2.1415941672414975,
+      0.03222615350922343
+    ]
+  },
+  "prompt_cluster_bootstrap": {
+    "rho_tokens_ci": [
+      0.23575620731689853,
+      0.6218606178728056
+    ],
+    "rho_gcs_ci": [
+      0.056194124243277625,
+      0.5329606875729944
+    ],
+    "delta_tokens_minus_gcs": 0.14268843505904383,
+    "delta_ci": [
+      0.014124716638361337,
+      0.29327985231495807
+    ],
+    "two_sided_p": 0.0306
+  },
+  "within_backend": [
+    {
+      "backend": "Fine-tuned Transformer (FLAN-T5)",
+      "n": 20,
+      "rho_tokens_energy": 0.7915728350697744,
+      "rho_gcs_energy": 0.5654135338345864,
+      "rho_time_energy": 0.5699248120300752,
+      "mean_power_w": 13.89951474367937,
+      "min_power_w": 5.387599692296725,
+      "max_power_w": 17.910235636307707,
+      "rho_tokens_ci": [
+        0.46,
+        0.938
+      ],
+      "rho_gcs_ci": [
+        0.196,
+        0.795
+      ]
+    },
+    {
+      "backend": "Local LLM",
+      "n": 20,
+      "rho_tokens_energy": 0.6027089742308834,
+      "rho_gcs_energy": 0.3413533834586466,
+      "rho_time_energy": 0.806015037593985,
+      "mean_power_w": 8.51771390996009,
+      "min_power_w": 5.254978392848671,
+      "max_power_w": 11.427534901026801,
+      "rho_tokens_ci": [
+        0.166,
+        0.883
+      ],
+      "rho_gcs_ci": [
+        -0.19,
+        0.752
+      ]
+    }
+  ],
+  "split_by_prompt_seed42": {
+    "heldout_rho_tokens": 0.37699588061847694,
+    "heldout_rho_gcs_published": 0.14792558153156388,
+    "heldout_rho_gcs_refit": 0.20830336991179405
+  },
+  "split_by_prompt_1000": {
+    "median_heldout_rho_tokens": 0.437557467866425,
+    "median_heldout_rho_gcs_published": 0.29887005248213927,
+    "median_heldout_rho_gcs_refit": 0.2928322736441163,
+    "share_refit_beats_tokens": 0.097,
+    "share_refit_beats_published": 0.505
+  },
+  "round2_split_note": "round-2 halves were split by row: 15 prompts in A, 15 in B, 10 in both. Its 'refit' held-out rho 0.371 equals the published GCS because that refit searched one global scale per weight family, and a global scale cannot change a Spearman correlation.",
+  "power_w_by_backend": {
+    "Fine-tuned Transformer (FLAN-T5)": {
+      "count": 20.0,
+      "mean": 13.9,
+      "std": 4.07,
+      "min": 5.39,
+      "25%": 12.04,
+      "50%": 15.91,
+      "75%": 16.58,
+      "max": 17.91
+    },
+    "Local LLM": {
+      "count": 20.0,
+      "mean": 8.52,
+      "std": 1.51,
+      "min": 5.25,
+      "25%": 8.13,
+      "50%": 9.02,
+      "75%": 9.32,
+      "max": 11.43
+    }
+  }
+}

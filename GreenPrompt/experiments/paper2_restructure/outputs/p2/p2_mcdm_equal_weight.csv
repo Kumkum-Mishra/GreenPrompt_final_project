@@ -1,0 +1,6 @@
+method,top1,rank_ministral-3:3b,rank_llama3.2:3b,rank_gemma3:4b,rank_llama3.1:8b,rank_granite4.2:8b,rank_qwen3.5:9b,rank_gemma3:12b,rank_mistral-nemo:12b,rank_phi4:14b,rank_mistral-small3.2:24b,rank_gemma3:27b,rank_qwen3:30b-a3b-instruct-2507-q4_K_M,rank_gemma4:26b,rank_qwen3:32b
+saw_minmax,gemma4:26b,3,8,5,4,9,6,10,7,12,11,13,2,1,14
+saw_log,gemma4:26b,3,5,7,4,9,8,10,6,13,11,12,2,1,14
+saw_rank,gemma4:26b,3,5,6,4,9,8,10,7,12,11,13,2,1,14
+topsis,gemma4:26b,2,7,3,4,9,8,10,5,11,12,13,6,1,14
+vikor,gemma4:26b,6,10,5,2,4,3,8,9,12,11,13,7,1,14

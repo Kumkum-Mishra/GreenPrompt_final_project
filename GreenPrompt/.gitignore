@@ -1,0 +1,45 @@
+# ---- Secrets (never commit) ----
+.env
+.env.*
+!.env.example
+!.env.local.example
+**/.env.local
+*.pem
+*.key
+
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# ---- Node / Next.js ----
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+coverage/
+playwright-report/
+test-results/
+
+# ---- Large model weights (2 GB, rebuild with training/) ----
+/models/
+experiments/**/models/
+
+# ---- Logs and local machine files ----
+*.log
+backend/logs/
+powermetrics_log.txt
+.DS_Store
+
+# ---- Editor ----
+.vscode/
+.idea/
+
+# ---- Deployment ----
+.vercel/

@@ -1,0 +1,1232 @@
+Machine model: MacBookPro16,2
+SMC version: Unknown
+EFI version: 2103.2.0
+OS version: 25G342
+Boot arguments: 
+Boot time: Wed Dec 16 12:20:45 2026
+
+
+
+*** Sampled system activity (Wed Dec 16 12:30:41 2026 +0530) (505.45ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 10.02W
+
+LLC flushed residency: 8.15%
+
+System Average frequency as fraction of nominal: 99.59% (2290.60 Mhz)
+Package 0 C-state residency: 15.91% (C2: 12.41% C3: 0.00% C6: 3.50% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 11.09%
+Cores Active: 74.54%
+GPU Active: 14.94%
+Avg Num of Cores Active: 2.03
+
+Core 0 C-state residency: 34.19% (C3: 0.00% C6: 0.02% C7: 34.17% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 304.68/385.79] [< 32 us: 75.18/33.63] [< 64 us: 150.36/96.94] [< 128 us: 265.11/342.27] [< 256 us: 350.18/280.94] [< 512 us: 203.78/189.93] [< 1024 us: 89.03/110.79] [< 2048 us: 57.37/92.99] [< 4096 us: 41.55/25.72] [< 8192 us: 17.81/0.00] [< 16384 us: 3.96/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 99.23% (2282.21 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1444.25/225.54] [< 32 us: 57.37/122.66] [< 64 us: 83.09/221.58] [< 128 us: 67.27/316.55] [< 256 us: 63.31/340.29] [< 512 us: 65.29/288.85] [< 1024 us: 43.53/180.04] [< 2048 us: 37.59/124.64] [< 4096 us: 15.83/67.27] [< 8192 us: 15.83/3.96] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 99.51% (2288.80 Mhz)
+
+Core 1 C-state residency: 43.04% (C3: 0.00% C6: 0.00% C7: 43.04% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 625.18/225.54] [< 32 us: 73.20/33.63] [< 64 us: 134.53/85.07] [< 128 us: 152.34/312.59] [< 256 us: 150.36/269.07] [< 512 us: 126.62/253.24] [< 1024 us: 75.18/116.73] [< 2048 us: 53.42/120.68] [< 4096 us: 39.57/29.68] [< 8192 us: 7.91/0.00] [< 16384 us: 7.91/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 100.00% (2300.07 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 1873.57/373.92] [< 32 us: 73.20/225.54] [< 64 us: 100.90/314.57] [< 128 us: 87.05/366.01] [< 256 us: 29.68/401.62] [< 512 us: 59.35/344.25] [< 1024 us: 53.42/150.36] [< 2048 us: 61.33/140.47] [< 4096 us: 31.65/51.44] [< 8192 us: 1.98/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 98.46% (2264.48 Mhz)
+
+Core 2 C-state residency: 48.95% (C3: 0.00% C6: 0.00% C7: 48.95% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 765.65/286.87] [< 32 us: 75.18/27.70] [< 64 us: 112.77/96.94] [< 128 us: 148.38/296.76] [< 256 us: 138.49/267.09] [< 512 us: 110.79/261.15] [< 1024 us: 75.18/120.68] [< 2048 us: 61.33/120.68] [< 4096 us: 31.65/53.42] [< 8192 us: 7.91/0.00] [< 16384 us: 1.98/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 100.11% (2302.63 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1157.38/233.45] [< 32 us: 39.57/132.55] [< 64 us: 55.40/231.48] [< 128 us: 55.40/189.93] [< 256 us: 25.72/209.71] [< 512 us: 43.53/207.73] [< 1024 us: 59.35/110.79] [< 2048 us: 65.29/120.68] [< 4096 us: 33.63/85.07] [< 8192 us: 0.00/11.87] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.71% (2316.30 Mhz)
+
+Core 3 C-state residency: 49.94% (C3: 0.00% C6: 0.00% C7: 49.94% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 609.35/235.43] [< 32 us: 41.55/35.61] [< 64 us: 108.81/67.27] [< 128 us: 140.47/223.56] [< 256 us: 96.94/197.84] [< 512 us: 89.03/182.02] [< 1024 us: 65.29/126.62] [< 2048 us: 47.48/118.71] [< 4096 us: 27.70/63.31] [< 8192 us: 19.78/0.00] [< 16384 us: 1.98/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 100.01% (2300.19 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 567.81/174.10] [< 32 us: 41.55/63.31] [< 64 us: 69.24/144.43] [< 128 us: 71.22/124.64] [< 256 us: 39.57/91.01] [< 512 us: 37.59/112.77] [< 1024 us: 43.53/55.40] [< 2048 us: 55.40/67.27] [< 4096 us: 45.50/100.90] [< 8192 us: 0.00/33.63] [< 16384 us: 0.00/1.98] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 98.25% (2259.84 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:42 2026 +0530) (504.25ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 10.71W
+
+LLC flushed residency: 5.96%
+
+System Average frequency as fraction of nominal: 100.90% (2320.72 Mhz)
+Package 0 C-state residency: 12.08% (C2: 9.28% C3: 0.00% C6: 2.80% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 13.30%
+Cores Active: 78.72%
+GPU Active: 16.20%
+Avg Num of Cores Active: 2.16
+
+Core 0 C-state residency: 29.61% (C3: 0.00% C6: 0.00% C7: 29.61% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 343.08/394.64] [< 32 us: 79.33/71.39] [< 64 us: 170.55/118.99] [< 128 us: 247.89/347.05] [< 256 us: 305.40/235.99] [< 512 us: 194.35/194.35] [< 1024 us: 103.12/124.94] [< 2048 us: 63.46/71.39] [< 4096 us: 47.60/19.83] [< 8192 us: 17.85/0.00] [< 16384 us: 5.95/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.40% (2309.12 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1503.22/386.71] [< 32 us: 73.38/128.90] [< 64 us: 118.99/226.08] [< 128 us: 111.06/341.10] [< 256 us: 49.58/311.35] [< 512 us: 45.61/275.66] [< 1024 us: 33.71/164.60] [< 2048 us: 39.66/118.99] [< 4096 us: 35.70/71.39] [< 8192 us: 15.87/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.68% (2315.57 Mhz)
+
+Core 1 C-state residency: 36.43% (C3: 0.00% C6: 0.02% C7: 36.41% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 634.60/343.08] [< 32 us: 132.87/33.71] [< 64 us: 160.63/105.11] [< 128 us: 192.36/368.86] [< 256 us: 178.48/291.52] [< 512 us: 146.75/249.88] [< 1024 us: 81.31/130.89] [< 2048 us: 41.65/87.26] [< 4096 us: 43.63/27.76] [< 8192 us: 15.87/0.00] [< 16384 us: 7.93/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.09% (2324.96 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2401.58/749.63] [< 32 us: 87.26/303.42] [< 64 us: 128.90/374.81] [< 128 us: 140.80/462.07] [< 256 us: 67.43/422.41] [< 512 us: 53.54/354.98] [< 1024 us: 51.56/188.40] [< 2048 us: 49.58/126.92] [< 4096 us: 43.63/41.65] [< 8192 us: 0.00/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.77% (2317.62 Mhz)
+
+Core 2 C-state residency: 43.44% (C3: 0.00% C6: 0.00% C7: 43.44% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 793.26/283.59] [< 32 us: 101.14/35.70] [< 64 us: 176.50/109.07] [< 128 us: 186.41/408.53] [< 256 us: 136.84/333.17] [< 512 us: 97.17/216.16] [< 1024 us: 73.38/152.70] [< 2048 us: 53.54/101.14] [< 4096 us: 43.63/39.66] [< 8192 us: 15.87/0.00] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.46% (2333.57 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1376.30/275.66] [< 32 us: 65.44/196.33] [< 64 us: 77.34/257.81] [< 128 us: 67.43/291.52] [< 256 us: 27.76/234.01] [< 512 us: 51.56/230.04] [< 1024 us: 43.63/118.99] [< 2048 us: 63.46/124.94] [< 4096 us: 33.71/73.38] [< 8192 us: 5.95/9.92] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.57% (2313.00 Mhz)
+
+Core 3 C-state residency: 47.92% (C3: 0.00% C6: 0.00% C7: 47.92% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 797.22/303.42] [< 32 us: 85.27/39.66] [< 64 us: 150.72/117.01] [< 128 us: 142.79/313.34] [< 256 us: 120.97/253.84] [< 512 us: 99.16/218.15] [< 1024 us: 51.56/150.72] [< 2048 us: 37.68/97.17] [< 4096 us: 37.68/51.56] [< 8192 us: 23.80/3.97] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.32% (2330.41 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 618.74/118.99] [< 32 us: 49.58/59.49] [< 64 us: 45.61/134.85] [< 128 us: 65.44/136.84] [< 256 us: 51.56/128.90] [< 512 us: 45.61/128.90] [< 1024 us: 31.73/120.97] [< 2048 us: 57.51/83.29] [< 4096 us: 47.60/71.39] [< 8192 us: 1.98/29.75] [< 16384 us: 0.00/1.98] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.84% (2319.22 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:42 2026 +0530) (504.49ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 13.38W
+
+LLC flushed residency: 2.14%
+
+System Average frequency as fraction of nominal: 104.08% (2393.78 Mhz)
+Package 0 C-state residency: 3.78% (C2: 2.97% C3: 0.00% C6: 0.82% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 30.16%
+Cores Active: 87.87%
+GPU Active: 32.40%
+Avg Num of Cores Active: 2.63
+
+Core 0 C-state residency: 19.38% (C3: 0.00% C6: 0.04% C7: 19.34% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 346.89/477.71] [< 32 us: 128.84/97.13] [< 64 us: 188.31/148.67] [< 128 us: 331.03/408.33] [< 256 us: 317.15/319.13] [< 512 us: 174.43/198.22] [< 1024 us: 134.79/73.34] [< 2048 us: 79.29/33.70] [< 4096 us: 41.63/15.86] [< 8192 us: 19.82/0.00] [< 16384 us: 9.91/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.71% (2385.27 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2166.55/551.05] [< 32 us: 196.24/313.19] [< 64 us: 216.06/451.94] [< 128 us: 160.56/547.09] [< 256 us: 101.09/515.37] [< 512 us: 91.18/370.67] [< 1024 us: 49.56/210.11] [< 2048 us: 41.63/71.36] [< 4096 us: 31.72/37.66] [< 8192 us: 13.88/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.19% (2396.37 Mhz)
+
+Core 1 C-state residency: 24.60% (C3: 0.00% C6: 0.00% C7: 24.60% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 671.97/416.26] [< 32 us: 126.86/83.25] [< 64 us: 178.40/118.93] [< 128 us: 202.18/432.12] [< 256 us: 212.10/291.38] [< 512 us: 144.70/275.53] [< 1024 us: 111.00/99.11] [< 2048 us: 71.36/51.54] [< 4096 us: 41.63/17.84] [< 8192 us: 15.86/0.00] [< 16384 us: 9.91/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.99% (2391.87 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2876.18/872.17] [< 32 us: 186.33/396.44] [< 64 us: 192.27/527.27] [< 128 us: 156.59/677.91] [< 256 us: 91.18/493.57] [< 512 us: 75.32/436.08] [< 1024 us: 61.45/202.18] [< 2048 us: 49.56/99.11] [< 4096 us: 39.64/23.79] [< 8192 us: 0.00/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.18% (2396.15 Mhz)
+
+Core 2 C-state residency: 28.92% (C3: 0.00% C6: 0.00% C7: 28.92% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 810.72/412.30] [< 32 us: 85.23/57.48] [< 64 us: 188.31/154.61] [< 128 us: 196.24/463.84] [< 256 us: 180.38/307.24] [< 512 us: 112.99/245.79] [< 1024 us: 95.15/85.23] [< 2048 us: 69.38/63.43] [< 4096 us: 41.63/19.82] [< 8192 us: 21.80/0.00] [< 16384 us: 7.93/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.17% (2395.84 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 2109.06/638.27] [< 32 us: 126.86/331.03] [< 64 us: 154.61/455.91] [< 128 us: 152.63/430.14] [< 256 us: 120.91/370.67] [< 512 us: 63.43/333.01] [< 1024 us: 59.47/164.52] [< 2048 us: 67.39/124.88] [< 4096 us: 33.70/39.64] [< 8192 us: 1.98/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.21% (2396.83 Mhz)
+
+Core 3 C-state residency: 33.26% (C3: 0.00% C6: 0.00% C7: 33.26% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 796.85/446.00] [< 32 us: 168.49/81.27] [< 64 us: 233.90/118.93] [< 128 us: 229.94/469.78] [< 256 us: 142.72/317.15] [< 512 us: 95.15/257.69] [< 1024 us: 91.18/116.95] [< 2048 us: 69.38/55.50] [< 4096 us: 33.70/25.77] [< 8192 us: 23.79/1.98] [< 16384 us: 5.95/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.23% (2397.18 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 1482.69/465.82] [< 32 us: 140.74/251.74] [< 64 us: 144.70/279.49] [< 128 us: 132.81/338.96] [< 256 us: 77.31/279.49] [< 512 us: 67.39/245.79] [< 1024 us: 33.70/138.75] [< 2048 us: 53.52/112.99] [< 4096 us: 49.56/57.48] [< 8192 us: 1.98/13.88] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.24% (2397.60 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:43 2026 +0530) (504.56ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 11.72W
+
+LLC flushed residency: 3%
+
+System Average frequency as fraction of nominal: 102.89% (2366.48 Mhz)
+Package 0 C-state residency: 6.34% (C2: 5.18% C3: 0.01% C6: 1.15% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 20.53%
+Cores Active: 84.01%
+GPU Active: 27.29%
+Avg Num of Cores Active: 2.31
+
+Core 0 C-state residency: 31.57% (C3: 0.00% C6: 0.04% C7: 31.53% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 299.27/402.33] [< 32 us: 83.24/49.55] [< 64 us: 214.05/160.54] [< 128 us: 271.53/350.80] [< 256 us: 342.88/279.45] [< 512 us: 170.45/172.43] [< 1024 us: 109.01/109.01] [< 2048 us: 73.33/89.19] [< 4096 us: 51.53/15.86] [< 8192 us: 9.91/0.00] [< 16384 us: 3.96/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.70% (2362.06 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1607.35/277.47] [< 32 us: 93.15/198.19] [< 64 us: 105.04/243.78] [< 128 us: 114.95/350.80] [< 256 us: 45.58/392.42] [< 512 us: 57.48/319.09] [< 1024 us: 45.58/168.47] [< 2048 us: 41.62/142.70] [< 4096 us: 29.73/49.55] [< 8192 us: 5.95/5.95] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.47% (2356.82 Mhz)
+
+Core 1 C-state residency: 36.34% (C3: 0.00% C6: 0.02% C7: 36.32% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 634.22/340.89] [< 32 us: 65.40/41.62] [< 64 us: 166.48/132.79] [< 128 us: 184.32/336.93] [< 256 us: 156.57/279.45] [< 512 us: 144.68/239.81] [< 1024 us: 95.13/91.17] [< 2048 us: 81.26/83.24] [< 4096 us: 35.67/35.67] [< 8192 us: 13.87/0.00] [< 16384 us: 3.96/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.04% (2369.92 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2150.41/531.16] [< 32 us: 91.17/237.83] [< 64 us: 116.93/370.62] [< 128 us: 73.33/394.41] [< 256 us: 73.33/398.37] [< 512 us: 69.37/404.32] [< 1024 us: 29.73/164.50] [< 2048 us: 43.60/128.83] [< 4096 us: 35.67/57.48] [< 8192 us: 3.96/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.84% (2365.30 Mhz)
+
+Core 2 C-state residency: 40.57% (C3: 0.00% C6: 0.00% C7: 40.57% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 661.97/321.07] [< 32 us: 67.39/43.60] [< 64 us: 114.95/93.15] [< 128 us: 148.65/305.22] [< 256 us: 136.75/265.58] [< 512 us: 140.72/225.94] [< 1024 us: 105.04/112.97] [< 2048 us: 83.24/103.06] [< 4096 us: 21.80/33.69] [< 8192 us: 19.82/0.00] [< 16384 us: 3.96/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.11% (2371.54 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1290.24/269.54] [< 32 us: 73.33/168.47] [< 64 us: 83.24/297.29] [< 128 us: 89.19/233.87] [< 256 us: 57.48/233.87] [< 512 us: 59.46/237.83] [< 1024 us: 75.31/158.56] [< 2048 us: 33.69/126.84] [< 4096 us: 41.62/79.28] [< 8192 us: 1.98/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.64% (2360.65 Mhz)
+
+Core 3 C-state residency: 41.37% (C3: 0.00% C6: 0.00% C7: 41.37% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 784.85/287.38] [< 32 us: 83.24/43.60] [< 64 us: 140.72/120.90] [< 128 us: 136.75/334.95] [< 256 us: 116.93/255.67] [< 512 us: 87.21/259.63] [< 1024 us: 77.30/103.06] [< 2048 us: 67.39/105.04] [< 4096 us: 35.67/39.64] [< 8192 us: 15.86/0.00] [< 16384 us: 5.95/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.27% (2375.22 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 806.65/218.01] [< 32 us: 45.58/99.10] [< 64 us: 85.22/132.79] [< 128 us: 57.48/174.41] [< 256 us: 47.57/156.57] [< 512 us: 63.42/156.57] [< 1024 us: 47.57/97.12] [< 2048 us: 61.44/128.83] [< 4096 us: 37.66/59.46] [< 8192 us: 0.00/27.75] [< 16384 us: 0.00/1.98] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.66% (2361.09 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:43 2026 +0530) (503.52ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 11.28W
+
+LLC flushed residency: 5.05%
+
+System Average frequency as fraction of nominal: 102.96% (2368.09 Mhz)
+Package 0 C-state residency: 9.55% (C2: 7.44% C3: 0.01% C6: 2.10% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 12.34%
+Cores Active: 72.52%
+GPU Active: 18.77%
+Avg Num of Cores Active: 2.21
+
+Core 0 C-state residency: 22.37% (C3: 0.00% C6: 0.04% C7: 22.33% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 387.27/752.70] [< 32 us: 268.11/144.98] [< 64 us: 474.66/210.52] [< 128 us: 371.38/569.98] [< 256 us: 403.16/337.62] [< 512 us: 228.39/154.91] [< 1024 us: 148.95/105.26] [< 2048 us: 59.58/57.59] [< 4096 us: 15.89/25.82] [< 8192 us: 1.99/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.26% (2352.04 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2287.88/371.38] [< 32 us: 109.23/276.06] [< 64 us: 101.29/331.66] [< 128 us: 125.12/538.21] [< 256 us: 85.40/522.32] [< 512 us: 67.52/444.87] [< 1024 us: 41.71/198.60] [< 2048 us: 25.82/109.23] [< 4096 us: 7.94/53.62] [< 8192 us: 0.00/3.97] [< 16384 us: 0.00/3.97] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.43% (2378.99 Mhz)
+
+Core 1 C-state residency: 24.88% (C3: 0.00% C6: 0.00% C7: 24.88% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 1046.63/667.30] [< 32 us: 220.45/139.02] [< 64 us: 262.15/254.21] [< 128 us: 254.21/417.06] [< 256 us: 184.70/436.92] [< 512 us: 210.52/254.21] [< 1024 us: 105.26/107.24] [< 2048 us: 75.47/79.44] [< 4096 us: 17.87/23.83] [< 8192 us: 0.00/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.95% (2367.75 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 3227.26/859.94] [< 32 us: 105.26/436.92] [< 64 us: 142.99/575.94] [< 128 us: 156.89/649.42] [< 256 us: 133.06/605.73] [< 512 us: 97.31/466.71] [< 1024 us: 61.57/202.57] [< 2048 us: 17.87/111.22] [< 4096 us: 11.92/47.66] [< 8192 us: 0.00/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.46% (2379.61 Mhz)
+
+Core 2 C-state residency: 32.32% (C3: 0.00% C6: 0.00% C7: 32.32% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 1052.58/661.34] [< 32 us: 192.64/133.06] [< 64 us: 228.39/172.78] [< 128 us: 200.59/339.61] [< 256 us: 135.05/329.68] [< 512 us: 148.95/246.27] [< 1024 us: 113.20/144.98] [< 2048 us: 61.57/95.33] [< 4096 us: 15.89/29.79] [< 8192 us: 3.97/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.18% (2373.17 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 2240.22/643.47] [< 32 us: 93.34/282.01] [< 64 us: 93.34/458.77] [< 128 us: 123.13/413.09] [< 256 us: 79.44/357.48] [< 512 us: 81.43/303.86] [< 1024 us: 67.52/150.94] [< 2048 us: 43.69/137.03] [< 4096 us: 5.96/73.48] [< 8192 us: 0.00/5.96] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.15% (2372.51 Mhz)
+
+Core 3 C-state residency: 32.60% (C3: 0.00% C6: 0.00% C7: 32.60% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 822.21/510.40] [< 32 us: 188.67/115.19] [< 64 us: 198.60/170.80] [< 128 us: 188.67/309.82] [< 256 us: 115.19/230.38] [< 512 us: 125.12/178.74] [< 1024 us: 89.37/141.01] [< 2048 us: 61.57/125.12] [< 4096 us: 15.89/31.78] [< 8192 us: 5.96/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.12% (2371.83 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 1040.67/387.27] [< 32 us: 91.36/111.22] [< 64 us: 73.48/105.26] [< 128 us: 71.50/190.66] [< 256 us: 61.57/248.25] [< 512 us: 61.57/206.54] [< 1024 us: 67.52/91.36] [< 2048 us: 43.69/81.43] [< 4096 us: 19.86/75.47] [< 8192 us: 0.00/33.76] [< 16384 us: 0.00/1.99] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.12% (2371.68 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:44 2026 +0530) (504.60ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 12.16W
+
+LLC flushed residency: 1.71%
+
+System Average frequency as fraction of nominal: 103.23% (2374.36 Mhz)
+Package 0 C-state residency: 3.12% (C2: 2.07% C3: 0.00% C6: 1.05% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 12.15%
+Cores Active: 79.35%
+GPU Active: 15.83%
+Avg Num of Cores Active: 2.36
+
+Core 0 C-state residency: 9.25% (C3: 0.00% C6: 0.00% C7: 9.25% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 396.35/810.54] [< 32 us: 473.64/200.16] [< 64 us: 632.18/285.37] [< 128 us: 418.15/719.38] [< 256 us: 358.70/437.97] [< 512 us: 214.03/162.50] [< 1024 us: 107.01/57.47] [< 2048 us: 81.25/35.67] [< 4096 us: 27.74/11.89] [< 8192 us: 7.93/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.16% (2372.58 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2213.62/449.86] [< 32 us: 109.00/257.63] [< 64 us: 138.72/372.57] [< 128 us: 120.89/465.71] [< 256 us: 95.12/479.58] [< 512 us: 65.40/380.50] [< 1024 us: 19.82/235.83] [< 2048 us: 37.65/126.83] [< 4096 us: 19.82/43.60] [< 8192 us: 0.00/3.96] [< 16384 us: 0.00/1.98] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.05% (2370.07 Mhz)
+
+Core 1 C-state residency: 11.91% (C3: 0.00% C6: 0.00% C7: 11.91% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 1309.94/566.78] [< 32 us: 247.72/176.38] [< 64 us: 303.21/251.68] [< 128 us: 233.85/594.53] [< 256 us: 208.08/648.03] [< 512 us: 158.54/265.55] [< 1024 us: 110.98/101.07] [< 2048 us: 47.56/43.60] [< 4096 us: 27.74/11.89] [< 8192 us: 7.93/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.43% (2378.91 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 3135.13/766.94] [< 32 us: 97.11/457.78] [< 64 us: 158.54/541.02] [< 128 us: 93.14/548.95] [< 256 us: 89.18/624.25] [< 512 us: 91.16/445.89] [< 1024 us: 47.56/219.97] [< 2048 us: 43.60/116.92] [< 4096 us: 7.93/35.67] [< 8192 us: 0.00/3.96] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.89% (2366.43 Mhz)
+
+Core 2 C-state residency: 16.55% (C3: 0.00% C6: 0.00% C7: 16.55% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 1143.47/630.20] [< 32 us: 257.63/214.03] [< 64 us: 265.55/269.52] [< 128 us: 198.18/330.95] [< 256 us: 142.69/400.31] [< 512 us: 166.47/249.70] [< 1024 us: 95.12/160.52] [< 2048 us: 35.67/67.38] [< 4096 us: 27.74/23.78] [< 8192 us: 9.91/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.32% (2376.26 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 2170.02/477.60] [< 32 us: 69.36/301.23] [< 64 us: 89.18/378.51] [< 128 us: 130.80/386.44] [< 256 us: 59.45/422.11] [< 512 us: 67.38/319.06] [< 1024 us: 35.67/204.12] [< 2048 us: 45.58/120.89] [< 4096 us: 19.82/69.36] [< 8192 us: 0.00/7.93] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.25% (2374.86 Mhz)
+
+Core 3 C-state residency: 19.39% (C3: 0.00% C6: 0.00% C7: 19.39% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 820.44/497.42] [< 32 us: 182.32/144.67] [< 64 us: 200.16/200.16] [< 128 us: 156.56/225.92] [< 256 us: 132.78/259.61] [< 512 us: 136.74/184.30] [< 1024 us: 49.54/120.89] [< 2048 us: 49.54/105.03] [< 4096 us: 35.67/39.64] [< 8192 us: 9.91/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.20% (2373.58 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 951.24/261.59] [< 32 us: 75.31/132.78] [< 64 us: 55.49/170.43] [< 128 us: 81.25/182.32] [< 256 us: 69.36/198.18] [< 512 us: 69.36/128.81] [< 1024 us: 49.54/114.94] [< 2048 us: 43.60/110.98] [< 4096 us: 21.80/87.20] [< 8192 us: 1.98/25.76] [< 16384 us: 0.00/3.96] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.30% (2375.93 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:44 2026 +0530) (504.74ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 10.56W
+
+LLC flushed residency: 7.07%
+
+System Average frequency as fraction of nominal: 100.84% (2319.36 Mhz)
+Package 0 C-state residency: 11.41% (C2: 7.34% C3: 0.00% C6: 4.07% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 10.38%
+Cores Active: 73.45%
+GPU Active: 14.60%
+Avg Num of Cores Active: 2.06
+
+Core 0 C-state residency: 23.77% (C3: 0.00% C6: 0.02% C7: 23.75% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 376.43/768.72] [< 32 us: 368.51/206.05] [< 64 us: 501.25/271.43] [< 128 us: 538.89/683.52] [< 256 us: 435.87/453.70] [< 512 us: 245.67/146.61] [< 1024 us: 120.85/81.23] [< 2048 us: 67.36/65.38] [< 4096 us: 33.68/19.81] [< 8192 us: 3.96/0.00] [< 16384 us: 3.96/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.68% (2315.63 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2062.46/503.23] [< 32 us: 128.78/366.53] [< 64 us: 184.25/463.61] [< 128 us: 178.31/451.72] [< 256 us: 158.50/477.48] [< 512 us: 99.06/348.70] [< 1024 us: 77.27/188.22] [< 2048 us: 31.70/95.10] [< 4096 us: 23.77/45.57] [< 8192 us: 1.98/5.94] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.09% (2325.07 Mhz)
+
+Core 1 C-state residency: 28.31% (C3: 0.00% C6: 0.00% C7: 28.31% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 1238.27/669.65] [< 32 us: 204.07/215.95] [< 64 us: 283.32/219.92] [< 128 us: 297.18/560.69] [< 256 us: 265.48/532.95] [< 512 us: 174.35/299.17] [< 1024 us: 126.80/95.10] [< 2048 us: 67.36/81.23] [< 4096 us: 37.64/25.76] [< 8192 us: 5.94/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.10% (2325.19 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 3154.11/947.03] [< 32 us: 112.93/497.29] [< 64 us: 138.69/574.56] [< 128 us: 168.40/602.29] [< 256 us: 128.78/596.35] [< 512 us: 105.00/412.09] [< 1024 us: 85.19/196.14] [< 2048 us: 63.40/97.08] [< 4096 us: 1.98/37.64] [< 8192 us: 1.98/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.41% (2309.45 Mhz)
+
+Core 2 C-state residency: 33.14% (C3: 0.00% C6: 0.00% C7: 33.14% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 1054.01/632.01] [< 32 us: 188.22/188.22] [< 64 us: 269.45/255.58] [< 128 us: 267.47/404.17] [< 256 us: 190.20/334.83] [< 512 us: 176.33/259.54] [< 1024 us: 112.93/142.65] [< 2048 us: 53.49/103.02] [< 4096 us: 37.64/35.66] [< 8192 us: 5.94/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.00% (2323.11 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1765.27/445.78] [< 32 us: 79.25/285.30] [< 64 us: 91.14/380.40] [< 128 us: 85.19/364.55] [< 256 us: 118.87/291.24] [< 512 us: 73.31/271.43] [< 1024 us: 57.46/128.78] [< 2048 us: 67.36/112.93] [< 4096 us: 21.79/77.27] [< 8192 us: 1.98/5.94] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.49% (2311.28 Mhz)
+
+Core 3 C-state residency: 36.61% (C3: 0.00% C6: 0.00% C7: 36.61% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 776.64/437.85] [< 32 us: 174.35/172.37] [< 64 us: 184.25/190.20] [< 128 us: 204.07/255.58] [< 256 us: 156.52/277.37] [< 512 us: 134.72/176.33] [< 1024 us: 83.21/130.76] [< 2048 us: 49.53/114.91] [< 4096 us: 39.62/57.46] [< 8192 us: 7.92/0.00] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.98% (2322.50 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 639.94/190.20] [< 32 us: 55.47/103.02] [< 64 us: 73.31/168.40] [< 128 us: 75.29/178.31] [< 256 us: 69.34/122.84] [< 512 us: 63.40/110.95] [< 1024 us: 77.27/85.19] [< 2048 us: 63.40/69.34] [< 4096 us: 27.74/81.23] [< 8192 us: 1.98/33.68] [< 16384 us: 0.00/3.96] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.77% (2317.70 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:45 2026 +0530) (502.50ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 15.22W
+
+LLC flushed residency: 0.575%
+
+System Average frequency as fraction of nominal: 104.08% (2393.77 Mhz)
+Package 0 C-state residency: 1.22% (C2: 0.95% C3: 0.01% C6: 0.26% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 32.83%
+Cores Active: 93.72%
+GPU Active: 34.17%
+Avg Num of Cores Active: 3.00
+
+Core 0 C-state residency: 9.05% (C3: 0.00% C6: 0.01% C7: 9.04% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 258.71/664.68] [< 32 us: 173.14/171.15] [< 64 us: 304.48/254.73] [< 128 us: 378.11/429.85] [< 256 us: 294.53/258.71] [< 512 us: 228.86/93.53] [< 1024 us: 147.26/37.81] [< 2048 us: 77.61/15.92] [< 4096 us: 43.78/5.97] [< 8192 us: 17.91/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 7.96/0.00] 
+CPU Average frequency as fraction of nominal: 104.12% (2394.69 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2195.04/736.32] [< 32 us: 206.97/358.21] [< 64 us: 254.73/543.29] [< 128 us: 185.08/519.41] [< 256 us: 163.19/517.42] [< 512 us: 121.39/394.03] [< 1024 us: 95.52/171.15] [< 2048 us: 63.68/71.64] [< 4096 us: 43.78/21.89] [< 8192 us: 1.99/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.23% (2397.33 Mhz)
+
+Core 1 C-state residency: 10.83% (C3: 0.00% C6: 0.00% C7: 10.83% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 786.07/632.84] [< 32 us: 175.13/181.10] [< 64 us: 258.71/220.90] [< 128 us: 228.86/419.90] [< 256 us: 210.95/378.11] [< 512 us: 197.02/195.03] [< 1024 us: 117.41/45.77] [< 2048 us: 61.69/21.89] [< 4096 us: 47.76/9.95] [< 8192 us: 9.95/0.00] [< 16384 us: 3.98/0.00] [< 32768 us: 7.96/0.00] 
+CPU Average frequency as fraction of nominal: 104.00% (2391.94 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 3466.69/1227.87] [< 32 us: 147.26/573.14] [< 64 us: 191.05/642.79] [< 128 us: 201.00/698.51] [< 256 us: 159.20/662.69] [< 512 us: 117.41/449.75] [< 1024 us: 97.51/145.27] [< 2048 us: 75.62/65.67] [< 4096 us: 27.86/17.91] [< 8192 us: 0.00/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.16% (2395.58 Mhz)
+
+Core 2 C-state residency: 13.58% (C3: 0.00% C6: 0.00% C7: 13.58% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 792.04/648.76] [< 32 us: 210.95/212.94] [< 64 us: 232.84/252.74] [< 128 us: 248.76/366.17] [< 256 us: 179.11/268.66] [< 512 us: 151.24/181.10] [< 1024 us: 121.39/87.56] [< 2048 us: 77.61/43.78] [< 4096 us: 33.83/11.94] [< 8192 us: 15.92/0.00] [< 16384 us: 1.99/0.00] [< 32768 us: 7.96/0.00] 
+CPU Average frequency as fraction of nominal: 104.02% (2392.54 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 2201.01/756.22] [< 32 us: 191.05/429.85] [< 64 us: 206.97/559.21] [< 128 us: 236.82/551.25] [< 256 us: 183.09/453.73] [< 512 us: 137.31/316.42] [< 1024 us: 87.56/157.21] [< 2048 us: 79.60/89.55] [< 4096 us: 21.89/31.84] [< 8192 us: 1.99/1.99] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.16% (2395.59 Mhz)
+
+Core 3 C-state residency: 12.99% (C3: 0.00% C6: 0.00% C7: 12.99% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 680.60/493.54] [< 32 us: 155.22/191.05] [< 64 us: 187.07/232.84] [< 128 us: 216.92/320.40] [< 256 us: 189.06/236.82] [< 512 us: 123.38/175.13] [< 1024 us: 111.44/87.56] [< 2048 us: 67.66/49.75] [< 4096 us: 39.80/7.96] [< 8192 us: 13.93/1.99] [< 16384 us: 3.98/0.00] [< 32768 us: 7.96/0.00] 
+CPU Average frequency as fraction of nominal: 103.94% (2390.51 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 1132.35/479.60] [< 32 us: 133.33/242.79] [< 64 us: 179.11/304.48] [< 128 us: 197.02/302.49] [< 256 us: 159.20/268.66] [< 512 us: 107.46/246.77] [< 1024 us: 83.58/109.45] [< 2048 us: 71.64/93.53] [< 4096 us: 37.81/49.75] [< 8192 us: 5.97/9.95] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.17% (2395.87 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:45 2026 +0530) (502.89ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 12.44W
+
+LLC flushed residency: 0.869%
+
+System Average frequency as fraction of nominal: 102.63% (2360.46 Mhz)
+Package 0 C-state residency: 2.32% (C2: 1.86% C3: 0.00% C6: 0.46% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 16.22%
+Cores Active: 79.42%
+GPU Active: 19.47%
+Avg Num of Cores Active: 2.25
+
+Core 0 C-state residency: 6.69% (C3: 0.00% C6: 0.02% C7: 6.67% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 584.62/1222.94] [< 32 us: 588.60/371.85] [< 64 us: 763.59/439.46] [< 128 us: 719.84/1030.05] [< 256 us: 540.88/536.90] [< 512 us: 336.06/133.23] [< 1024 us: 180.95/37.78] [< 2048 us: 59.66/19.89] [< 4096 us: 27.84/13.92] [< 8192 us: 3.98/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.11% (2371.54 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2990.73/532.92] [< 32 us: 147.15/349.98] [< 64 us: 149.14/558.77] [< 128 us: 139.20/644.28] [< 256 us: 125.28/803.36] [< 512 us: 69.60/530.93] [< 1024 us: 63.63/226.69] [< 2048 us: 49.71/79.54] [< 4096 us: 15.91/21.87] [< 8192 us: 0.00/1.99] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.79% (2364.14 Mhz)
+
+Core 1 C-state residency: 7.17% (C3: 0.00% C6: 0.00% C7: 7.17% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 1966.64/1101.64] [< 32 us: 417.59/359.92] [< 64 us: 429.52/465.31] [< 128 us: 363.90/803.36] [< 256 us: 318.16/785.46] [< 512 us: 216.75/308.22] [< 1024 us: 135.22/87.49] [< 2048 us: 75.56/23.86] [< 4096 us: 23.86/15.91] [< 8192 us: 3.98/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.49% (2357.17 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 4088.39/1008.18] [< 32 us: 141.18/600.53] [< 64 us: 125.28/771.54] [< 128 us: 173.00/805.35] [< 256 us: 111.36/868.98] [< 512 us: 101.41/505.08] [< 1024 us: 89.48/252.54] [< 2048 us: 33.80/49.71] [< 4096 us: 13.92/17.90] [< 8192 us: 0.00/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.89% (2366.57 Mhz)
+
+Core 2 C-state residency: 10.32% (C3: 0.00% C6: 0.00% C7: 10.32% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 1676.32/1038.00] [< 32 us: 322.14/373.84] [< 64 us: 425.54/465.31] [< 128 us: 314.19/590.59] [< 256 us: 282.37/493.15] [< 512 us: 216.75/242.60] [< 1024 us: 103.40/139.20] [< 2048 us: 67.61/83.52] [< 4096 us: 31.82/17.90] [< 8192 us: 3.98/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.52% (2357.99 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 2517.46/564.74] [< 32 us: 71.59/314.19] [< 64 us: 137.21/487.19] [< 128 us: 133.23/542.86] [< 256 us: 97.44/566.73] [< 512 us: 105.39/385.77] [< 1024 us: 67.61/171.01] [< 2048 us: 49.71/117.32] [< 4096 us: 17.90/47.72] [< 8192 us: 0.00/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.31% (2353.09 Mhz)
+
+Core 3 C-state residency: 11.93% (C3: 0.00% C6: 0.00% C7: 11.93% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 1034.03/612.46] [< 32 us: 278.39/282.37] [< 64 us: 332.08/312.20] [< 128 us: 286.35/403.67] [< 256 us: 186.92/381.79] [< 512 us: 143.17/212.77] [< 1024 us: 113.35/121.30] [< 2048 us: 57.67/109.37] [< 4096 us: 35.79/37.78] [< 8192 us: 5.97/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.26% (2351.98 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 886.88/258.51] [< 32 us: 61.64/135.22] [< 64 us: 69.60/155.10] [< 128 us: 103.40/196.86] [< 256 us: 63.63/190.90] [< 512 us: 47.72/147.15] [< 1024 us: 61.64/105.39] [< 2048 us: 61.64/95.45] [< 4096 us: 37.78/93.46] [< 8192 us: 1.99/19.89] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.46% (2356.61 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:46 2026 +0530) (503.18ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 12.21W
+
+LLC flushed residency: 3.82%
+
+System Average frequency as fraction of nominal: 102.43% (2355.80 Mhz)
+Package 0 C-state residency: 7.84% (C2: 6.30% C3: 0.01% C6: 1.53% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 27.20%
+Cores Active: 75.89%
+GPU Active: 34.81%
+Avg Num of Cores Active: 2.24
+
+Core 0 C-state residency: 26.49% (C3: 0.00% C6: 0.05% C7: 26.44% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 393.50/566.40] [< 32 us: 145.08/77.51] [< 64 us: 230.53/162.96] [< 128 us: 391.51/526.65] [< 256 us: 413.37/371.63] [< 512 us: 270.28/196.75] [< 1024 us: 145.08/109.30] [< 2048 us: 75.52/71.54] [< 4096 us: 35.77/23.85] [< 8192 us: 5.96/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.96% (2345.19 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2116.53/389.52] [< 32 us: 123.22/260.34] [< 64 us: 143.09/345.80] [< 128 us: 117.25/556.46] [< 256 us: 71.54/471.00] [< 512 us: 55.65/357.72] [< 1024 us: 61.61/230.53] [< 2048 us: 55.65/129.18] [< 4096 us: 29.81/35.77] [< 8192 us: 1.99/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.19% (2350.41 Mhz)
+
+Core 1 C-state residency: 29.36% (C3: 0.00% C6: 0.00% C7: 29.36% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 779.04/435.23] [< 32 us: 153.03/85.46] [< 64 us: 262.33/117.25] [< 128 us: 228.55/522.67] [< 256 us: 214.63/403.43] [< 512 us: 186.81/262.33] [< 1024 us: 123.22/145.08] [< 2048 us: 79.49/75.52] [< 4096 us: 29.81/23.85] [< 8192 us: 13.91/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.56% (2358.90 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2939.29/792.95] [< 32 us: 137.13/391.51] [< 64 us: 113.28/486.90] [< 128 us: 139.11/590.24] [< 256 us: 67.57/560.43] [< 512 us: 89.43/437.22] [< 1024 us: 81.48/244.44] [< 2048 us: 49.68/103.34] [< 4096 us: 19.87/29.81] [< 8192 us: 0.00/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.24% (2351.54 Mhz)
+
+Core 2 C-state residency: 38.75% (C3: 0.00% C6: 0.02% C7: 38.74% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 922.13/339.84] [< 32 us: 87.44/51.67] [< 64 us: 168.92/131.17] [< 128 us: 196.75/490.88] [< 256 us: 194.76/365.67] [< 512 us: 131.17/290.15] [< 1024 us: 115.27/147.06] [< 2048 us: 51.67/87.44] [< 4096 us: 51.67/27.82] [< 8192 us: 11.92/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.45% (2379.42 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1993.31/570.37] [< 32 us: 103.34/292.14] [< 64 us: 113.28/357.72] [< 128 us: 95.39/347.79] [< 256 us: 69.56/331.89] [< 512 us: 67.57/314.00] [< 1024 us: 55.65/196.75] [< 2048 us: 59.62/125.20] [< 4096 us: 31.80/43.72] [< 8192 us: 0.00/9.94] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.30% (2352.92 Mhz)
+
+Core 3 C-state residency: 42.10% (C3: 0.00% C6: 0.00% C7: 42.10% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 953.93/389.52] [< 32 us: 119.24/81.48] [< 64 us: 222.58/127.19] [< 128 us: 218.61/409.39] [< 256 us: 149.05/337.85] [< 512 us: 97.38/310.03] [< 1024 us: 95.39/162.96] [< 2048 us: 45.71/99.37] [< 4096 us: 37.76/35.77] [< 8192 us: 13.91/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.24% (2351.56 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 967.84/274.25] [< 32 us: 115.27/105.33] [< 64 us: 93.41/188.80] [< 128 us: 89.43/230.53] [< 256 us: 73.53/204.70] [< 512 us: 63.60/172.90] [< 1024 us: 33.78/153.03] [< 2048 us: 59.62/125.20] [< 4096 us: 37.76/63.60] [< 8192 us: 3.97/19.87] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.18% (2350.14 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:46 2026 +0530) (504.18ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 13.86W
+
+LLC flushed residency: 2.34%
+
+System Average frequency as fraction of nominal: 104.13% (2395.07 Mhz)
+Package 0 C-state residency: 4.50% (C2: 3.72% C3: 0.00% C6: 0.78% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 30.34%
+Cores Active: 84.78%
+GPU Active: 34.78%
+Avg Num of Cores Active: 2.71
+
+Core 0 C-state residency: 18.26% (C3: 0.00% C6: 0.00% C7: 18.26% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 279.66/436.35] [< 32 us: 103.14/83.30] [< 64 us: 198.34/156.69] [< 128 us: 297.51/392.72] [< 256 us: 281.65/249.91] [< 512 us: 172.56/142.81] [< 1024 us: 138.84/89.25] [< 2048 us: 75.37/45.62] [< 4096 us: 35.70/7.93] [< 8192 us: 11.90/0.00] [< 16384 us: 1.98/0.00] [< 32768 us: 7.93/0.00] 
+CPU Average frequency as fraction of nominal: 103.77% (2386.62 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1953.68/501.81] [< 32 us: 180.49/289.58] [< 64 us: 190.41/392.72] [< 128 us: 132.89/481.97] [< 256 us: 119.01/491.89] [< 512 us: 85.29/345.12] [< 1024 us: 73.39/182.48] [< 2048 us: 57.52/101.15] [< 4096 us: 25.78/31.73] [< 8192 us: 5.95/5.95] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.31% (2399.24 Mhz)
+
+Core 1 C-state residency: 22.48% (C3: 0.00% C6: 0.00% C7: 22.48% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 620.81/460.16] [< 32 us: 109.09/89.25] [< 64 us: 208.26/138.84] [< 128 us: 210.24/388.75] [< 256 us: 230.08/279.66] [< 512 us: 134.87/206.28] [< 1024 us: 101.15/105.12] [< 2048 us: 79.34/71.40] [< 4096 us: 39.67/9.92] [< 8192 us: 5.95/0.00] [< 16384 us: 3.97/0.00] [< 32768 us: 5.95/0.00] 
+CPU Average frequency as fraction of nominal: 103.99% (2391.85 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2715.31/932.21] [< 32 us: 156.69/349.08] [< 64 us: 198.34/497.84] [< 128 us: 172.56/555.36] [< 256 us: 101.15/541.48] [< 512 us: 109.09/418.50] [< 1024 us: 85.29/206.28] [< 2048 us: 67.44/111.07] [< 4096 us: 23.80/17.85] [< 8192 us: 1.98/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.23% (2397.39 Mhz)
+
+Core 2 C-state residency: 29.19% (C3: 0.00% C6: 0.00% C7: 29.19% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 743.79/378.83] [< 32 us: 91.24/91.24] [< 64 us: 184.46/134.87] [< 128 us: 182.48/422.47] [< 256 us: 150.74/309.41] [< 512 us: 148.76/218.18] [< 1024 us: 124.96/115.04] [< 2048 us: 81.32/75.37] [< 4096 us: 31.73/11.90] [< 8192 us: 7.93/0.00] [< 16384 us: 5.95/0.00] [< 32768 us: 3.97/0.00] 
+CPU Average frequency as fraction of nominal: 104.24% (2397.52 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 2104.42/666.43] [< 32 us: 117.02/313.38] [< 64 us: 128.92/410.57] [< 128 us: 119.01/410.57] [< 256 us: 109.09/335.20] [< 512 us: 83.30/345.12] [< 1024 us: 83.30/168.59] [< 2048 us: 37.69/138.84] [< 4096 us: 39.67/35.70] [< 8192 us: 3.97/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.30% (2398.79 Mhz)
+
+Core 3 C-state residency: 30.02% (C3: 0.00% C6: 0.00% C7: 30.02% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 626.76/289.58] [< 32 us: 103.14/57.52] [< 64 us: 144.79/130.91] [< 128 us: 142.81/319.33] [< 256 us: 120.99/273.71] [< 512 us: 111.07/182.48] [< 1024 us: 105.12/134.87] [< 2048 us: 65.45/69.42] [< 4096 us: 29.75/19.83] [< 8192 us: 17.85/0.00] [< 16384 us: 5.95/0.00] [< 32768 us: 3.97/0.00] 
+CPU Average frequency as fraction of nominal: 104.25% (2397.65 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 1084.94/337.18] [< 32 us: 97.19/170.57] [< 64 us: 107.11/228.09] [< 128 us: 140.82/265.78] [< 256 us: 117.02/257.85] [< 512 us: 91.24/238.01] [< 1024 us: 65.45/138.84] [< 2048 us: 51.57/105.12] [< 4096 us: 49.59/57.52] [< 8192 us: 3.97/9.92] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.33% (2399.61 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:47 2026 +0530) (503.22ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 12.98W
+
+LLC flushed residency: 5.03%
+
+System Average frequency as fraction of nominal: 103.53% (2381.30 Mhz)
+Package 0 C-state residency: 9.14% (C2: 6.44% C3: 0.00% C6: 2.70% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 27.69%
+Cores Active: 86.30%
+GPU Active: 29.72%
+Avg Num of Cores Active: 2.64
+
+Core 0 C-state residency: 22.32% (C3: 0.00% C6: 0.00% C7: 22.32% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 254.36/343.79] [< 32 us: 79.49/37.76] [< 64 us: 99.36/101.35] [< 128 us: 204.68/355.71] [< 256 us: 288.15/194.75] [< 512 us: 164.94/123.21] [< 1024 us: 79.49/73.53] [< 2048 us: 65.58/49.68] [< 4096 us: 31.80/17.88] [< 8192 us: 9.94/0.00] [< 16384 us: 11.92/0.00] [< 32768 us: 7.95/0.00] 
+CPU Average frequency as fraction of nominal: 103.16% (2372.63 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1605.67/333.85] [< 32 us: 133.14/208.66] [< 64 us: 139.11/288.15] [< 128 us: 129.17/429.24] [< 256 us: 65.58/371.61] [< 512 us: 55.64/329.88] [< 1024 us: 29.81/141.09] [< 2048 us: 39.74/95.39] [< 4096 us: 29.81/45.71] [< 8192 us: 13.91/3.97] [< 16384 us: 7.95/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.75% (2386.24 Mhz)
+
+Core 1 C-state residency: 30.56% (C3: 0.00% C6: 0.02% C7: 30.54% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 508.73/278.21] [< 32 us: 99.36/33.78] [< 64 us: 135.13/99.36] [< 128 us: 111.28/343.79] [< 256 us: 141.09/216.61] [< 512 us: 133.14/206.67] [< 1024 us: 95.39/79.49] [< 2048 us: 59.62/67.57] [< 4096 us: 29.81/23.85] [< 8192 us: 25.83/0.00] [< 16384 us: 3.97/0.00] [< 32768 us: 5.96/0.00] 
+CPU Average frequency as fraction of nominal: 103.51% (2380.78 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2251.52/671.68] [< 32 us: 137.12/292.12] [< 64 us: 168.91/472.96] [< 128 us: 121.22/484.88] [< 256 us: 75.51/409.37] [< 512 us: 87.44/359.69] [< 1024 us: 75.51/178.85] [< 2048 us: 59.62/107.31] [< 4096 us: 35.77/33.78] [< 8192 us: 1.99/1.99] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.60% (2382.72 Mhz)
+
+Core 2 C-state residency: 31.12% (C3: 0.00% C6: 0.00% C7: 31.12% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 582.26/260.33] [< 32 us: 69.55/33.78] [< 64 us: 115.26/103.34] [< 128 us: 145.07/310.01] [< 256 us: 105.32/266.29] [< 512 us: 117.25/210.65] [< 1024 us: 97.37/81.48] [< 2048 us: 63.59/69.55] [< 4096 us: 33.78/23.85] [< 8192 us: 17.88/0.00] [< 16384 us: 7.95/0.00] [< 32768 us: 3.97/0.00] 
+CPU Average frequency as fraction of nominal: 103.63% (2383.45 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1701.06/528.60] [< 32 us: 111.28/278.21] [< 64 us: 121.22/315.97] [< 128 us: 131.16/337.83] [< 256 us: 65.58/310.01] [< 512 us: 75.51/272.25] [< 1024 us: 55.64/158.98] [< 2048 us: 51.67/109.30] [< 4096 us: 53.65/51.67] [< 8192 us: 0.00/3.97] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.55% (2381.76 Mhz)
+
+Core 3 C-state residency: 36.09% (C3: 0.00% C6: 0.00% C7: 36.09% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 653.80/286.16] [< 32 us: 81.48/35.77] [< 64 us: 135.13/113.27] [< 128 us: 135.13/343.79] [< 256 us: 135.13/226.54] [< 512 us: 79.49/188.79] [< 1024 us: 79.49/109.30] [< 2048 us: 63.59/75.51] [< 4096 us: 27.82/35.77] [< 8192 us: 11.92/1.99] [< 16384 us: 7.95/0.00] [< 32768 us: 5.96/0.00] 
+CPU Average frequency as fraction of nominal: 103.68% (2384.71 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 935.98/290.13] [< 32 us: 73.53/111.28] [< 64 us: 115.26/216.61] [< 128 us: 109.30/240.45] [< 256 us: 79.49/212.63] [< 512 us: 65.58/182.82] [< 1024 us: 49.68/115.26] [< 2048 us: 65.58/107.31] [< 4096 us: 57.63/63.59] [< 8192 us: 1.99/11.92] [< 16384 us: 0.00/1.99] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.63% (2383.56 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:47 2026 +0530) (505.00ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 11.30W
+
+LLC flushed residency: 7.87%
+
+System Average frequency as fraction of nominal: 103.08% (2370.82 Mhz)
+Package 0 C-state residency: 12.83% (C2: 9.27% C3: 0.01% C6: 3.55% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 19.02%
+Cores Active: 72.57%
+GPU Active: 23.43%
+Avg Num of Cores Active: 2.12
+
+Core 0 C-state residency: 27.23% (C3: 0.00% C6: 0.09% C7: 27.14% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 338.61/405.94] [< 32 us: 134.65/85.15] [< 64 us: 213.86/152.47] [< 128 us: 287.13/457.42] [< 256 us: 388.12/275.25] [< 512 us: 168.32/172.28] [< 1024 us: 122.77/126.73] [< 2048 us: 65.35/79.21] [< 4096 us: 33.66/21.78] [< 8192 us: 21.78/0.00] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.80% (2341.38 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1897.03/356.43] [< 32 us: 118.81/310.89] [< 64 us: 136.63/330.69] [< 128 us: 89.11/475.25] [< 256 us: 79.21/431.68] [< 512 us: 69.31/277.23] [< 1024 us: 63.37/176.24] [< 2048 us: 45.54/134.65] [< 4096 us: 31.68/45.54] [< 8192 us: 3.96/0.00] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.63% (2383.49 Mhz)
+
+Core 1 C-state residency: 34.39% (C3: 0.00% C6: 0.00% C7: 34.39% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 744.55/384.16] [< 32 us: 102.97/73.27] [< 64 us: 207.92/120.79] [< 128 us: 211.88/471.29] [< 256 us: 198.02/299.01] [< 512 us: 182.18/251.48] [< 1024 us: 95.05/150.49] [< 2048 us: 77.23/99.01] [< 4096 us: 37.62/19.80] [< 8192 us: 7.92/0.00] [< 16384 us: 3.96/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.08% (2370.86 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2663.36/754.45] [< 32 us: 83.17/322.77] [< 64 us: 114.85/449.50] [< 128 us: 97.03/572.28] [< 256 us: 67.33/417.82] [< 512 us: 83.17/388.12] [< 1024 us: 69.31/209.90] [< 2048 us: 69.31/120.79] [< 4096 us: 25.74/35.64] [< 8192 us: 0.00/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.16% (2372.61 Mhz)
+
+Core 2 C-state residency: 40.84% (C3: 0.00% C6: 0.02% C7: 40.82% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 922.77/358.42] [< 32 us: 114.85/57.43] [< 64 us: 156.44/104.95] [< 128 us: 158.42/506.93] [< 256 us: 172.28/279.21] [< 512 us: 122.77/239.60] [< 1024 us: 77.23/148.51] [< 2048 us: 53.47/106.93] [< 4096 us: 39.60/29.70] [< 8192 us: 9.90/0.00] [< 16384 us: 5.94/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.30% (2375.98 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1677.22/405.94] [< 32 us: 95.05/259.41] [< 64 us: 102.97/378.22] [< 128 us: 112.87/374.26] [< 256 us: 57.43/261.39] [< 512 us: 55.45/259.41] [< 1024 us: 75.25/118.81] [< 2048 us: 63.37/130.69] [< 4096 us: 25.74/71.29] [< 8192 us: 1.98/5.94] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.55% (2381.68 Mhz)
+
+Core 3 C-state residency: 46.12% (C3: 0.00% C6: 0.00% C7: 46.12% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 782.18/235.64] [< 32 us: 99.01/45.54] [< 64 us: 146.53/130.69] [< 128 us: 166.34/425.74] [< 256 us: 136.63/267.33] [< 512 us: 130.69/211.88] [< 1024 us: 65.35/138.61] [< 2048 us: 39.60/126.73] [< 4096 us: 35.64/37.62] [< 8192 us: 15.84/0.00] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.43% (2378.92 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 845.54/225.74] [< 32 us: 75.25/104.95] [< 64 us: 81.19/152.47] [< 128 us: 63.37/200.00] [< 256 us: 49.50/160.40] [< 512 us: 65.35/192.08] [< 1024 us: 45.54/99.01] [< 2048 us: 65.35/97.03] [< 4096 us: 39.60/69.31] [< 8192 us: 1.98/29.70] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.64% (2383.68 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:48 2026 +0530) (504.06ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 11.52W
+
+LLC flushed residency: 6.09%
+
+System Average frequency as fraction of nominal: 102.67% (2361.51 Mhz)
+Package 0 C-state residency: 9.78% (C2: 6.72% C3: 0.00% C6: 3.06% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 15.49%
+Cores Active: 80.55%
+GPU Active: 17.75%
+Avg Num of Cores Active: 2.22
+
+Core 0 C-state residency: 22.85% (C3: 0.00% C6: 0.00% C7: 22.85% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 910.61/839.19] [< 32 us: 269.81/208.31] [< 64 us: 240.05/307.50] [< 128 us: 327.34/472.17] [< 256 us: 341.23/321.39] [< 512 us: 202.36/164.66] [< 1024 us: 91.26/79.36] [< 2048 us: 29.76/63.48] [< 4096 us: 35.71/21.82] [< 8192 us: 21.82/0.00] [< 16384 us: 5.95/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 102.65% (2361.05 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1805.35/311.47] [< 32 us: 101.18/216.24] [< 64 us: 121.02/325.36] [< 128 us: 109.11/418.60] [< 256 us: 63.48/418.60] [< 512 us: 51.58/315.44] [< 1024 us: 41.66/178.55] [< 2048 us: 31.74/126.97] [< 4096 us: 33.73/57.53] [< 8192 us: 9.92/0.00] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.60% (2359.80 Mhz)
+
+Core 1 C-state residency: 25.81% (C3: 0.00% C6: 0.02% C7: 25.79% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 1065.35/486.05] [< 32 us: 226.16/136.89] [< 64 us: 259.89/305.52] [< 128 us: 224.18/476.14] [< 256 us: 184.50/430.51] [< 512 us: 164.66/242.04] [< 1024 us: 61.50/93.24] [< 2048 us: 35.71/75.39] [< 4096 us: 27.77/31.74] [< 8192 us: 19.84/0.00] [< 16384 us: 7.94/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.62% (2360.31 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2864.75/700.32] [< 32 us: 105.15/369.00] [< 64 us: 121.02/561.44] [< 128 us: 101.18/595.17] [< 256 us: 55.55/575.33] [< 512 us: 69.44/341.23] [< 1024 us: 67.45/174.58] [< 2048 us: 47.61/109.11] [< 4096 us: 31.74/43.65] [< 8192 us: 3.97/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.65% (2360.97 Mhz)
+
+Core 2 C-state residency: 33.06% (C3: 0.00% C6: 0.00% C7: 33.06% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 987.98/422.57] [< 32 us: 140.86/124.99] [< 64 us: 200.37/190.45] [< 128 us: 142.84/374.96] [< 256 us: 138.87/317.42] [< 512 us: 97.21/216.24] [< 1024 us: 85.31/128.95] [< 2048 us: 55.55/93.24] [< 4096 us: 21.82/31.74] [< 8192 us: 17.86/0.00] [< 16384 us: 7.94/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 102.84% (2365.35 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1773.60/466.22] [< 32 us: 117.05/247.99] [< 64 us: 109.11/392.81] [< 128 us: 109.11/331.31] [< 256 us: 35.71/335.28] [< 512 us: 57.53/246.00] [< 1024 us: 73.40/150.78] [< 2048 us: 65.47/128.95] [< 4096 us: 21.82/57.53] [< 8192 us: 1.98/9.92] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.48% (2357.10 Mhz)
+
+Core 3 C-state residency: 38.39% (C3: 0.00% C6: 0.00% C7: 38.39% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 868.95/323.38] [< 32 us: 140.86/101.18] [< 64 us: 204.34/172.60] [< 128 us: 138.87/347.18] [< 256 us: 134.90/309.49] [< 512 us: 105.15/178.55] [< 1024 us: 41.66/132.92] [< 2048 us: 23.81/107.13] [< 4096 us: 29.76/41.66] [< 8192 us: 15.87/1.98] [< 16384 us: 11.90/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.78% (2363.89 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 811.41/212.28] [< 32 us: 71.42/124.99] [< 64 us: 77.37/180.53] [< 128 us: 81.34/168.63] [< 256 us: 49.60/178.55] [< 512 us: 49.60/117.05] [< 1024 us: 37.69/79.36] [< 2048 us: 47.61/93.24] [< 4096 us: 39.68/99.19] [< 8192 us: 9.92/23.81] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.63% (2360.55 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:48 2026 +0530) (504.53ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 14.12W
+
+LLC flushed residency: 2.73%
+
+System Average frequency as fraction of nominal: 104.05% (2393.09 Mhz)
+Package 0 C-state residency: 5.05% (C2: 4.19% C3: 0.02% C6: 0.84% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 37.53%
+Cores Active: 87.25%
+GPU Active: 39.83%
+Avg Num of Cores Active: 2.66
+
+Core 0 C-state residency: 19.09% (C3: 0.00% C6: 0.04% C7: 19.05% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 384.52/459.83] [< 32 us: 130.81/99.10] [< 64 us: 196.22/156.58] [< 128 us: 307.22/465.78] [< 256 us: 325.05/283.43] [< 512 us: 128.83/160.55] [< 1024 us: 146.67/61.44] [< 2048 us: 69.37/59.46] [< 4096 us: 29.73/1.98] [< 8192 us: 17.84/0.00] [< 16384 us: 11.89/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.74% (2385.96 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2433.95/612.45] [< 32 us: 239.83/388.48] [< 64 us: 251.72/505.42] [< 128 us: 174.42/671.91] [< 256 us: 97.12/501.46] [< 512 us: 61.44/398.39] [< 1024 us: 47.57/194.24] [< 2048 us: 45.59/79.28] [< 4096 us: 23.78/33.69] [< 8192 us: 9.91/1.98] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.23% (2397.19 Mhz)
+
+Core 1 C-state residency: 22.07% (C3: 0.00% C6: 0.00% C7: 22.07% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 658.04/495.51] [< 32 us: 156.58/110.99] [< 64 us: 259.65/174.42] [< 128 us: 255.68/451.91] [< 256 us: 277.49/394.43] [< 512 us: 204.15/227.93] [< 1024 us: 91.17/85.23] [< 2048 us: 51.53/63.43] [< 4096 us: 25.77/7.93] [< 8192 us: 15.86/0.00] [< 16384 us: 15.86/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.04% (2392.82 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 3448.75/1010.84] [< 32 us: 198.20/501.46] [< 64 us: 140.72/624.34] [< 128 us: 150.64/747.23] [< 256 us: 89.19/656.06] [< 512 us: 87.21/445.96] [< 1024 us: 55.50/170.46] [< 2048 us: 71.35/95.14] [< 4096 us: 27.75/19.82] [< 8192 us: 1.98/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.11% (2394.63 Mhz)
+
+Core 2 C-state residency: 25.90% (C3: 0.00% C6: 0.00% C7: 25.90% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 874.08/499.47] [< 32 us: 144.69/122.89] [< 64 us: 249.74/148.65] [< 128 us: 261.63/545.06] [< 256 us: 200.19/382.53] [< 512 us: 154.60/235.86] [< 1024 us: 110.99/77.30] [< 2048 us: 49.55/63.43] [< 4096 us: 15.86/15.86] [< 8192 us: 13.87/0.00] [< 16384 us: 9.91/0.00] [< 32768 us: 5.95/0.00] 
+CPU Average frequency as fraction of nominal: 104.09% (2394.05 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 2376.47/628.31] [< 32 us: 134.78/303.25] [< 64 us: 220.01/576.77] [< 128 us: 150.64/529.20] [< 256 us: 103.07/469.74] [< 512 us: 63.43/370.64] [< 1024 us: 63.43/166.49] [< 2048 us: 65.41/105.05] [< 4096 us: 21.80/49.55] [< 8192 us: 1.98/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.19% (2396.44 Mhz)
+
+Core 3 C-state residency: 25.83% (C3: 0.00% C6: 0.00% C7: 25.83% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 846.33/422.17] [< 32 us: 112.98/91.17] [< 64 us: 190.28/146.67] [< 128 us: 208.11/517.31] [< 256 us: 223.97/332.98] [< 512 us: 136.76/259.65] [< 1024 us: 107.03/69.37] [< 2048 us: 53.52/71.35] [< 4096 us: 25.77/19.82] [< 8192 us: 11.89/0.00] [< 16384 us: 9.91/0.00] [< 32768 us: 3.96/0.00] 
+CPU Average frequency as fraction of nominal: 104.05% (2393.13 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 1490.49/469.74] [< 32 us: 146.67/212.08] [< 64 us: 142.71/279.47] [< 128 us: 93.16/342.89] [< 256 us: 101.08/269.56] [< 512 us: 69.37/267.58] [< 1024 us: 55.50/160.55] [< 2048 us: 57.48/118.92] [< 4096 us: 35.68/69.37] [< 8192 us: 1.98/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.31% (2399.05 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:49 2026 +0530) (504.20ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 14.51W
+
+LLC flushed residency: 0%
+
+System Average frequency as fraction of nominal: 104.07% (2393.62 Mhz)
+Package 0 C-state residency: 0.03% (C2: 0.03% C3: 0.00% C6: 0.00% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 27.99%
+Cores Active: 98.43%
+GPU Active: 28.09%
+Avg Num of Cores Active: 3.17
+
+Core 0 C-state residency: 13.15% (C3: 0.00% C6: 0.03% C7: 13.11% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 265.77/537.49] [< 32 us: 87.27/67.43] [< 64 us: 120.98/134.87] [< 128 us: 218.17/305.44] [< 256 us: 224.12/152.72] [< 512 us: 194.37/109.08] [< 1024 us: 119.00/37.68] [< 2048 us: 83.30/37.68] [< 4096 us: 41.65/5.95] [< 8192 us: 13.88/0.00] [< 16384 us: 7.93/0.00] [< 32768 us: 9.92/0.00] 
+CPU Average frequency as fraction of nominal: 104.08% (2393.92 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1894.10/628.72] [< 32 us: 156.68/275.69] [< 64 us: 214.20/339.15] [< 128 us: 174.54/501.79] [< 256 us: 120.98/422.45] [< 512 us: 81.32/325.27] [< 1024 us: 31.73/164.62] [< 2048 us: 53.55/87.27] [< 4096 us: 27.77/33.72] [< 8192 us: 19.83/0.00] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.95% (2390.76 Mhz)
+
+Core 1 C-state residency: 14.97% (C3: 0.00% C6: 0.00% C7: 14.97% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 432.37/448.24] [< 32 us: 81.32/67.43] [< 64 us: 202.30/136.85] [< 128 us: 172.55/349.07] [< 256 us: 172.55/204.29] [< 512 us: 134.87/164.62] [< 1024 us: 117.02/49.58] [< 2048 us: 93.22/39.67] [< 4096 us: 33.72/5.95] [< 8192 us: 5.95/0.00] [< 16384 us: 9.92/0.00] [< 32768 us: 9.92/0.00] 
+CPU Average frequency as fraction of nominal: 104.08% (2393.80 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2340.36/785.41] [< 32 us: 204.29/355.02] [< 64 us: 202.30/547.41] [< 128 us: 186.44/523.61] [< 256 us: 156.68/503.77] [< 512 us: 99.17/337.17] [< 1024 us: 45.62/160.65] [< 2048 us: 49.58/101.15] [< 4096 us: 47.60/21.82] [< 8192 us: 5.95/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.93% (2390.45 Mhz)
+
+Core 2 C-state residency: 17.11% (C3: 0.00% C6: 0.00% C7: 17.11% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 489.89/358.99] [< 32 us: 91.23/69.42] [< 64 us: 134.87/136.85] [< 128 us: 136.85/331.22] [< 256 us: 115.03/210.24] [< 512 us: 154.70/172.55] [< 1024 us: 117.02/53.55] [< 2048 us: 65.45/47.60] [< 4096 us: 49.58/3.97] [< 8192 us: 11.90/0.00] [< 16384 us: 7.93/0.00] [< 32768 us: 9.92/0.00] 
+CPU Average frequency as fraction of nominal: 104.07% (2393.67 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1753.28/539.47] [< 32 us: 146.77/261.80] [< 64 us: 172.55/400.64] [< 128 us: 156.68/404.60] [< 256 us: 152.72/392.70] [< 512 us: 75.37/295.52] [< 1024 us: 59.50/198.34] [< 2048 us: 45.62/101.15] [< 4096 us: 51.57/25.78] [< 8192 us: 5.95/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.93% (2390.38 Mhz)
+
+Core 3 C-state residency: 19.97% (C3: 0.00% C6: 0.00% C7: 19.97% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 596.99/418.49] [< 32 us: 73.38/67.43] [< 64 us: 140.82/144.78] [< 128 us: 126.93/323.29] [< 256 us: 152.72/220.15] [< 512 us: 120.98/172.55] [< 1024 us: 105.12/71.40] [< 2048 us: 75.37/39.67] [< 4096 us: 45.62/7.93] [< 8192 us: 11.90/0.00] [< 16384 us: 5.95/0.00] [< 32768 us: 9.92/0.00] 
+CPU Average frequency as fraction of nominal: 104.14% (2395.33 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 1461.73/543.44] [< 32 us: 95.20/226.10] [< 64 us: 130.90/275.69] [< 128 us: 124.95/305.44] [< 256 us: 124.95/287.59] [< 512 us: 95.20/241.97] [< 1024 us: 51.57/172.55] [< 2048 us: 67.43/93.22] [< 4096 us: 43.63/57.52] [< 8192 us: 7.93/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.30% (2398.80 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:49 2026 +0530) (504.36ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 9.64W
+
+LLC flushed residency: 13.4%
+
+System Average frequency as fraction of nominal: 100.61% (2314.08 Mhz)
+Package 0 C-state residency: 20.53% (C2: 12.87% C3: 0.01% C6: 7.66% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 9.24%
+Cores Active: 67.66%
+GPU Active: 14.06%
+Avg Num of Cores Active: 1.95
+
+Core 0 C-state residency: 38.30% (C3: 0.00% C6: 0.04% C7: 38.26% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 243.87/235.94] [< 32 us: 71.38/29.74] [< 64 us: 162.58/75.34] [< 128 us: 235.94/376.72] [< 256 us: 339.04/233.96] [< 512 us: 154.65/168.53] [< 1024 us: 95.17/109.05] [< 2048 us: 23.79/99.14] [< 4096 us: 13.88/41.64] [< 8192 us: 19.83/0.00] [< 16384 us: 7.93/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 99.79% (2295.16 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1342.30/210.17] [< 32 us: 81.29/116.98] [< 64 us: 73.36/206.20] [< 128 us: 51.55/315.25] [< 256 us: 27.76/253.79] [< 512 us: 29.74/261.72] [< 1024 us: 21.81/154.65] [< 2048 us: 19.83/113.01] [< 4096 us: 29.74/67.41] [< 8192 us: 23.79/1.98] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.56% (2312.80 Mhz)
+
+Core 1 C-state residency: 44.61% (C3: 0.00% C6: 0.00% C7: 44.61% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 672.14/220.08] [< 32 us: 49.57/31.72] [< 64 us: 146.72/53.53] [< 128 us: 134.82/358.87] [< 256 us: 148.70/259.74] [< 512 us: 115.00/224.05] [< 1024 us: 65.43/103.10] [< 2048 us: 29.74/113.01] [< 4096 us: 19.83/47.59] [< 8192 us: 17.84/0.00] [< 16384 us: 9.91/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 100.95% (2321.87 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 1921.25/410.42] [< 32 us: 57.50/214.13] [< 64 us: 65.43/354.91] [< 128 us: 43.62/386.63] [< 256 us: 35.69/344.99] [< 512 us: 55.52/277.58] [< 1024 us: 41.64/130.86] [< 2048 us: 53.53/126.89] [< 4096 us: 39.65/69.40] [< 8192 us: 3.97/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.26% (2305.89 Mhz)
+
+Core 2 C-state residency: 47.53% (C3: 0.00% C6: 0.00% C7: 47.53% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 773.26/208.19] [< 32 us: 67.41/39.65] [< 64 us: 120.95/83.27] [< 128 us: 113.01/346.98] [< 256 us: 111.03/224.05] [< 512 us: 83.27/218.10] [< 1024 us: 77.33/118.96] [< 2048 us: 27.76/122.93] [< 4096 us: 11.90/53.53] [< 8192 us: 17.84/0.00] [< 16384 us: 7.93/0.00] [< 32768 us: 3.97/0.00] 
+CPU Average frequency as fraction of nominal: 101.02% (2323.40 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1183.68/237.93] [< 32 us: 73.36/172.50] [< 64 us: 69.40/233.96] [< 128 us: 59.48/220.08] [< 256 us: 41.64/200.25] [< 512 us: 27.76/194.31] [< 1024 us: 31.72/130.86] [< 2048 us: 33.71/85.26] [< 4096 us: 55.52/89.22] [< 8192 us: 5.95/15.86] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.36% (2308.37 Mhz)
+
+Core 3 C-state residency: 51.43% (C3: 0.00% C6: 0.00% C7: 51.43% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 680.07/144.74] [< 32 us: 45.60/17.84] [< 64 us: 99.14/85.26] [< 128 us: 122.93/283.53] [< 256 us: 95.17/196.29] [< 512 us: 85.26/192.32] [< 1024 us: 29.74/111.03] [< 2048 us: 17.84/118.96] [< 4096 us: 13.88/69.40] [< 8192 us: 15.86/0.00] [< 16384 us: 13.88/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.13% (2325.97 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 541.28/142.76] [< 32 us: 43.62/55.52] [< 64 us: 53.53/115.00] [< 128 us: 27.76/103.10] [< 256 us: 47.59/107.07] [< 512 us: 31.72/105.08] [< 1024 us: 45.60/57.50] [< 2048 us: 39.65/81.29] [< 4096 us: 53.53/81.29] [< 8192 us: 5.95/39.65] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 100.86% (2319.89 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:50 2026 +0530) (504.40ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 10.99W
+
+LLC flushed residency: 9.8%
+
+System Average frequency as fraction of nominal: 103.05% (2370.14 Mhz)
+Package 0 C-state residency: 13.67% (C2: 7.60% C3: 0.01% C6: 6.06% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 14.67%
+Cores Active: 80.39%
+GPU Active: 17.47%
+Avg Num of Cores Active: 2.25
+
+Core 0 C-state residency: 28.89% (C3: 0.00% C6: 0.05% C7: 28.84% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 350.91/461.94] [< 32 us: 107.06/73.36] [< 64 us: 156.62/158.61] [< 128 us: 229.98/354.88] [< 256 us: 321.18/239.89] [< 512 us: 172.48/128.87] [< 1024 us: 146.71/89.22] [< 2048 us: 69.39/65.42] [< 4096 us: 35.69/37.67] [< 8192 us: 13.88/0.00] [< 16384 us: 3.97/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 102.43% (2355.81 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1524.60/257.73] [< 32 us: 93.18/136.80] [< 64 us: 103.09/235.93] [< 128 us: 69.39/378.67] [< 256 us: 67.41/337.04] [< 512 us: 51.55/317.21] [< 1024 us: 45.60/158.61] [< 2048 us: 31.72/124.90] [< 4096 us: 19.83/69.39] [< 8192 us: 7.93/3.97] [< 16384 us: 3.97/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.36% (2377.29 Mhz)
+
+Core 1 C-state residency: 35.62% (C3: 0.00% C6: 0.00% C7: 35.62% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 775.18/459.96] [< 32 us: 150.68/65.42] [< 64 us: 184.38/164.55] [< 128 us: 178.43/408.41] [< 256 us: 178.43/243.86] [< 512 us: 150.68/245.84] [< 1024 us: 75.34/97.15] [< 2048 us: 85.25/99.13] [< 4096 us: 29.74/41.63] [< 8192 us: 11.90/0.00] [< 16384 us: 5.95/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.90% (2366.60 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2309.69/505.55] [< 32 us: 63.44/287.47] [< 64 us: 91.20/386.60] [< 128 us: 101.11/527.36] [< 256 us: 49.56/444.10] [< 512 us: 107.06/378.67] [< 1024 us: 69.39/132.83] [< 2048 us: 31.72/134.81] [< 4096 us: 31.72/59.48] [< 8192 us: 1.98/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.05% (2370.05 Mhz)
+
+Core 2 C-state residency: 35.99% (C3: 0.00% C6: 0.00% C7: 35.99% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 761.31/370.74] [< 32 us: 116.97/61.46] [< 64 us: 136.80/150.68] [< 128 us: 116.97/331.09] [< 256 us: 146.71/255.75] [< 512 us: 118.95/208.17] [< 1024 us: 87.23/71.37] [< 2048 us: 71.37/111.02] [< 4096 us: 27.76/45.60] [< 8192 us: 13.88/0.00] [< 16384 us: 5.95/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.32% (2376.31 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1379.87/356.86] [< 32 us: 69.39/178.43] [< 64 us: 63.44/259.72] [< 128 us: 95.16/251.79] [< 256 us: 61.46/303.33] [< 512 us: 77.32/214.12] [< 1024 us: 47.58/113.01] [< 2048 us: 55.51/107.06] [< 4096 us: 29.74/83.27] [< 8192 us: 1.98/13.88] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.98% (2368.64 Mhz)
+
+Core 3 C-state residency: 41.52% (C3: 0.00% C6: 0.00% C7: 41.52% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 838.63/309.28] [< 32 us: 65.42/51.55] [< 64 us: 130.85/114.99] [< 128 us: 124.90/358.84] [< 256 us: 126.88/285.49] [< 512 us: 103.09/212.13] [< 1024 us: 73.36/75.34] [< 2048 us: 59.48/107.06] [< 4096 us: 27.76/59.48] [< 8192 us: 19.83/0.00] [< 16384 us: 1.98/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.45% (2379.41 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 697.86/178.43] [< 32 us: 55.51/105.08] [< 64 us: 83.27/109.04] [< 128 us: 77.32/136.80] [< 256 us: 39.65/168.52] [< 512 us: 39.65/160.59] [< 1024 us: 37.67/71.37] [< 2048 us: 65.42/89.22] [< 4096 us: 41.63/97.15] [< 8192 us: 1.98/25.77] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.31% (2376.09 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:50 2026 +0530) (502.76ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 10.05W
+
+LLC flushed residency: 10.3%
+
+System Average frequency as fraction of nominal: 101.96% (2345.15 Mhz)
+Package 0 C-state residency: 16.72% (C2: 11.47% C3: 0.00% C6: 5.25% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 10.23%
+Cores Active: 75.24%
+GPU Active: 13.38%
+Avg Num of Cores Active: 2.07
+
+Core 0 C-state residency: 33.25% (C3: 0.00% C6: 0.01% C7: 33.24% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 290.40/358.02] [< 32 us: 57.68/15.91] [< 64 us: 165.09/87.52] [< 128 us: 258.57/310.29] [< 256 us: 294.37/244.65] [< 512 us: 149.18/192.93] [< 1024 us: 91.49/107.41] [< 2048 us: 65.64/97.46] [< 4096 us: 35.80/17.90] [< 8192 us: 13.92/0.00] [< 16384 us: 9.95/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.25% (2328.72 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1428.11/214.81] [< 32 us: 63.65/131.28] [< 64 us: 79.56/224.76] [< 128 us: 57.68/290.40] [< 256 us: 39.78/304.32] [< 512 us: 47.74/284.43] [< 1024 us: 29.84/177.02] [< 2048 us: 37.79/127.30] [< 4096 us: 19.89/61.66] [< 8192 us: 11.93/0.00] [< 16384 us: 3.98/1.99] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.33% (2353.67 Mhz)
+
+Core 1 C-state residency: 42.50% (C3: 0.00% C6: 0.00% C7: 42.50% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 630.52/220.78] [< 32 us: 75.58/25.86] [< 64 us: 143.21/77.57] [< 128 us: 151.17/304.32] [< 256 us: 125.31/276.47] [< 512 us: 171.06/304.32] [< 1024 us: 81.55/113.37] [< 2048 us: 53.70/127.30] [< 4096 us: 19.89/21.88] [< 8192 us: 9.95/0.00] [< 16384 us: 9.95/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.12% (2348.82 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2034.76/489.30] [< 32 us: 49.73/200.89] [< 64 us: 51.71/266.53] [< 128 us: 61.66/397.80] [< 256 us: 53.70/336.14] [< 512 us: 61.66/373.93] [< 1024 us: 61.66/192.93] [< 2048 us: 47.74/161.11] [< 4096 us: 35.80/39.78] [< 8192 us: 0.00/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.64% (2337.71 Mhz)
+
+Core 2 C-state residency: 49.59% (C3: 0.00% C6: 0.00% C7: 49.59% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 767.76/192.93] [< 32 us: 71.60/43.76] [< 64 us: 121.33/117.35] [< 128 us: 179.01/363.99] [< 256 us: 145.20/236.69] [< 512 us: 81.55/228.74] [< 1024 us: 49.73/141.22] [< 2048 us: 55.69/155.14] [< 4096 us: 29.84/37.79] [< 8192 us: 5.97/0.00] [< 16384 us: 9.95/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.21% (2350.84 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1215.29/212.82] [< 32 us: 33.81/133.26] [< 64 us: 63.65/248.63] [< 128 us: 69.62/246.64] [< 256 us: 29.84/216.80] [< 512 us: 37.79/165.09] [< 1024 us: 43.76/127.30] [< 2048 us: 43.76/141.22] [< 4096 us: 39.78/91.49] [< 8192 us: 7.96/3.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.81% (2341.57 Mhz)
+
+Core 3 C-state residency: 48.68% (C3: 0.00% C6: 0.00% C7: 48.68% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 684.22/210.84] [< 32 us: 53.70/37.79] [< 64 us: 127.30/101.44] [< 128 us: 125.31/258.57] [< 256 us: 87.52/184.98] [< 512 us: 79.56/212.82] [< 1024 us: 81.55/137.24] [< 2048 us: 53.70/153.15] [< 4096 us: 25.86/39.78] [< 8192 us: 11.93/0.00] [< 16384 us: 7.96/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.65% (2360.86 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 600.68/127.30] [< 32 us: 41.77/65.64] [< 64 us: 41.77/87.52] [< 128 us: 33.81/121.33] [< 256 us: 27.85/111.38] [< 512 us: 39.78/79.56] [< 1024 us: 35.80/85.53] [< 2048 us: 45.75/123.32] [< 4096 us: 45.75/79.56] [< 8192 us: 5.97/35.80] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.87% (2342.96 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:51 2026 +0530) (504.70ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 12.63W
+
+LLC flushed residency: 1.05%
+
+System Average frequency as fraction of nominal: 103.92% (2390.23 Mhz)
+Package 0 C-state residency: 3.27% (C2: 3.02% C3: 0.00% C6: 0.25% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 23.87%
+Cores Active: 88.65%
+GPU Active: 26.45%
+Avg Num of Cores Active: 2.53
+
+Core 0 C-state residency: 20.44% (C3: 0.00% C6: 0.06% C7: 20.38% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 398.25/487.42] [< 32 us: 130.77/79.25] [< 64 us: 229.84/170.40] [< 128 us: 307.11/398.25] [< 256 us: 261.54/299.19] [< 512 us: 158.51/184.27] [< 1024 us: 128.79/69.35] [< 2048 us: 57.46/49.53] [< 4096 us: 49.53/11.89] [< 8192 us: 17.83/0.00] [< 16384 us: 7.93/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.68% (2384.62 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2046.75/465.62] [< 32 us: 168.42/289.28] [< 64 us: 170.40/344.76] [< 128 us: 106.99/477.51] [< 256 us: 53.50/422.03] [< 512 us: 39.63/388.35] [< 1024 us: 31.70/170.40] [< 2048 us: 37.65/103.03] [< 4096 us: 25.76/39.63] [< 8192 us: 17.83/1.98] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.98% (2391.48 Mhz)
+
+Core 1 C-state residency: 23.16% (C3: 0.00% C6: 0.00% C7: 23.16% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 661.78/465.62] [< 32 us: 146.62/99.07] [< 64 us: 251.63/130.77] [< 128 us: 249.65/467.60] [< 256 us: 249.65/326.92] [< 512 us: 132.75/261.54] [< 1024 us: 108.97/87.18] [< 2048 us: 59.44/69.35] [< 4096 us: 33.68/11.89] [< 8192 us: 15.85/0.00] [< 16384 us: 7.93/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.79% (2387.07 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2791.74/744.99] [< 32 us: 126.81/332.87] [< 64 us: 148.60/449.77] [< 128 us: 89.16/636.02] [< 256 us: 57.46/515.15] [< 512 us: 69.35/437.88] [< 1024 us: 47.55/176.34] [< 2048 us: 65.38/114.92] [< 4096 us: 33.68/23.78] [< 8192 us: 1.98/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.17% (2395.84 Mhz)
+
+Core 2 C-state residency: 29.32% (C3: 0.00% C6: 0.00% C7: 29.32% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 869.82/499.30] [< 32 us: 162.47/99.07] [< 64 us: 223.89/128.79] [< 128 us: 239.74/495.34] [< 256 us: 182.29/315.04] [< 512 us: 140.68/273.43] [< 1024 us: 69.35/114.92] [< 2048 us: 83.22/75.29] [< 4096 us: 27.74/19.81] [< 8192 us: 11.89/0.00] [< 16384 us: 7.93/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.92% (2390.24 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 2056.66/501.28] [< 32 us: 106.99/322.96] [< 64 us: 124.83/453.73] [< 128 us: 93.12/398.25] [< 256 us: 81.24/348.72] [< 512 us: 47.55/291.26] [< 1024 us: 61.42/174.36] [< 2048 us: 49.53/132.75] [< 4096 us: 45.57/45.57] [< 8192 us: 3.96/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.15% (2395.47 Mhz)
+
+Core 3 C-state residency: 37.33% (C3: 0.00% C6: 0.00% C7: 37.33% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 812.36/285.32] [< 32 us: 99.07/39.63] [< 64 us: 134.73/124.83] [< 128 us: 146.62/398.25] [< 256 us: 124.83/239.74] [< 512 us: 77.27/267.48] [< 1024 us: 73.31/110.96] [< 2048 us: 53.50/93.12] [< 4096 us: 29.72/21.79] [< 8192 us: 13.87/0.00] [< 16384 us: 9.91/0.00] [< 32768 us: 3.96/0.00] 
+CPU Average frequency as fraction of nominal: 104.07% (2393.52 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 982.76/285.32] [< 32 us: 112.94/130.77] [< 64 us: 126.81/156.53] [< 128 us: 95.11/265.50] [< 256 us: 69.35/202.10] [< 512 us: 63.40/202.10] [< 1024 us: 37.65/138.70] [< 2048 us: 31.70/116.90] [< 4096 us: 45.57/67.37] [< 8192 us: 9.91/11.89] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.94% (2390.72 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:51 2026 +0530) (504.55ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 12.33W
+
+LLC flushed residency: 5.67%
+
+System Average frequency as fraction of nominal: 103.72% (2385.56 Mhz)
+Package 0 C-state residency: 10.42% (C2: 7.57% C3: 0.00% C6: 2.85% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 26.80%
+Cores Active: 78.22%
+GPU Active: 30.08%
+Avg Num of Cores Active: 2.37
+
+Core 0 C-state residency: 21.96% (C3: 0.00% C6: 0.00% C7: 21.96% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 303.24/440.00] [< 32 us: 105.04/91.17] [< 64 us: 225.94/142.70] [< 128 us: 303.24/426.12] [< 256 us: 372.61/305.22] [< 512 us: 172.43/150.63] [< 1024 us: 116.94/85.22] [< 2048 us: 65.40/53.51] [< 4096 us: 19.82/23.78] [< 8192 us: 25.77/0.00] [< 16384 us: 5.95/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 102.88% (2366.30 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2114.76/465.76] [< 32 us: 156.58/336.93] [< 64 us: 154.59/416.21] [< 128 us: 122.88/547.02] [< 256 us: 103.06/436.03] [< 512 us: 65.40/336.93] [< 1024 us: 57.48/164.50] [< 2048 us: 39.64/110.99] [< 4096 us: 39.64/41.62] [< 8192 us: 7.93/5.95] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.04% (2392.90 Mhz)
+
+Core 1 C-state residency: 29.59% (C3: 0.00% C6: 0.00% C7: 29.59% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 713.51/406.30] [< 32 us: 124.86/81.26] [< 64 us: 204.14/164.50] [< 128 us: 202.16/402.34] [< 256 us: 202.16/334.95] [< 512 us: 178.38/245.76] [< 1024 us: 93.15/89.19] [< 2048 us: 45.59/71.35] [< 4096 us: 33.69/31.71] [< 8192 us: 21.80/0.00] [< 16384 us: 7.93/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.54% (2381.44 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 3044.30/868.10] [< 32 us: 122.88/473.69] [< 64 us: 152.61/509.37] [< 128 us: 138.74/624.32] [< 256 us: 73.33/541.08] [< 512 us: 99.10/451.89] [< 1024 us: 61.44/166.49] [< 2048 us: 37.66/87.21] [< 4096 us: 33.69/45.59] [< 8192 us: 1.98/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.90% (2389.79 Mhz)
+
+Core 2 C-state residency: 38.02% (C3: 0.00% C6: 0.00% C7: 38.02% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 763.06/315.13] [< 32 us: 99.10/49.55] [< 64 us: 202.16/118.92] [< 128 us: 132.79/428.10] [< 256 us: 150.63/307.20] [< 512 us: 107.03/210.09] [< 1024 us: 79.28/93.15] [< 2048 us: 61.44/89.19] [< 4096 us: 29.73/39.64] [< 8192 us: 13.87/0.00] [< 16384 us: 7.93/0.00] [< 32768 us: 3.96/0.00] 
+CPU Average frequency as fraction of nominal: 103.99% (2391.67 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1970.08/614.41] [< 32 us: 120.90/261.62] [< 64 us: 107.03/396.39] [< 128 us: 138.74/443.96] [< 256 us: 69.37/289.37] [< 512 us: 63.42/305.22] [< 1024 us: 57.48/152.61] [< 2048 us: 59.46/91.17] [< 4096 us: 37.66/65.40] [< 8192 us: 1.98/7.93] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.02% (2392.38 Mhz)
+
+Core 3 C-state residency: 41.41% (C3: 0.00% C6: 0.00% C7: 41.41% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 818.55/265.58] [< 32 us: 55.50/43.60] [< 64 us: 176.40/146.67] [< 128 us: 166.49/382.52] [< 256 us: 166.49/315.13] [< 512 us: 101.08/231.89] [< 1024 us: 55.50/118.92] [< 2048 us: 37.66/81.26] [< 4096 us: 21.80/41.62] [< 8192 us: 17.84/1.98] [< 16384 us: 5.95/0.00] [< 32768 us: 5.95/0.00] 
+CPU Average frequency as fraction of nominal: 104.06% (2393.28 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 1133.69/388.47] [< 32 us: 105.04/168.47] [< 64 us: 103.06/227.93] [< 128 us: 116.94/241.80] [< 256 us: 110.99/221.98] [< 512 us: 59.46/235.85] [< 1024 us: 63.42/114.95] [< 2048 us: 53.51/97.12] [< 4096 us: 35.68/67.39] [< 8192 us: 3.96/21.80] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.00% (2391.92 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:52 2026 +0530) (503.54ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 11.48W
+
+LLC flushed residency: 5.76%
+
+System Average frequency as fraction of nominal: 101.81% (2341.65 Mhz)
+Package 0 C-state residency: 10.59% (C2: 8.15% C3: 0.02% C6: 2.41% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 23.74%
+Cores Active: 73.60%
+GPU Active: 29.67%
+Avg Num of Cores Active: 2.18
+
+Core 0 C-state residency: 24.56% (C3: 0.00% C6: 0.01% C7: 24.55% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 403.14/601.74] [< 32 us: 141.00/142.99] [< 64 us: 299.88/194.62] [< 128 us: 442.86/458.75] [< 256 us: 454.78/397.19] [< 512 us: 242.28/226.40] [< 1024 us: 123.13/127.10] [< 2048 us: 77.45/55.61] [< 4096 us: 27.80/19.86] [< 8192 us: 11.92/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.69% (2338.96 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2126.93/383.28] [< 32 us: 127.10/301.86] [< 64 us: 178.73/389.24] [< 128 us: 119.16/510.38] [< 256 us: 85.40/522.30] [< 512 us: 73.48/387.26] [< 1024 us: 73.48/214.48] [< 2048 us: 43.69/99.30] [< 4096 us: 29.79/51.63] [< 8192 us: 1.99/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.02% (2323.41 Mhz)
+
+Core 1 C-state residency: 30.90% (C3: 0.00% C6: 0.00% C7: 30.90% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 726.85/415.06] [< 32 us: 164.83/95.32] [< 64 us: 212.49/142.99] [< 128 us: 272.07/526.27] [< 256 us: 258.17/319.73] [< 512 us: 194.62/299.88] [< 1024 us: 99.30/162.85] [< 2048 us: 89.37/69.51] [< 4096 us: 29.79/25.82] [< 8192 us: 7.94/0.00] [< 16384 us: 1.99/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.16% (2349.73 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2806.12/716.92] [< 32 us: 119.16/415.06] [< 64 us: 150.93/454.78] [< 128 us: 95.32/591.81] [< 256 us: 59.58/502.44] [< 512 us: 85.40/423.00] [< 1024 us: 67.52/204.55] [< 2048 us: 47.66/113.20] [< 4096 us: 27.80/37.73] [< 8192 us: 1.99/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.76% (2340.54 Mhz)
+
+Core 2 C-state residency: 40.23% (C3: 0.00% C6: 0.00% C7: 40.23% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 998.92/393.21] [< 32 us: 123.13/71.49] [< 64 us: 176.75/137.03] [< 128 us: 188.66/556.06] [< 256 us: 156.89/347.54] [< 512 us: 180.72/252.21] [< 1024 us: 87.38/164.83] [< 2048 us: 83.41/91.35] [< 4096 us: 39.72/29.79] [< 8192 us: 7.94/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.28% (2352.44 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1884.65/436.90] [< 32 us: 113.20/285.97] [< 64 us: 107.24/379.31] [< 128 us: 99.30/389.24] [< 256 us: 63.55/347.54] [< 512 us: 73.48/293.92] [< 1024 us: 71.49/168.80] [< 2048 us: 61.56/144.97] [< 4096 us: 25.82/47.66] [< 8192 us: 0.00/5.96] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.43% (2332.84 Mhz)
+
+Core 3 C-state residency: 45.25% (C3: 0.00% C6: 0.01% C7: 45.23% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 941.33/323.71] [< 32 us: 89.37/59.58] [< 64 us: 218.45/150.93] [< 128 us: 204.55/486.55] [< 256 us: 127.10/309.81] [< 512 us: 111.21/228.38] [< 1024 us: 123.13/198.59] [< 2048 us: 39.72/105.25] [< 4096 us: 31.77/35.75] [< 8192 us: 9.93/0.00] [< 16384 us: 1.99/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.07% (2347.57 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 869.84/222.42] [< 32 us: 75.47/85.40] [< 64 us: 85.40/186.68] [< 128 us: 83.41/180.72] [< 256 us: 63.55/184.69] [< 512 us: 51.63/176.75] [< 1024 us: 69.51/156.89] [< 2048 us: 47.66/95.32] [< 4096 us: 45.68/83.41] [< 8192 us: 0.00/17.87] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 101.46% (2333.57 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:52 2026 +0530) (503.93ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 12.82W
+
+LLC flushed residency: 1.73%
+
+System Average frequency as fraction of nominal: 103.29% (2375.58 Mhz)
+Package 0 C-state residency: 3.24% (C2: 2.71% C3: 0.00% C6: 0.54% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 23.28%
+Cores Active: 88.30%
+GPU Active: 26.35%
+Avg Num of Cores Active: 2.62
+
+Core 0 C-state residency: 19.53% (C3: 0.00% C6: 0.02% C7: 19.51% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 309.57/398.87] [< 32 us: 107.16/101.21] [< 64 us: 170.66/150.82] [< 128 us: 273.85/392.91] [< 256 us: 309.57/263.93] [< 512 us: 190.50/158.75] [< 1024 us: 103.19/87.31] [< 2048 us: 61.52/41.67] [< 4096 us: 53.58/11.91] [< 8192 us: 21.83/0.00] [< 16384 us: 3.97/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.32% (2376.46 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 1938.77/392.91] [< 32 us: 121.05/242.10] [< 64 us: 152.80/333.38] [< 128 us: 107.16/521.90] [< 256 us: 85.33/476.26] [< 512 us: 65.49/281.79] [< 1024 us: 45.64/192.49] [< 2048 us: 41.67/97.24] [< 4096 us: 27.78/53.58] [< 8192 us: 9.92/3.97] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.61% (2382.97 Mhz)
+
+Core 1 C-state residency: 24.82% (C3: 0.00% C6: 0.00% C7: 24.82% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 662.79/416.73] [< 32 us: 107.16/79.38] [< 64 us: 192.49/154.78] [< 128 us: 218.29/440.54] [< 256 us: 208.36/315.52] [< 512 us: 204.39/204.39] [< 1024 us: 107.16/119.06] [< 2048 us: 61.52/63.50] [< 4096 us: 23.81/15.88] [< 8192 us: 13.89/0.00] [< 16384 us: 7.94/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.32% (2376.39 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 2764.29/708.44] [< 32 us: 136.92/345.29] [< 64 us: 142.88/484.20] [< 128 us: 128.99/633.03] [< 256 us: 81.36/545.71] [< 512 us: 71.44/404.82] [< 1024 us: 43.66/196.46] [< 2048 us: 53.58/109.14] [< 4096 us: 35.72/31.75] [< 8192 us: 0.00/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.24% (2374.49 Mhz)
+
+Core 2 C-state residency: 27.99% (C3: 0.00% C6: 0.00% C7: 27.99% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 783.84/361.16] [< 32 us: 115.10/55.56] [< 64 us: 192.49/182.57] [< 128 us: 176.61/452.45] [< 256 us: 150.82/277.82] [< 512 us: 130.97/220.27] [< 1024 us: 107.16/119.06] [< 2048 us: 61.52/83.35] [< 4096 us: 29.77/15.88] [< 8192 us: 7.94/0.00] [< 16384 us: 7.94/0.00] [< 32768 us: 3.97/0.00] 
+CPU Average frequency as fraction of nominal: 103.31% (2376.07 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 1879.24/450.46] [< 32 us: 115.10/267.90] [< 64 us: 101.21/394.90] [< 128 us: 121.05/418.71] [< 256 us: 61.52/295.68] [< 512 us: 67.47/299.65] [< 1024 us: 47.63/180.58] [< 2048 us: 57.55/121.05] [< 4096 us: 39.69/57.55] [< 8192 us: 1.98/5.95] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.07% (2370.55 Mhz)
+
+Core 3 C-state residency: 33.59% (C3: 0.00% C6: 0.00% C7: 33.59% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 754.08/307.58] [< 32 us: 125.02/63.50] [< 64 us: 140.89/101.21] [< 128 us: 140.89/381.01] [< 256 us: 144.86/321.48] [< 512 us: 103.19/240.11] [< 1024 us: 89.30/105.17] [< 2048 us: 53.58/77.39] [< 4096 us: 53.58/23.81] [< 8192 us: 7.94/0.00] [< 16384 us: 5.95/0.00] [< 32768 us: 1.98/0.00] 
+CPU Average frequency as fraction of nominal: 103.40% (2378.23 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 982.29/291.71] [< 32 us: 85.33/125.02] [< 64 us: 101.21/150.82] [< 128 us: 142.88/202.41] [< 256 us: 67.47/238.13] [< 512 us: 39.69/218.29] [< 1024 us: 63.50/128.99] [< 2048 us: 37.70/105.17] [< 4096 us: 35.72/87.31] [< 8192 us: 3.97/13.89] [< 16384 us: 1.98/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.79% (2364.21 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:53 2026 +0530) (504.00ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 14.05W
+
+LLC flushed residency: 0.808%
+
+System Average frequency as fraction of nominal: 103.99% (2391.78 Mhz)
+Package 0 C-state residency: 2.62% (C2: 2.43% C3: 0.01% C6: 0.18% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 26.96%
+Cores Active: 93.68%
+GPU Active: 27.78%
+Avg Num of Cores Active: 3.01
+
+Core 0 C-state residency: 13.96% (C3: 0.00% C6: 0.00% C7: 13.96% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 222.22/323.41] [< 32 us: 81.35/39.68] [< 64 us: 125.00/103.18] [< 128 us: 174.60/311.51] [< 256 us: 192.46/180.56] [< 512 us: 132.94/117.06] [< 1024 us: 103.18/53.57] [< 2048 us: 57.54/33.73] [< 4096 us: 47.62/7.94] [< 8192 us: 19.84/0.00] [< 16384 us: 7.94/0.00] [< 32768 us: 3.97/0.00] 
+CPU Average frequency as fraction of nominal: 103.78% (2386.99 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 2303.58/670.64] [< 32 us: 190.48/333.34] [< 64 us: 212.30/446.43] [< 128 us: 140.87/575.40] [< 256 us: 97.22/444.45] [< 512 us: 67.46/325.40] [< 1024 us: 35.71/150.79] [< 2048 us: 25.79/115.08] [< 4096 us: 25.79/43.65] [< 8192 us: 5.95/1.98] [< 16384 us: 3.97/1.98] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.20% (2396.60 Mhz)
+
+Core 1 C-state residency: 19.30% (C3: 0.00% C6: 0.00% C7: 19.30% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 448.42/331.35] [< 32 us: 103.18/57.54] [< 64 us: 160.72/99.21] [< 128 us: 148.81/327.38] [< 256 us: 142.86/206.35] [< 512 us: 126.98/184.52] [< 1024 us: 85.32/69.44] [< 2048 us: 45.64/45.64] [< 4096 us: 45.64/9.92] [< 8192 us: 13.89/0.00] [< 16384 us: 3.97/0.00] [< 32768 us: 3.97/0.00] 
+CPU Average frequency as fraction of nominal: 104.00% (2391.98 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 3045.65/976.20] [< 32 us: 146.83/416.67] [< 64 us: 168.65/569.45] [< 128 us: 140.87/607.15] [< 256 us: 93.25/503.97] [< 512 us: 73.41/365.08] [< 1024 us: 41.67/202.38] [< 2048 us: 47.62/117.06] [< 4096 us: 35.71/31.75] [< 8192 us: 0.00/3.97] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 104.06% (2393.43 Mhz)
+
+Core 2 C-state residency: 23.27% (C3: 0.00% C6: 0.00% C7: 23.27% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 474.21/269.84] [< 32 us: 61.51/43.65] [< 64 us: 113.10/65.48] [< 128 us: 144.84/317.46] [< 256 us: 115.08/204.37] [< 512 us: 109.13/178.57] [< 1024 us: 83.33/71.43] [< 2048 us: 49.60/53.57] [< 4096 us: 37.70/9.92] [< 8192 us: 9.92/0.00] [< 16384 us: 7.94/0.00] [< 32768 us: 5.95/0.00] 
+CPU Average frequency as fraction of nominal: 104.09% (2394.04 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 2347.24/702.39] [< 32 us: 184.52/373.02] [< 64 us: 160.72/486.11] [< 128 us: 117.06/468.26] [< 256 us: 103.18/357.14] [< 512 us: 53.57/367.07] [< 1024 us: 45.64/176.59] [< 2048 us: 29.76/99.21] [< 4096 us: 39.68/57.54] [< 8192 us: 5.95/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.86% (2388.71 Mhz)
+
+Core 3 C-state residency: 24.18% (C3: 0.00% C6: 0.00% C7: 24.18% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 523.81/250.00] [< 32 us: 69.44/31.75] [< 64 us: 113.10/81.35] [< 128 us: 81.35/269.84] [< 256 us: 83.33/182.54] [< 512 us: 101.19/192.46] [< 1024 us: 63.49/77.38] [< 2048 us: 51.59/49.60] [< 4096 us: 33.73/17.86] [< 8192 us: 19.84/0.00] [< 16384 us: 3.97/0.00] [< 32768 us: 5.95/0.00] 
+CPU Average frequency as fraction of nominal: 104.12% (2394.68 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 1632.95/567.46] [< 32 us: 142.86/242.06] [< 64 us: 138.89/275.80] [< 128 us: 128.97/299.60] [< 256 us: 103.18/301.59] [< 512 us: 77.38/291.67] [< 1024 us: 33.73/158.73] [< 2048 us: 35.71/97.22] [< 4096 us: 21.83/77.38] [< 8192 us: 5.95/11.90] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.82% (2387.83 Mhz)
+
+
+*** Sampled system activity (Wed Dec 16 12:30:53 2026 +0530) (504.11ms elapsed) ***
+
+
+**** Processor usage ****
+
+Intel energy model derived package power (CPUs+GT+SA): 13.50W
+
+LLC flushed residency: 1.18%
+
+System Average frequency as fraction of nominal: 102.97% (2368.36 Mhz)
+Package 0 C-state residency: 2.12% (C2: 1.51% C3: 0.00% C6: 0.61% C7: 0.00% C8: 0.00% C9: 0.00% C10: 0.00% )
+CPU/GPU Overlap: 23.58%
+Cores Active: 86.63%
+GPU Active: 25.54%
+Avg Num of Cores Active: 2.57
+
+Core 0 C-state residency: 7.09% (C3: 0.00% C6: 0.00% C7: 7.09% )
+
+CPU 0 duty cycles/s: active/idle [< 16 us: 541.54/1174.34] [< 32 us: 372.93/341.19] [< 64 us: 529.64/438.39] [< 128 us: 569.31/652.63] [< 256 us: 495.92/446.33] [< 512 us: 370.95/105.13] [< 1024 us: 222.17/33.72] [< 2048 us: 87.28/25.79] [< 4096 us: 27.77/7.93] [< 8192 us: 7.93/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.19% (2373.42 Mhz)
+
+CPU 1 duty cycles/s: active/idle [< 16 us: 3159.99/700.24] [< 32 us: 194.40/462.20] [< 64 us: 226.14/646.68] [< 128 us: 214.24/763.71] [< 256 us: 119.02/698.25] [< 512 us: 117.04/519.72] [< 1024 us: 79.35/251.93] [< 2048 us: 33.72/89.27] [< 4096 us: 5.95/15.87] [< 8192 us: 0.00/1.98] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.62% (2383.25 Mhz)
+
+Core 1 C-state residency: 8.76% (C3: 0.00% C6: 0.00% C7: 8.76% )
+
+CPU 2 duty cycles/s: active/idle [< 16 us: 1323.11/1025.56] [< 32 us: 333.26/368.96] [< 64 us: 422.52/482.03] [< 128 us: 420.54/644.69] [< 256 us: 382.85/555.43] [< 512 us: 257.88/273.75] [< 1024 us: 186.47/59.51] [< 2048 us: 87.28/37.69] [< 4096 us: 35.71/5.95] [< 8192 us: 3.97/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.57% (2359.00 Mhz)
+
+CPU 3 duty cycles/s: active/idle [< 16 us: 4665.60/1333.03] [< 32 us: 156.71/690.32] [< 64 us: 176.55/940.26] [< 128 us: 257.88/1039.45] [< 256 us: 136.87/858.93] [< 512 us: 126.96/501.87] [< 1024 us: 75.38/194.40] [< 2048 us: 45.62/77.36] [< 4096 us: 3.97/9.92] [< 8192 us: 0.00/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.35% (2377.10 Mhz)
+
+Core 2 C-state residency: 13.56% (C3: 0.00% C6: 0.00% C7: 13.56% )
+
+CPU 4 duty cycles/s: active/idle [< 16 us: 1694.06/1275.50] [< 32 us: 347.14/424.51] [< 64 us: 440.38/482.03] [< 128 us: 416.57/551.46] [< 256 us: 245.98/517.74] [< 512 us: 228.12/226.14] [< 1024 us: 146.79/97.20] [< 2048 us: 83.31/57.53] [< 4096 us: 39.67/13.89] [< 8192 us: 3.97/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.00% (2368.92 Mhz)
+
+CPU 5 duty cycles/s: active/idle [< 16 us: 2896.17/718.09] [< 32 us: 156.71/454.26] [< 64 us: 150.76/644.69] [< 128 us: 222.17/610.97] [< 256 us: 109.10/589.15] [< 512 us: 89.27/404.67] [< 1024 us: 65.46/200.35] [< 2048 us: 57.53/97.20] [< 4096 us: 13.89/37.69] [< 8192 us: 0.00/3.97] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.40% (2378.26 Mhz)
+
+Core 3 C-state residency: 16.88% (C3: 0.00% C6: 0.00% C7: 16.88% )
+
+CPU 6 duty cycles/s: active/idle [< 16 us: 1241.78/910.51] [< 32 us: 325.32/372.93] [< 64 us: 319.37/408.64] [< 128 us: 394.75/501.87] [< 256 us: 253.91/368.96] [< 512 us: 194.40/210.27] [< 1024 us: 138.86/136.87] [< 2048 us: 79.35/61.49] [< 4096 us: 37.69/19.84] [< 8192 us: 5.95/0.00] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 102.23% (2351.32 Mhz)
+
+CPU 7 duty cycles/s: active/idle [< 16 us: 1104.91/339.21] [< 32 us: 122.99/180.51] [< 64 us: 156.71/236.06] [< 128 us: 162.66/253.91] [< 256 us: 105.13/240.02] [< 512 us: 73.40/273.75] [< 1024 us: 71.41/156.71] [< 2048 us: 49.59/107.12] [< 4096 us: 21.82/63.48] [< 8192 us: 0.00/17.85] [< 16384 us: 0.00/0.00] [< 32768 us: 0.00/0.00] 
+CPU Average frequency as fraction of nominal: 103.47% (2379.71 Mhz)

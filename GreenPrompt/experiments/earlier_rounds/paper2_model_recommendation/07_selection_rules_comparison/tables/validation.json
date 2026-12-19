@@ -1,0 +1,12 @@
+{
+  "n_categories": 5,
+  "n_prompts_evaluated": 200,
+  "prompts_skipped": 0,
+  "random_trials": 200,
+  "seed": 42,
+  "gmes_beats_random_on_mean_gmes": true,
+  "gmes_win_rate_category": 1.0,
+  "gmes_is_top_prompt_level": true,
+  "category_gmes_win_rate_is_1": true,
+  "pass": true
+}

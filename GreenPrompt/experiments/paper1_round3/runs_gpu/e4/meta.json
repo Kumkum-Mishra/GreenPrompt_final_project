@@ -1,0 +1,33 @@
+{
+  "gpu": {
+    "name": "NVIDIA A100-PCIE-40GB",
+    "driver": "615.78.08",
+    "vbios": "92.00.90.00.08",
+    "power_limit_w": 250.0,
+    "memory_total_gb": 42.94967296,
+    "max_sm_clock_mhz": 1410,
+    "persistence_mode": 1
+  },
+  "n": 100,
+  "ft": "v2",
+  "A_levels": [
+    150,
+    500,
+    1000,
+    2000
+  ],
+  "B_levels": [
+    0,
+    2,
+    8,
+    16
+  ],
+  "templates": {
+    "HEAD_A": "Read the context and answer the question.\n\nContext:\n",
+    "OC_A": "Answer with the shortest span from the context only.\n",
+    "HEAD_B": "Solve the math word problem. End with 'The answer is <number>.'\n\n",
+    "HEAD_B_OC": "Solve the math word problem briefly, in as few steps as possible. End with 'The answer is <number>.'\n\n"
+  },
+  "started_utc": "2026-12-17T08:10:36Z",
+  "finished_utc": "2026-12-17T09:22:18Z"
+}

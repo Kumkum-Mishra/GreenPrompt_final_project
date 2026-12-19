@@ -1,0 +1,8 @@
+{
+  "rule": "larger mean S over 80 prompts and both models",
+  "mean_S_by_compressor": {
+    "ft_v2": -6.996005835068343,
+    "ft_v2_base": -24.61170348134243
+  },
+  "chosen": "ft_v2"
+}

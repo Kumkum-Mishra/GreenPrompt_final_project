@@ -1,0 +1,9 @@
+task,evaluable,s1,s2,large,q_star_cal,q_cal,q_test,saving_J_test,saving_pct_test,predicted_saving,observed_saving,sign_correct,acc_cascade_test,acc_large_test,variant
+gsm8k,True,qwen3:30b-a3b-instruct-2507-q4_K_M,gemma4:26b,gemma4:26b,-0.9308,0.07,0.03,-211.858,-89.1855,False,False,True,0.97,0.97,preregistered
+mmlu,True,gemma4:26b,mistral-small3.2:24b,gemma4:26b,-2.2858,0.21,0.19,-842.2702,-256.8242,False,False,True,0.85,0.85,preregistered
+squad,True,qwen3:30b-a3b-instruct-2507-q4_K_M,gemma3:4b,gemma4:26b,0.0945,0.38,0.33,-16.1343,-31.9687,False,False,True,0.93,0.93,preregistered
+mbpp,True,qwen3:30b-a3b-instruct-2507-q4_K_M,gemma4:26b,gemma4:26b,-0.7869,1.0,1.0,-276.7557,-181.4955,False,False,True,0.88,0.88,preregistered
+gsm8k,True,llama3.2:3b,qwen3:30b-a3b-instruct-2507-q4_K_M,gemma4:26b,-0.5531,0.24,0.22,-191.4788,-80.6065,False,False,True,0.97,0.97,exploratory_two_cheapest
+mmlu,True,ministral-3:3b,mistral-nemo:12b,gemma4:26b,0.6169,0.27,0.31,60.9555,18.5865,True,True,True,0.82,0.85,exploratory_two_cheapest
+squad,True,qwen3:30b-a3b-instruct-2507-q4_K_M,ministral-3:3b,gemma4:26b,0.1427,0.37,0.32,-17.4453,-34.5664,False,False,True,0.91,0.93,exploratory_two_cheapest
+mbpp,True,llama3.2:3b,mistral-nemo:12b,gemma4:26b,-0.0277,0.89,0.94,-163.7371,-107.3783,False,False,True,0.88,0.88,exploratory_two_cheapest

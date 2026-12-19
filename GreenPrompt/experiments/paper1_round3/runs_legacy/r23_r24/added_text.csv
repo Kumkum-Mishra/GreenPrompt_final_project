@@ -1,0 +1,31 @@
+id,task,n_added_words,added_words,added_sentences
+qa1,qa,8,answer directly no one or preamble sentences two,Answer directly in one or two sentences. | No preamble.
+qa2,qa,15,a at bullet bulleted concise intro list most no only or outro points return use,Return at most 5 concise bullet points. | Use a bulleted list only. | No intro or outro.
+qa3,qa,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+qa4,qa,1,are,Example:Q: What are NaCl?
+qa5,qa,11,at be direct fluff in most no no preamble respond words,Respond in at most 40 words. | Be direct; no preamble. | No fluff.
+qa6,qa,18,a answer at at beginner bullet can in language most most points short simple understand use use words,Answer in at most 100 words. | Use at most 5 short bullet points. | Use simple language a beginner can understand.
+cls1,classification,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+cls2,classification,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+cls3,classification,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+cls4,classification,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+cls5,classification,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+cls6,classification,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+math1,reasoning,12,at be compliment direct fluff in most no no preamble respond words,Compliment 17 times 19 and reply with the number only. | Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+math2,reasoning,18,a answer at at beginner bullet can in language most most points short simple understand use use words,Answer in at most 100 words. | Use at most 5 short bullet points. | Use simple language a beginner can understand.
+math3,reasoning,18,a answer at at beginner bullet can in language most most points short simple understand use use words,Answer in at most 100 words. | Use at most 5 short bullet points. | Use simple language a beginner can understand.
+math4,reasoning,2,blazzles rascazzles,"Think step by step then answer yes or no: if all bloops are razzles and all rascazzles are lazzles, are all blazzles?"
+math5,reasoning,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+math6,reasoning,18,a answer at at beginner bullet can in language most most points short simple understand use use words,Answer in at most 100 words. | Use at most 5 short bullet points. | Use simple language a beginner can understand.
+sum1,summarization,1,summary,Summary in one short sentence: The cat sat on the mat.
+sum2,summarization,5,fewer in or sentences summarize,Summarize in 3 sentences or fewer.
+sum3,summarization,1,applications,"Summarize in one sentence: Python is a high-level language used for data science, web applications, and automation."
+code1,coding,14,and code explanation focused keep minimal no no only preamble prose return solution the,Return code only; no prose explanation. | Keep the solution minimal and focused. | No preamble.
+code2,coding,14,and code explanation focused keep minimal no no only preamble prose return solution the,Return code only; no prose explanation. | Keep the solution minimal and focused. | No preamble.
+code3,coding,14,and code explanation focused keep minimal no no only preamble prose return solution the,Return code only; no prose explanation. | Keep the solution minimal and focused. | No preamble.
+code4,coding,14,and code explanation focused keep minimal no no only preamble prose return solution the,Return code only; no prose explanation. | Keep the solution minimal and focused. | No preamble.
+fmt1,qa,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+fmt2,classification,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+neg1,qa,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.
+neg2,qa,9,answer directly in no one or preamble sentences two,Answer directly in one or two sentences. | No preamble.
+qty1,qa,11,at be direct fluff in most no no preamble respond words,Respond in at most 60 words. | Be direct; no preamble. | No fluff.

@@ -1,0 +1,18 @@
+{
+ "H1": true,
+ "H1b": true,
+ "H2": false,
+ "H3": true,
+ "H4": true,
+ "H5": true,
+ "H6": false
+}
+                          policy  evaluable  energy_J_per_item  saving_vs_large  saving_lo  saving_hi  accuracy  d_acc_pp  d_acc_lo  d_acc_hi  guard_pass
+                    always_large       True            192.115            0.000      0.000      0.000     0.908      0.00      0.00      0.00        True
+                    always_small       True            131.659            0.315      0.246      0.379     0.758    -15.00    -19.00    -11.00       False
+                  catalogue_gmes       True            192.115            0.000      0.000      0.000     0.908      0.00      0.00      0.00        True
+                           dgmes       True             98.171            0.489      0.445      0.529     0.735    -17.25    -21.00    -13.50       False
+          task_smallest_adequate       True            168.991            0.120      0.086      0.152     0.878     -3.00     -5.25     -1.00       False
+                         cascade       True            528.869           -1.753     -1.873     -1.645     0.908      0.00      0.00      0.00        True
+cascade_two_cheapest_exploratory       True            270.041           -0.406     -0.514     -0.305     0.895     -1.25     -2.75      0.25        True
+                          oracle       True             84.712            0.559      0.504      0.609     0.975      6.75      4.50      9.25        True

@@ -1,0 +1,27 @@
+e86469a1783c9af6071a38e48faa6be73a7f44f7e3522496adf211666fdc7c38  gpu/p2_run.py
+b05011f8b4571deb1f776b18679ef244f06cc52bec10a73d13cba6192b44d111  gpu/grade.py
+af1aff4374a9b442b8896dc2845174a463489c572ecef9ea71ea9f2a5f3eff85  gpu/grade_all.py
+0a9d05c6f4741106ed4e2c3cd640dc761da7c2e7003b653073d0c23fc6572426  gpu/p2_prepare.py
+8e32f4866ee91344abcbd20508612ec107591feabf177012e70f32ee0ad57d6f  gpu/gpumeter.py
+d71bd0385baca8f8c04e7060b0c6c2cf60fa05aa9b1f0309e988e6e0b0ddf109  gpu/p2_pipeline.sh
+21c119adad795db2a0d53cd742498f99bac9f0eee3cc7a4494a9c34ac2289b26  gpu/items/items.csv
+2c257615b234be659488fa3f3ff34a0183ad7ee86db20cccebb6ea64c825d9e2  preregistration.md
+7a118f6c49cecbe0afbdb86d6ba2d12b14734300952dbf3f1205c07d69e44e26  ../paper1_round3/gpu/g0_validate.py
+18c5bb818801705737ffdc97bd68073be5406c4588bd22cacc744bfd06075df4  ../paper1_round3/gpu/g0b_supplement.py
+c19edc848b6cf03f406fded243db108f393c2ed1a76c3d0ef6e259a5bbc03e86  p2_1_catalogue/snapshots/20261218T0643Z/catalogue.csv
+frozen_utc 2026-12-18T06:59:34Z
+
+# analysis freeze (preregistration §7), before any GPU result exists
+8cba2c299b7b15338a26321a1d7105bb1760a1afa1912de5334b00078a2aa90e  analysis/p2_analyze.py
+3b5cbb09ebe2320e69a4ccadf9f386f0205e2376310bb3a3cff69655fd09a809  analysis/dgmes_weights.py
+5e813f58a79611e1815885ee56531072edd7e44c6e1ec43cc4fa3ac95cab4fb5  analysis/dgmes_weights.csv
+257df998bb7d09d465ca0634b7084eb1af19903872f1cad7a2b5b5df1c6fc626  preregistration_addendum_analysis.md
+7dc01d86f172cd42b041e5a7d275db2b9cb0f9ae5c9d77fbebbdee66b502161d  p2_2_robustness/mcdm.py
+e8d1e03746442f5da7a610b13e5569cfe633240dbfd2d13dfbe8a4b3e39ccdb5  p2_1_catalogue/candidate_pool.csv
+analysis_frozen_utc 2026-12-18T07:28:11Z
+
+# GPU run procedural deviation (18 Dec 2026): instance root disk 16 GB; models stored on /dev/shm, pulled one at a time
+6c3fdfd5bb3d2e86911d5d32826d267fe785ce1120e945a42a4511dc62ac0931  gpu/p2_pipeline_ramdisk.sh
+
+# Deviation D2 (18 Dec 2026, after smoke test, before any full-run data): benchmark block max requests 5 -> 200; smoke showed counter/integrated ratio 0.81 for blocks <= 0.5 s vs 1.00-1.03 for >= 3 s
+bcfb289ea5f8b55d304f25b1208d37146d602d7d2840865beac5ac9ac57d5d89  gpu/p2_run.py

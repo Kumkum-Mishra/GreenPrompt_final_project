@@ -1,0 +1,26 @@
+{
+  "n_pool": 20001,
+  "fail_rate_by_check": {
+    "not_truncated": 0.0002,
+    "not_empty": 0.0,
+    "not_answer": 0.0,
+    "not_longer": 0.1326,
+    "numbers_kept": 0.0059,
+    "verbatim_kept": 0.0069,
+    "meaning_kept": 0.0239
+  },
+  "pass_all_rate": 0.8372,
+  "identity_rate_among_pass": 0.474,
+  "identity_dropped_by_cap": 4460,
+  "train_pairs": 9448,
+  "val_pairs": 1204,
+  "test_items": 1993,
+  "teacher_token_reduction_pct_pass": 14.99,
+  "teacher_pass_rate_by_tier": {
+    "T2a_awesome": 0.624,
+    "T2b_oldbase": 0.676,
+    "T3_gold30": 0.8,
+    "T3_gsm8k": 0.96,
+    "T3_squad": 0.94
+  }
+}
